@@ -955,42 +955,57 @@
                                                                                             <EmptyDataRowStyle CssClass="EmptyGrid" Wrap="true" HorizontalAlign="left" VerticalAlign="Top" />
                                                                                         </asp:GridView>
                                                                                     </div>
+                                                                                    <%--/////2nd div///--%>
                                                                                     <div id="Div2" runat="server" style="overflow: auto; position: relative; width: 1005px;
-                                                                                        height: auto; text-align: center; border: 1px solid #2F90AF; display: flex; flex-direction: column;
-                                                                                        gap: 20px; padding: 20px;">
-                                                                                        <div style="display: flex; justify-content: center; align-items: center; gap: 20px;">
-                                                                                            <asp:FileUpload ID="fileUpload" runat="server" />
-                                                                                            <asp:Button ID="btnFileupload" runat="Server" Text="File Upload" CssClass="bluebtn135"
-                                                                                                OnClick="BtnFileupload_Click" BackColor="Transparent" BorderStyle="None" BorderColor="Transparent" />
+                                                                                        height: auto; text-align: center; border: 1px solid #2F90AF; display: flex; gap: 20px;
+                                                                                        padding: 20px;">
+                                                                                        <!-- Left Side: Dropdowns and Textboxes (Split into Two Rows) -->
+                                                                                        <div style="flex: 1; display: flex; flex-direction: column; justify-content: center;
+                                                                                            align-items: center; gap: 20px; border-right: 1px solid #2F90AF; padding-right: 20px;">
+                                                                                            <!-- First Row: Dropdowns -->
+                                                                                            <div style="display: flex; justify-content: center; align-items: center; gap: 20px;">
+                                                                                                <asp:Label ID="lblDebit_GL" runat="server" Text="Debit_GL" CssClass="lbl" />
+                                                                                                <asp:DropDownList ID="ddlDebitGL1" runat="server" CssClass="ddlDropDown" ToolTip="Debit GL"
+                                                                                                    Width="150px" AutoPostBack="true">
+                                                                                                    <asp:ListItem Value="--Select--" Text="--Select--"> </asp:ListItem>
+                                                                                                </asp:DropDownList>
+                                                                                                <asp:Label ID="lblCreditGL" runat="server" Text="CREDIT_GL" CssClass="lbl" />
+                                                                                                <asp:TextBox ID="txtCreditGL" AutoCompleteType="Disabled" runat="server" Width="100px"
+                                                                                                    CssClass="txtSmallTextBox" placeholder=""></asp:TextBox>
+                                                                                            </div>
+                                                                                            <!-- Second Row: Textboxes -->
+                                                                                            <div style="display: flex; justify-content: center; align-items: center; gap: 20px;">
+                                                                                                <asp:Label ID="lblRemarks" runat="server" Text="Remarks" CssClass="lbl" />
+                                                                                                <asp:TextBox ID="txtRemarks" AutoCompleteType="Disabled" runat="server" Width="100px"
+                                                                                                    CssClass="txtSmallTextBox" placeholder=""></asp:TextBox>
+                                                                                            </div>
                                                                                         </div>
-                                                                                        <div style="display: flex; justify-content: center; align-items: center; gap: 20px;">
-                                                                                            <asp:Label ID="lblDebit_GL" runat="server" Text="Debit_GL" CssClass="lbl" />
-                                                                                            <asp:DropDownList ID="ddlDebitGL1" runat="server" CssClass="ddlDropDown" ToolTip="Debit GL"
-                                                                                                Width="150px" AutoPostBack="true">
-                                                                                                <asp:ListItem Value="--Select--" Text="--Select--"> </asp:ListItem>
-                                                                                            </asp:DropDownList>
-                                                                                            <asp:Label ID="lblCreditGl" runat="server" Text="Credit GL" CssClass="lbl" />
-                                                                                            <asp:TextBox ID="txtCreditGL" AutoCompleteType="Disabled" runat="server" Width="100px"
-                                                                                                CssClass="txtSmallTextBox" placeholder=""></asp:TextBox>
-                                                                                            <asp:Label ID="lblRemarks" runat="server" Text="Remarks" CssClass="lbl" />
-                                                                                            <asp:TextBox ID="txtRemarks" AutoCompleteType="Disabled" runat="server" Width="100px"
-                                                                                                CssClass="txtSmallTextBox" placeholder=""></asp:TextBox>
-                                                                                        </div>
-                                                                                        <div style="display: flex; justify-content: center; align-items: center; gap: 20px;">
-                                                                                            <asp:Button ID="btnApiCall" runat="Server" Text="CBS Posting" CssClass="bluebtn135"
-                                                                                                BackColor="Transparent" OnClick="btnApiCall_Click" BorderStyle="None" BorderColor="Transparent">
-                                                                                            </asp:Button>
-
-                                                                                            <asp:Button ID="btnAPITKN" runat="Server" Text="Token Call" CssClass="bluebtn135"
-                                                                                                BackColor="Transparent" OnClick="btnApiTokenCall_Click" BorderStyle="None" BorderColor="Transparent">
-                                                                                            </asp:Button>
-
-                                                                                            <asp:Button ID="btnAPIINT" runat="Server" Text="API POST" CssClass="bluebtn135"
-                                                                                                BackColor="Transparent" OnClick="btnApiIntCall_Click" BorderStyle="None" BorderColor="Transparent">
-                                                                                            </asp:Button>
-                                                                                            <asp:Button ID="btnFileGen" runat="Server" Text="File Generation" CssClass="bluebtn135"
-                                                                                                OnClick="BtnFileGenration_Click" BackColor="Transparent" BorderStyle="None" BorderColor="Transparent">
-                                                                                            </asp:Button>
+                                                                                        <!-- Right Side: File Upload and Buttons -->
+                                                                                        <div style="flex: 1; display: flex; flex-direction: column; justify-content: center;
+                                                                                            align-items: center; gap: 20px; padding-left: 20px;">
+                                                                                            <!-- File Upload Section -->
+                                                                                            <div style="display: flex; justify-content: center; align-items: center; gap: 20px;">
+                                                                                                <asp:FileUpload ID="fileUpload" runat="server" />
+                                                                                                <asp:Button ID="btnFileupload" runat="Server" Text="File Upload" CssClass="bluebtn135"
+                                                                                                    OnClick="BtnFileupload_Click" BackColor="Transparent" BorderStyle="None" BorderColor="Transparent" />
+                                                                                            </div>
+                                                                                            <!-- Buttons Section: Split into two rows -->
+                                                                                            <div style="display: flex; flex-direction: column; gap: 20px; width: 100%;">
+                                                                                                <!-- First row of buttons -->
+                                                                                                <div style="display: flex; justify-content: center; gap: 20px;">
+                                                                                                    <asp:Button ID="btnApiCall" runat="Server" Text="CBS Posting" CssClass="bluebtn135"
+                                                                                                        BackColor="Transparent" OnClick="btnApiCall_Click" BorderStyle="None" BorderColor="Transparent" />
+                                                                                                    <asp:Button ID="btnAPITKN" runat="Server" Text="Token Call" CssClass="bluebtn135"
+                                                                                                        BackColor="Transparent" OnClick="btnApiTokenCall_Click" BorderStyle="None" BorderColor="Transparent" />
+                                                                                                </div>
+                                                                                                <!-- Second row of buttons -->
+                                                                                                <div style="display: flex; justify-content: center; gap: 20px;">
+                                                                                                    <asp:Button ID="btnAPIINT" runat="Server" Text="API POST" CssClass="bluebtn135" BackColor="Transparent"
+                                                                                                        OnClick="btnApiIntCall_Click" BorderStyle="None" BorderColor="Transparent" />
+                                                                                                    <asp:Button ID="btnFileGen" runat="Server" Text="File Generation" CssClass="bluebtn135"
+                                                                                                        OnClick="BtnFileGenration_Click" BackColor="Transparent" BorderStyle="None" BorderColor="Transparent" />
+                                                                                                </div>
+                                                                                            </div>
                                                                                         </div>
                                                                                     </div>
                                                                                 </td>

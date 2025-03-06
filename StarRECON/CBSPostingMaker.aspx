@@ -19,17 +19,55 @@
         {
             width: 21%;
             background-color: #E1F5FC;
-            overflow-y: auto; 
+            overflow-y: auto;
         }
         .right-container
         {
             width: 79%;
-            overflow-y: auto; 
+            overflow-y: auto;
         }
         .ContainerWrapper
         {
             height: 100%;
             overflow-y: auto;
+        }
+        /* Default styles for larger screens (center everything in a row) */
+        .button-container
+        {
+            display: flex;
+            justify-content: center; /* Center horizontally */
+            align-items: center; /* Center vertically */
+            gap: 20px; /* Space between elements */
+            width: 100%;
+            flex-wrap: wrap; /* Allow wrapping on smaller screens */
+        }
+        
+        .button-container .button-row
+        {
+            display: flex;
+            gap: 20px; /* Space between buttons */
+            justify-content: center;
+        }
+        
+        @media (max-width: 768px)
+        {
+            /* On smaller screens, items will wrap and stack vertically */
+            .button-container
+            {
+                flex-direction: column;
+                align-items: center;
+            }
+        
+            .button-container .button-row
+            {
+                flex-direction: column;
+                gap: 10px; /* Adjust space between buttons when stacked vertically */
+            }
+        
+            .button-container .button-row asp:Button
+            {
+                width: 100%; /* Buttons will take full width on smaller screens */
+            }
         }
     </style>
     <script type="text/javascript" language="javascript">
@@ -68,27 +106,38 @@
     </script>
     <script type="text/javascript" language="javascript">
         function filterGrid() {
-            var searchText = $("#<%= txtSearch.ClientID %>").val().toLowerCase(); 
-            $("#<%= GridSearch.ClientID %> tr").each(function () { 
+            var searchText = $("#<%= txtSearch.ClientID %>").val().toLowerCase();
+            $("#<%= GridSearch.ClientID %> tr").each(function () {
                 var row = $(this);
                 var match = false;
-                row.find("td").each(function () { 
+                row.find("td").each(function () {
                     var cellText = $(this).text().toLowerCase();
-                    if (cellText.indexOf(searchText) !== -1) { 
+                    if (cellText.indexOf(searchText) !== -1) {
                         match = true;
-                        return false; 
+                        return false;
                     }
                 });
-                if (match || row.find("th").length > 0) { 
+                if (match || row.find("th").length > 0) {
                     row.show();
                 } else {
-                    row.hide(); 
+                    row.hide();
                 }
             });
         }
     </script>
+    <script type="text/javascript">
+        function validateFileUpload() {
+            var fileInput = document.getElementById('<%= fuExcelUpload.ClientID %>');
+            if (fileInput.value == "") {
+                alert("Please select a file to upload.");
+                return false;
+            }
+            return true;
+        }
+    </script>
     <div class="main-container">
         <!-- Left Sidebar -->
+
         <div class="left-container">
             <!-- Your left side content goes here -->
             <table class="ContainerWrapper" cellpadding="2" cellspacing="0" width="100%">
@@ -175,6 +224,28 @@
                                                             <td>
                                                                 <asp:TextBox ID="txtTxnDate" AutoCompleteType="Disabled" runat="server" Width="200px"
                                                                     CssClass="txtLargeTextBox" placeholder="From"></asp:TextBox>
+                                                            </td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                            </tr>
+                                            <tr style="height: 10%; width: 100%; width: 100%;">
+                                                <td align="center" valign="top" style="text">
+                                                    <table>
+                                                        <tr>
+                                                            <td style="font-size: 12px;">
+                                                                Entry Type
+                                                            </td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td>
+                                                                <%--//OnSelectedIndexChanged="ddlProductName_SelectedIndexChanged" --%>
+                                                                <asp:DropDownList ID="ddlEntryType" runat="server" AutoPostBack="true" CssClass="ddlDropDown"
+                                                                    ToolTip="ENTRY TYPE">
+                                                                    <asp:ListItem Value="--Select--" Text="--Select--"> </asp:ListItem>
+                                                                    <asp:ListItem Value="NORMAL" Text="NORMAL"></asp:ListItem>
+                                                                    <asp:ListItem Value="MNSB" Text="MNSB"></asp:ListItem>
+                                                                </asp:DropDownList>
                                                             </td>
                                                         </tr>
                                                     </table>
@@ -317,7 +388,7 @@
                             <table class="Container" cellpadding="0" cellspacing="4" width="100%" height="100%">
                                 <tr>
                                     <td align="center" valign="top">
-                                        <div id="divTxnRootGrid" style="overflow: auto; width: 100%; height: 200px; text-align: left;">
+                                        <div id="divTxnRootGrid" style="overflow: auto; width: 100%; height: 400px; text-align: left;">
                                             <asp:GridView ID="GridSearch" runat="server" AutoGenerateColumns="false" CssClass="mGrid"
                                                 CellPadding="4" ShowHeaderWhenEmpty="true" GridLines="Vertical" AllowPaging="false"
                                                 Width="100%" Visible="true" EmptyDataText="No records Found">
@@ -332,7 +403,7 @@
                                                             <asp:CheckBox ID="chkRow1" CssClass="chkItem" runat="server" />
                                                         </ItemTemplate>
                                                     </asp:TemplateField>
-                                                    <asp:TemplateField HeaderText="TXN_UNIQUE_ID">
+                                                    <asp:TemplateField HeaderText="TXN_UNI_ID">
                                                         <ItemTemplate>
                                                             <asp:Label ID="lblTxnUniqueID" runat="server" Text='<%# Eval("TXN_UNIQUE_ID") %>' />
                                                         </ItemTemplate>
@@ -342,7 +413,7 @@
                                                             <asp:Label ID="lblValueDate" runat="server" Text='<%# Eval("VALUEDATE", "{0:dd-MMM-yy}") %>' />
                                                         </ItemTemplate>
                                                     </asp:TemplateField>
-                                                    <asp:TemplateField HeaderText="DEBIT CREDIT">
+                                                    <asp:TemplateField HeaderText="CR/DR">
                                                         <ItemTemplate>
                                                             <asp:Label ID="lblDebitCredit" runat="server" Text='<%# Eval("DEBITCREDIT") %>' />
                                                         </ItemTemplate>
@@ -367,14 +438,24 @@
                                                             <asp:Label ID="lblAmountSource" runat="server" Text='<%# Eval("AMOUNT_SOURCE") %>' />
                                                         </ItemTemplate>
                                                     </asp:TemplateField>
-                                                    <asp:TemplateField HeaderText="ACCOUNT NO 1">
+                                                    <asp:TemplateField HeaderText="AC NO 1">
                                                         <ItemTemplate>
                                                             <asp:Label ID="lblAcNum1" runat="server" Text='<%# Eval("AC_NUM1") %>' />
                                                         </ItemTemplate>
                                                     </asp:TemplateField>
-                                                    <asp:TemplateField HeaderText="ACCOUNT NO 2">
+                                                    <asp:TemplateField HeaderText="AC NO 2">
                                                         <ItemTemplate>
                                                             <asp:Label ID="lblAcNum2" runat="server" Text='<%# Eval("AC_NUM2") %>' />
+                                                        </ItemTemplate>
+                                                    </asp:TemplateField>
+                                                    <asp:TemplateField HeaderText="STATUS">
+                                                        <ItemTemplate>
+                                                            <asp:Label ID="lblStatus" runat="server" Text='<%# Eval("STATUS") %>'></asp:Label>
+                                                        </ItemTemplate>
+                                                    </asp:TemplateField>
+                                                    <asp:TemplateField HeaderText="REMARKS">
+                                                        <ItemTemplate>
+                                                            <asp:TextBox ID="txtRemarks" runat="server" Text='<%# Eval("REMARKS") %>' CssClass="form-control"></asp:TextBox>
                                                         </ItemTemplate>
                                                     </asp:TemplateField>
                                                 </Columns>
@@ -389,10 +470,35 @@
                         </td>
                     </tr>
                     <tr>
-                     <%--OnClick="btnCbsPosting_Click" --%>
                         <td class="button-container">
+                            <!-- First Button Row (in a single row layout) -->
                             <asp:Button ID="btnCbsPosting" runat="Server" Text="CBS Posting" CssClass="bluebtn135"
-                              OnClick="btnCbsPosting_Click" BackColor="Transparent" BorderStyle="None" BorderColor="Transparent" />
+                                OnClick="btnCbsPosting_Click" BackColor="Transparent" BorderStyle="None" BorderColor="Transparent" />
+                            <!-- Update Panel for File Upload -->
+                            <asp:UpdatePanel ID="UpdatePanel3" runat="server" UpdateMode="Always">
+                                <ContentTemplate>
+                                    <asp:FileUpload ID="fuExcelUpload" runat="server" Style="width: 180px; height: 25px;
+                                        font-size: 12px; padding: 2px;" />
+                                    <asp:Button ID="btnUpload" runat="server" Text="Upload & Update Status" CssClass="bluebtn135"
+                                        BackColor="Transparent" OnClick="btnUpload_Click" OnClientClick="return validateFileUpload();"
+                                        BorderStyle="None" BorderColor="Transparent" />
+                                    <asp:Label ID="lblMessage" runat="server" ForeColor="Red"></asp:Label>
+                                </ContentTemplate>
+                                <Triggers>
+                                    <asp:PostBackTrigger ControlID="btnUpload" />
+                                </Triggers>
+                            </asp:UpdatePanel>
+                            <!-- Second Button Row -->
+                            <asp:UpdatePanel ID="UpdatePanel2" runat="server" UpdateMode="Always">
+                                <ContentTemplate>
+                                    <asp:Button ID="btnDwonload" runat="Server" Text="Download" CssClass="bluebtn135"
+                                        BackColor="Transparent" OnClick="btnDownload_Click" BorderStyle="None" BorderColor="Transparent">
+                                    </asp:Button>
+                                </ContentTemplate>
+                                <Triggers>
+                                    <asp:PostBackTrigger ControlID="btnDwonload" />
+                                </Triggers>
+                            </asp:UpdatePanel>
                         </td>
                     </tr>
                 </tbody>
