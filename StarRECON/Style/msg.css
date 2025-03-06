@@ -1,0 +1,76 @@
+.btn_msg
+{
+	font-family:Verdana;
+	font-size:11px;
+	font-weight:bold;	
+	width:50px;
+	height:23px;
+}
+.form_bg
+{
+	background-image: url(Images/form_bg.jpg);
+	height: 320px;
+overflow: auto;
+	width: auto;
+}
+.form_left
+{
+	background-image: url(../Images/form_img_left.jpg);
+	width: 23px;
+	height: 22px; 
+}
+
+.form_left_bg
+{
+	background-image: url(../Images/left_side_bg.jpg);
+	width: 23px;
+	height: auto;
+}
+
+.form_top_bg
+{
+	background-image: url(../Images/form_top_bg.jpg);
+	height: 22px; 
+}
+
+.form_bottom_bg
+{
+	background-image: url(../Images/form_bottom_bg.jpg);
+	height: 20px; 
+}
+
+.form_right_bg
+{
+	background-image: url(../Images/right_side_bg.jpg);
+	width: 23px;
+}
+
+.form_title
+{
+	font-family: "Arial"; 
+	font-size: 11px; 
+	font-weight: bold; 	
+	margin-left:10px;	
+}
+
+.form_right
+{
+	background-image: url(../Images/form_img_right.jpg);
+	width: 25px;
+	height: 22px; 
+}
+
+.form_bot_left
+{
+	background-image: url(../Images/form_img_bottom_left.jpg);
+	width: 25px;
+	height: 23px; 
+}
+
+.form_bot_right
+{
+	background-image: url(../Images/form_img_bottom_right.jpg);
+	width: 25px;
+	height: 23px; 
+}
+

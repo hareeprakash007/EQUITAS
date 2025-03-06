@@ -1,0 +1,12 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<SettingsFile xmlns="http://schemas.microsoft.com/VisualStudio/2004/01/settings" CurrentProfile="(Default)" GeneratedClassNamespace="StarRECON.Properties" GeneratedClassName="Settings">
+  <Profiles />
+  <Settings>
+    <Setting Name="StarRECON_wsFuncWebReference_wsFunc" Type="(Web Service URL)" Scope="Application">
+      <Value Profile="(Default)">http://140.0.0.5/wsFunc/wsFunc.asmx</Value>
+    </Setting>
+    <Setting Name="StarRECON_DirectPosting1_FCUBSDEService" Type="(Web Service URL)" Scope="Application">
+      <Value Profile="(Default)">http://10.100.5.126:7003/FCUBSDEService/FCUBSDEService</Value>
+    </Setting>
+  </Settings>
+</SettingsFile>

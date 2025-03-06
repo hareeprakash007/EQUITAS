@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+
+<Configuration>
+  <DBLINK>SeRx4jQHxR1RdsyeCzeuCbk0KdcstYCmdo81HkNNrDGzXDVyjZpNrJN2EhGYw6waxqYh71omndv6lfkj5AJoASHs0CHvYGQv66QOCCTJcI3tTPhAMpf4PRYhM887nLGxSZAS3FPYaEWroWN6SB4RulbKus3xRipL93ADtMB6AAA22lsSlw5R1k2lu0mBHpOxkbX3NBYzLZ3bxus58vABSIPKQ6NSEZDInaH0n0ZotmX+v3ejTNEEozB2A7nUucuR9o4V5XJyefuDaZtJF9wftggSgUU+yPRzGB1VrY50gcwfl6yS2QjjLJvULet9fQPA2SWriRsHRoTo6zk6KajYWCQ018GuWmSPFIf2JQhKn0rHUQ0+h+J2UNWHL1whJzu3hY8SDLDJHhh0B4uOQM5oMHe/dZBH1CmNwqYrqP16Bc1v05hxqXLYNpaxz+l6sHMh</DBLINK>
+  <ViewQuery>SELECT *	FROM "SWITCH"."MIS_PREPAID_LOAD"  where TXN_DATE = '@@DATE'</ViewQuery>
+  <Desfloderpath>C:\inetpub\wwwroot\RECONUAT\Files\Extraction\Files</Desfloderpath>
+  <Filename>BOAPREPAID</Filename>
+  <filedateformart>ddMMyyyy</filedateformart>  
+</Configuration>
+

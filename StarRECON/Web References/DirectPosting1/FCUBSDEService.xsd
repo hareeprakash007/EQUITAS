@@ -1,0 +1,3300 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:tns="http://fcubs.ofss.com/service/FCUBSDEService" elementFormDefault="qualified" targetNamespace="http://fcubs.ofss.com/service/FCUBSDEService" version="1.0" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:element name="AUTHORIZEMJRNLBOOK_FSFS_REQ">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Detbs-Jrnl-Txn-Master-Full" type="tns:MultiJrnlBook-Full-Type" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="AUTHORIZEMJRNLBOOK_FSFS_RES">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Detbs-Jrnl-Txn-Master-Full" type="tns:MultiJrnlBook-Full-Type" />
+              <xs:element minOccurs="0" maxOccurs="unbounded" name="FCUBS_ERROR_RESP" type="tns:ERRORType" />
+              <xs:element minOccurs="0" maxOccurs="unbounded" name="FCUBS_WARNING_RESP" type="tns:WARNINGType" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="AUTHORIZEMJRNLBOOK_IOPK_REQ">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Detbs-Jrnl-Txn-Master-IO" type="tns:MultiJrnlBook-Authorize-IO-Type" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="AUTHORIZEMJRNLBOOK_IOPK_RES">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element minOccurs="0" name="Detbs-Jrnl-Txn-Master-PK" type="tns:MultiJrnlBook-PK-Type" />
+              <xs:element minOccurs="0" name="Detbs-Jrnl-Txn-Master-IO" type="tns:MultiJrnlBook-Authorize-IO-Type" />
+              <xs:element minOccurs="0" maxOccurs="unbounded" name="FCUBS_ERROR_RESP" type="tns:ERRORType" />
+              <xs:element minOccurs="0" maxOccurs="unbounded" name="FCUBS_WARNING_RESP" type="tns:WARNINGType" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="AUTHORIZEMJRNLTEMPLATE_FSFS_REQ">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Detms-Jrnl-Tmpl-Master-Full" type="tns:MultiJrnlTeml-Full-Type" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="AUTHORIZEMJRNLTEMPLATE_FSFS_RES">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Detms-Jrnl-Tmpl-Master-Full" type="tns:MultiJrnlTeml-Full-Type" />
+              <xs:element minOccurs="0" maxOccurs="unbounded" name="FCUBS_ERROR_RESP" type="tns:ERRORType" />
+              <xs:element minOccurs="0" maxOccurs="unbounded" name="FCUBS_WARNING_RESP" type="tns:WARNINGType" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="AUTHORIZEMJRNLTEMPLATE_IOPK_REQ">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Detms-Jrnl-Tmpl-Master-IO" type="tns:MultiJrnlTeml-Authorize-IO-Type" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="AUTHORIZEMJRNLTEMPLATE_IOPK_RES">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element minOccurs="0" name="Detms-Jrnl-Tmpl-Master-PK" type="tns:MultiJrnlTeml-PK-Type" />
+              <xs:element minOccurs="0" name="Detms-Jrnl-Tmpl-Master-IO" type="tns:MultiJrnlTeml-Authorize-IO-Type" />
+              <xs:element minOccurs="0" maxOccurs="unbounded" name="FCUBS_ERROR_RESP" type="tns:ERRORType" />
+              <xs:element minOccurs="0" maxOccurs="unbounded" name="FCUBS_WARNING_RESP" type="tns:WARNINGType" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="AUTHORIZESINGLEJRNL_FSFS_REQ">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Jrnl-Log-Full" type="tns:SingleJrnl-Full-Type" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="AUTHORIZESINGLEJRNL_FSFS_RES">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Jrnl-Log-Full" type="tns:SingleJrnl-Full-Type" />
+              <xs:element minOccurs="0" name="FCUBS_ERROR_RESP" type="tns:ERRORType" />
+              <xs:element minOccurs="0" name="FCUBS_WARNING_RESP" type="tns:WARNINGType" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="AUTHORIZESINGLEJRNL_IOPK_REQ">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Jrnl-Log-IO" type="tns:SingleJrnl-Authorize-IO-Type" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="AUTHORIZESINGLEJRNL_IOPK_RES">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element minOccurs="0" name="Jrnl-Log-PK" type="tns:SingleJrnl-PK-Type" />
+              <xs:element minOccurs="0" name="Jrnl-Log-IO" type="tns:SingleJrnl-Authorize-IO-Type" />
+              <xs:element minOccurs="0" name="FCUBS_ERROR_RESP" type="tns:ERRORType" />
+              <xs:element minOccurs="0" name="FCUBS_WARNING_RESP" type="tns:WARNINGType" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="BATCHAUTHORIZE_FSFS_REQ">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Batch-Authorize" type="tns:Devws_Batch_AuthorizeType" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="BATCHAUTHORIZE_FSFS_RES">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Batch-Authorize" type="tns:Devws_Batch_AuthorizeType" />
+              <xs:element minOccurs="0" maxOccurs="unbounded" name="FCUBS_ERROR_RESP" type="tns:ERRORType" />
+              <xs:element minOccurs="0" maxOccurs="unbounded" name="FCUBS_WARNING_RESP" type="tns:WARNINGType" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="BATCHAUTHORIZE_IOPK_REQ">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Batch-Authorize-IO" type="tns:BatAuth-DE-Req-IO-Type" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="BATCHAUTHORIZE_IOPK_RES">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element minOccurs="0" name="Batch-Authorize-PK" type="tns:Detms_Batauth_Master_PKType" />
+              <xs:element minOccurs="0" name="Batch-Authorize-IO" type="tns:Detms_Batauth_Master_IOType" />
+              <xs:element minOccurs="0" maxOccurs="unbounded" name="FCUBS_ERROR_RESP" type="tns:ERRORType" />
+              <xs:element minOccurs="0" maxOccurs="unbounded" name="FCUBS_WARNING_RESP" type="tns:WARNINGType" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="BATCHTOTDELETE_FSFS_REQ">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="DEDBATOT_MASTER" type="tns:Delete-DE-Full-Type" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="BATCHTOTDELETE_FSFS_RES">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="DEDBATOT_MASTER" type="tns:Delete-DE-Full-Type" />
+              <xs:element minOccurs="0" maxOccurs="unbounded" name="DEDBATOT_DETAIL" type="tns:Devws_Dedbatot_detailType" />
+              <xs:element minOccurs="0" maxOccurs="unbounded" name="FCUBS_ERROR_RESP" type="tns:ERRORType" />
+              <xs:element minOccurs="0" maxOccurs="unbounded" name="FCUBS_WARNING_RESP" type="tns:WARNINGType" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="BATCHTOTDELETE_IOPK_REQ">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="DEDBATOT_MASTER-IO" type="tns:Delete-DE-Req-IO-Type" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="BATCHTOTDELETE_IOPK_RES">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element minOccurs="0" name="DEDBATOT_MASTER-PK" type="tns:Detms_Bat_Master_PKType" />
+              <xs:element minOccurs="0" name="DEDBATOT_MASTER-IO" type="tns:Detms_Bat_Master_IOType" />
+              <xs:element minOccurs="0" maxOccurs="unbounded" name="FCUBS_ERROR_RESP" type="tns:ERRORType" />
+              <xs:element minOccurs="0" maxOccurs="unbounded" name="FCUBS_WARNING_RESP" type="tns:WARNINGType" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="CLOSEMJRNLTEMPLATE_FSFS_REQ">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Detms-Jrnl-Tmpl-Master-Full" type="tns:MultiJrnlTeml-Full-Type" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="CLOSEMJRNLTEMPLATE_FSFS_RES">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Detms-Jrnl-Tmpl-Master-Full" type="tns:MultiJrnlTeml-Full-Type" />
+              <xs:element minOccurs="0" maxOccurs="unbounded" name="FCUBS_ERROR_RESP" type="tns:ERRORType" />
+              <xs:element minOccurs="0" maxOccurs="unbounded" name="FCUBS_WARNING_RESP" type="tns:WARNINGType" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="CLOSEMJRNLTEMPLATE_IOPK_REQ">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Detms-Jrnl-Tmpl-Master-IO" type="tns:MultiJrnlTeml-Close-IO-Type" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="CLOSEMJRNLTEMPLATE_IOPK_RES">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element minOccurs="0" name="Detms-Jrnl-Tmpl-Master-PK" type="tns:MultiJrnlTeml-PK-Type" />
+              <xs:element minOccurs="0" name="Detms-Jrnl-Tmpl-Master-IO" type="tns:MultiJrnlTeml-Close-IO-Type" />
+              <xs:element minOccurs="0" maxOccurs="unbounded" name="FCUBS_ERROR_RESP" type="tns:ERRORType" />
+              <xs:element minOccurs="0" maxOccurs="unbounded" name="FCUBS_WARNING_RESP" type="tns:WARNINGType" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="CREATEMJRNLBOOK_FSFS_REQ">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Detbs-Jrnl-Txn-Master-Full" type="tns:MultiJrnlBook-Full-Type" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="CREATEMJRNLBOOK_FSFS_RES">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Detbs-Jrnl-Txn-Master-Full" type="tns:MultiJrnlBook-Full-Type" />
+              <xs:element minOccurs="0" maxOccurs="unbounded" name="FCUBS_ERROR_RESP" type="tns:ERRORType" />
+              <xs:element minOccurs="0" maxOccurs="unbounded" name="FCUBS_WARNING_RESP" type="tns:WARNINGType" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="CREATEMJRNLBOOK_IOPK_REQ">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Detbs-Jrnl-Txn-Master-IO" type="tns:MultiJrnlBook-Create-IO-Type" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="CREATEMJRNLBOOK_IOPK_RES">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element minOccurs="0" name="Detbs-Jrnl-Txn-Master-PK" type="tns:MultiJrnlBook-PK-Type" />
+              <xs:element minOccurs="0" name="Detbs-Jrnl-Txn-Master-IO" type="tns:MultiJrnlBook-Create-IO-Type" />
+              <xs:element minOccurs="0" maxOccurs="unbounded" name="FCUBS_ERROR_RESP" type="tns:ERRORType" />
+              <xs:element minOccurs="0" maxOccurs="unbounded" name="FCUBS_WARNING_RESP" type="tns:WARNINGType" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="CREATEMJRNLTEMPLATE_FSFS_REQ">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Detms-Jrnl-Tmpl-Master-Full" type="tns:MultiJrnlTeml-Full-Type" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="CREATEMJRNLTEMPLATE_FSFS_RES">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Detms-Jrnl-Tmpl-Master-Full" type="tns:MultiJrnlTeml-Full-Type" />
+              <xs:element minOccurs="0" maxOccurs="unbounded" name="FCUBS_ERROR_RESP" type="tns:ERRORType" />
+              <xs:element minOccurs="0" maxOccurs="unbounded" name="FCUBS_WARNING_RESP" type="tns:WARNINGType" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="CREATEMJRNLTEMPLATE_IOPK_REQ">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Detms-Jrnl-Tmpl-Master-IO" type="tns:MultiJrnlTeml-Create-IO-Type" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="CREATEMJRNLTEMPLATE_IOPK_RES">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element minOccurs="0" name="Detms-Jrnl-Tmpl-Master-PK" type="tns:MultiJrnlTeml-PK-Type" />
+              <xs:element minOccurs="0" name="Detms-Jrnl-Tmpl-Master-IO" type="tns:MultiJrnlTeml-Create-IO-Type" />
+              <xs:element minOccurs="0" maxOccurs="unbounded" name="FCUBS_ERROR_RESP" type="tns:ERRORType" />
+              <xs:element minOccurs="0" maxOccurs="unbounded" name="FCUBS_WARNING_RESP" type="tns:WARNINGType" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="CREATESINGLEJRNL_FSFS_REQ">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Jrnl-Log-Full" type="tns:SingleJrnl-Full-Type" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="CREATESINGLEJRNL_FSFS_RES">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Jrnl-Log-Full" type="tns:SingleJrnl-Full-Type" />
+              <xs:element minOccurs="0" name="FCUBS_ERROR_RESP" type="tns:ERRORType" />
+              <xs:element minOccurs="0" name="FCUBS_WARNING_RESP" type="tns:WARNINGType" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="CREATESINGLEJRNL_IOPK_REQ">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Jrnl-Log-IO" type="tns:SingleJrnl-Create-IO-Type" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="CREATESINGLEJRNL_IOPK_RES">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element minOccurs="0" name="Jrnl-Log-PK" type="tns:SingleJrnl-PK-Type" />
+              <xs:element minOccurs="0" name="Jrnl-Log-IO" type="tns:SingleJrnl-Create-IO-Type" />
+              <xs:element minOccurs="0" name="FCUBS_ERROR_RESP" type="tns:ERRORType" />
+              <xs:element minOccurs="0" name="FCUBS_WARNING_RESP" type="tns:WARNINGType" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="DELETEMJRNLBOOK_FSFS_REQ">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Detbs-Jrnl-Txn-Master-Full" type="tns:MultiJrnlBook-Full-Type" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="DELETEMJRNLBOOK_FSFS_RES">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Detbs-Jrnl-Txn-Master-Full" type="tns:MultiJrnlBook-Full-Type" />
+              <xs:element minOccurs="0" maxOccurs="unbounded" name="FCUBS_ERROR_RESP" type="tns:ERRORType" />
+              <xs:element minOccurs="0" maxOccurs="unbounded" name="FCUBS_WARNING_RESP" type="tns:WARNINGType" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="DELETEMJRNLBOOK_IOPK_REQ">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Detbs-Jrnl-Txn-Master-IO" type="tns:MultiJrnlBook-Delete-IO-Type" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="DELETEMJRNLBOOK_IOPK_RES">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element minOccurs="0" name="Detbs-Jrnl-Txn-Master-PK" type="tns:MultiJrnlBook-PK-Type" />
+              <xs:element minOccurs="0" name="Detbs-Jrnl-Txn-Master-IO" type="tns:MultiJrnlBook-Delete-IO-Type" />
+              <xs:element minOccurs="0" maxOccurs="unbounded" name="FCUBS_ERROR_RESP" type="tns:ERRORType" />
+              <xs:element minOccurs="0" maxOccurs="unbounded" name="FCUBS_WARNING_RESP" type="tns:WARNINGType" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="DELETEMJRNLTEMPLATE_FSFS_REQ">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Detms-Jrnl-Tmpl-Master-Full" type="tns:MultiJrnlTeml-Full-Type" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="DELETEMJRNLTEMPLATE_FSFS_RES">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Detms-Jrnl-Tmpl-Master-Full" type="tns:MultiJrnlTeml-Full-Type" />
+              <xs:element minOccurs="0" maxOccurs="unbounded" name="FCUBS_ERROR_RESP" type="tns:ERRORType" />
+              <xs:element minOccurs="0" maxOccurs="unbounded" name="FCUBS_WARNING_RESP" type="tns:WARNINGType" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="DELETEMJRNLTEMPLATE_IOPK_REQ">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Detms-Jrnl-Tmpl-Master-IO" type="tns:MultiJrnlTeml-Delete-IO-Type" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="DELETEMJRNLTEMPLATE_IOPK_RES">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element minOccurs="0" name="Detms-Jrnl-Tmpl-Master-PK" type="tns:MultiJrnlTeml-PK-Type" />
+              <xs:element minOccurs="0" name="Detms-Jrnl-Tmpl-Master-IO" type="tns:MultiJrnlTeml-Delete-IO-Type" />
+              <xs:element minOccurs="0" maxOccurs="unbounded" name="FCUBS_ERROR_RESP" type="tns:ERRORType" />
+              <xs:element minOccurs="0" maxOccurs="unbounded" name="FCUBS_WARNING_RESP" type="tns:WARNINGType" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="DELETESINGLEJRNL_FSFS_REQ">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Jrnl-Log-Full" type="tns:SingleJrnl-Full-Type" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="DELETESINGLEJRNL_FSFS_RES">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Jrnl-Log-Full" type="tns:SingleJrnl-Full-Type" />
+              <xs:element minOccurs="0" name="FCUBS_ERROR_RESP" type="tns:ERRORType" />
+              <xs:element minOccurs="0" name="FCUBS_WARNING_RESP" type="tns:WARNINGType" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="DELETESINGLEJRNL_IOPK_REQ">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Jrnl-Log-IO" type="tns:SingleJrnl-Delete-IO-Type" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="DELETESINGLEJRNL_IOPK_RES">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element minOccurs="0" name="Jrnl-Log-PK" type="tns:SingleJrnl-PK-Type" />
+              <xs:element minOccurs="0" name="Jrnl-Log-IO" type="tns:SingleJrnl-Delete-IO-Type" />
+              <xs:element minOccurs="0" name="FCUBS_ERROR_RESP" type="tns:ERRORType" />
+              <xs:element minOccurs="0" name="FCUBS_WARNING_RESP" type="tns:WARNINGType" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="MODIFYMJRNLBOOK_FSFS_REQ">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Detbs-Jrnl-Txn-Master-Full" type="tns:MultiJrnlBook-Full-Type" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="MODIFYMJRNLBOOK_FSFS_RES">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Detbs-Jrnl-Txn-Master-Full" type="tns:MultiJrnlBook-Full-Type" />
+              <xs:element minOccurs="0" maxOccurs="unbounded" name="FCUBS_ERROR_RESP" type="tns:ERRORType" />
+              <xs:element minOccurs="0" maxOccurs="unbounded" name="FCUBS_WARNING_RESP" type="tns:WARNINGType" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="MODIFYMJRNLBOOK_IOPK_REQ">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Detbs-Jrnl-Txn-Master-IO" type="tns:MultiJrnlBook-Modify-IO-Type" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="MODIFYMJRNLBOOK_IOPK_RES">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element minOccurs="0" name="Detbs-Jrnl-Txn-Master-PK" type="tns:MultiJrnlBook-PK-Type" />
+              <xs:element minOccurs="0" name="Detbs-Jrnl-Txn-Master-IO" type="tns:MultiJrnlBook-Modify-IO-Type" />
+              <xs:element minOccurs="0" maxOccurs="unbounded" name="FCUBS_ERROR_RESP" type="tns:ERRORType" />
+              <xs:element minOccurs="0" maxOccurs="unbounded" name="FCUBS_WARNING_RESP" type="tns:WARNINGType" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="MODIFYMJRNLTEMPLATE_FSFS_REQ">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Detms-Jrnl-Tmpl-Master-Full" type="tns:MultiJrnlTeml-Full-Type" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="MODIFYMJRNLTEMPLATE_FSFS_RES">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Detms-Jrnl-Tmpl-Master-Full" type="tns:MultiJrnlTeml-Full-Type" />
+              <xs:element minOccurs="0" maxOccurs="unbounded" name="FCUBS_ERROR_RESP" type="tns:ERRORType" />
+              <xs:element minOccurs="0" maxOccurs="unbounded" name="FCUBS_WARNING_RESP" type="tns:WARNINGType" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="MODIFYMJRNLTEMPLATE_IOPK_REQ">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Detms-Jrnl-Tmpl-Master-IO" type="tns:MultiJrnlTeml-Modify-IO-Type" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="MODIFYMJRNLTEMPLATE_IOPK_RES">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element minOccurs="0" name="Detms-Jrnl-Tmpl-Master-PK" type="tns:MultiJrnlTeml-PK-Type" />
+              <xs:element minOccurs="0" name="Detms-Jrnl-Tmpl-Master-IO" type="tns:MultiJrnlTeml-Modify-IO-Type" />
+              <xs:element minOccurs="0" maxOccurs="unbounded" name="FCUBS_ERROR_RESP" type="tns:ERRORType" />
+              <xs:element minOccurs="0" maxOccurs="unbounded" name="FCUBS_WARNING_RESP" type="tns:WARNINGType" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="MULTIAUTHORIZE_FSFS_REQ">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Multi-Offset-Auth" type="tns:Detbs_Multi_Auth_InputFullType" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="MULTIAUTHORIZE_FSFS_RES">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Multi-Offset-Auth" type="tns:Detbs_Multi_Auth_InputFullType" />
+              <xs:element minOccurs="0" maxOccurs="unbounded" name="FCUBS_ERROR_RESP" type="tns:ERRORType" />
+              <xs:element minOccurs="0" maxOccurs="unbounded" name="FCUBS_WARNING_RESP" type="tns:WARNINGType" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="MULTIAUTHORIZE_IOPK_REQ">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Multi-Offset-Auth-IO" type="tns:Detbs_Multi_Auth_Input_IO_Type" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="MULTIAUTHORIZE_IOPK_RES">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element minOccurs="0" name="Multi-Offset-Auth-PK" type="tns:Detbs_Multi_Auth_PKType" />
+              <xs:element minOccurs="0" name="Multi-Offset-Auth-IO" type="tns:Detbs_Multi_Auth_Input_IO_Type" />
+              <xs:element minOccurs="0" maxOccurs="unbounded" name="FCUBS_ERROR_RESP" type="tns:ERRORType" />
+              <xs:element minOccurs="0" maxOccurs="unbounded" name="FCUBS_WARNING_RESP" type="tns:WARNINGType" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="MULTIDELETE_FSFS_REQ">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Multi-Offset-Master" type="tns:Detbs_Jrnl_Multi_Type_InputFullType" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="MULTIDELETE_FSFS_RES">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Multi-Offset-Master" type="tns:Detbs_Jrnl_Multi_Type_InputFullType" />
+              <xs:element minOccurs="0" maxOccurs="unbounded" name="FCUBS_ERROR_RESP" type="tns:ERRORType" />
+              <xs:element minOccurs="0" maxOccurs="unbounded" name="FCUBS_WARNING_RESP" type="tns:WARNINGType" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="MULTIDELETE_IOPK_REQ">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Multi-Offset-Master-IO" type="tns:Multi-DE-Req-IO-Type" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="MULTIDELETE_IOPK_RES">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element minOccurs="0" name="Multi-Offset-Master-PK" type="tns:Detbs_Multi_PKType" />
+              <xs:element minOccurs="0" name="Multi-Offset-Master-IO" type="tns:Multi-DE-Req-IO-Type" />
+              <xs:element minOccurs="0" maxOccurs="unbounded" name="FCUBS_ERROR_RESP" type="tns:ERRORType" />
+              <xs:element minOccurs="0" maxOccurs="unbounded" name="FCUBS_WARNING_RESP" type="tns:WARNINGType" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="MULTINEW_FSFS_REQ">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Multi-Offset-Master" type="tns:Detbs_Jrnl_Multi_Type_InputFullType" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="MULTINEW_FSFS_RES">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Multi-Offset-Master" type="tns:Detbs_Jrnl_Multi_Type_InputFullType" />
+              <xs:element minOccurs="0" maxOccurs="unbounded" name="FCUBS_ERROR_RESP" type="tns:ERRORType" />
+              <xs:element minOccurs="0" maxOccurs="unbounded" name="FCUBS_WARNING_RESP" type="tns:WARNINGType" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="MULTINEW_IOPK_REQ">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Multi-Offset-Master-IO" type="tns:Multi-DE-Req-IO-Type" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="MULTINEW_IOPK_RES">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element minOccurs="0" name="Multi-Offset-Master-PK" type="tns:Detbs_Multi_PKType" />
+              <xs:element minOccurs="0" name="Multi-Offset-Master-IO" type="tns:Multi-DE-Req-IO-Type" />
+              <xs:element minOccurs="0" maxOccurs="unbounded" name="FCUBS_ERROR_RESP" type="tns:ERRORType" />
+              <xs:element minOccurs="0" maxOccurs="unbounded" name="FCUBS_WARNING_RESP" type="tns:WARNINGType" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="QUERYMJRNLBOOK_IOFS_REQ">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Detbs-Jrnl-Txn-Master-IO" type="tns:MultiJrnlBook-Query-IO-Type" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="QUERYMJRNLBOOK_IOFS_RES">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element minOccurs="0" name="Detbs-Jrnl-Txn-Master-IO" type="tns:MultiJrnlBook-Query-IO-Type" />
+              <xs:element minOccurs="0" name="Detbs-Jrnl-Txn-Master-Full" type="tns:MultiJrnlBook-Full-Type" />
+              <xs:element minOccurs="0" maxOccurs="unbounded" name="FCUBS_ERROR_RESP" type="tns:ERRORType" />
+              <xs:element minOccurs="0" maxOccurs="unbounded" name="FCUBS_WARNING_RESP" type="tns:WARNINGType" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="QUERYMJRNLTEMPLATE_IOFS_REQ">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Detms-Jrnl-Tmpl-Master-IO" type="tns:MultiJrnlTeml-Query-IO-Type" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="QUERYMJRNLTEMPLATE_IOFS_RES">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element minOccurs="0" name="Detms-Jrnl-Tmpl-Master-IO" type="tns:MultiJrnlTeml-Query-IO-Type" />
+              <xs:element minOccurs="0" name="Detms-Jrnl-Tmpl-Master-Full" type="tns:MultiJrnlTeml-Full-Type" />
+              <xs:element minOccurs="0" maxOccurs="unbounded" name="FCUBS_ERROR_RESP" type="tns:ERRORType" />
+              <xs:element minOccurs="0" maxOccurs="unbounded" name="FCUBS_WARNING_RESP" type="tns:WARNINGType" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="QUERYSINGLEJRNL_IOFS_REQ">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Jrnl-Log-IO" type="tns:SingleJrnl-Query-IO-Type" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="QUERYSINGLEJRNL_IOFS_RES">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element minOccurs="0" name="Jrnl-Log-IO" type="tns:SingleJrnl-Query-IO-Type" />
+              <xs:element minOccurs="0" name="Jrnl-Log-Full" type="tns:SingleJrnl-Full-Type" />
+              <xs:element minOccurs="0" name="FCUBS_ERROR_RESP" type="tns:ERRORType" />
+              <xs:element minOccurs="0" name="FCUBS_WARNING_RESP" type="tns:WARNINGType" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="REVERSECOMMONREVERSAL_FSFS_REQ">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Acvws-All-Ac-Entries-Full" type="tns:CommonReversal-Full-Type" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="REVERSECOMMONREVERSAL_FSFS_RES">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Acvws-All-Ac-Entries-Full" type="tns:CommonReversal-Full-Type" />
+              <xs:element minOccurs="0" maxOccurs="unbounded" name="FCUBS_ERROR_RESP" type="tns:ERRORType" />
+              <xs:element minOccurs="0" maxOccurs="unbounded" name="FCUBS_WARNING_RESP" type="tns:WARNINGType" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="REVERSECOMMONREVERSAL_IOPK_REQ">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Acvws-All-Ac-Entries-IO" type="tns:CommonReversal-Reverse-IO-Type" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="REVERSECOMMONREVERSAL_IOPK_RES">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element minOccurs="0" name="Acvws-All-Ac-Entries-PK" type="tns:CommonReversal-PK-Type" />
+              <xs:element minOccurs="0" name="Acvws-All-Ac-Entries-IO" type="tns:CommonReversal-Reverse-IO-Type" />
+              <xs:element minOccurs="0" maxOccurs="unbounded" name="FCUBS_ERROR_RESP" type="tns:ERRORType" />
+              <xs:element minOccurs="0" maxOccurs="unbounded" name="FCUBS_WARNING_RESP" type="tns:WARNINGType" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SINGLEAUTHORIZE_FSFS_REQ">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Single-Auth-Details" type="tns:Detbs_Jrnl_Auth_InputFullType" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SINGLEAUTHORIZE_FSFS_RES">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Single-Auth-Details" type="tns:Detbs_Jrnl_Auth_InputFullType" />
+              <xs:element minOccurs="0" maxOccurs="unbounded" name="FCUBS_ERROR_RESP" type="tns:ERRORType" />
+              <xs:element minOccurs="0" maxOccurs="unbounded" name="FCUBS_WARNING_RESP" type="tns:WARNINGType" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SINGLEAUTHORIZE_IOPK_REQ">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Single-Auth-Details-IO" type="tns:Detbs_Jrnl_Auth_InputFullType" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SINGLEAUTHORIZE_IOPK_RES">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element minOccurs="0" name="Single-Auth-Details-PK" type="tns:Detbs_jrnl_Auth_PKType" />
+              <xs:element minOccurs="0" name="Single-Auth-Details-IO" type="tns:Detbs_Jrnl_Auth_Input_IO_Type" />
+              <xs:element minOccurs="0" maxOccurs="unbounded" name="FCUBS_ERROR_RESP" type="tns:ERRORType" />
+              <xs:element minOccurs="0" maxOccurs="unbounded" name="FCUBS_WARNING_RESP" type="tns:WARNINGType" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SINGLEDELETE_FSFS_REQ">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Jrnl-Log" type="tns:Detbs_Jrnl_Log_Type_InputFullType" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SINGLEDELETE_FSFS_RES">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Jrnl-Log" type="tns:Detbs_Jrnl_Log_Type_InputFullType" />
+              <xs:element minOccurs="0" maxOccurs="unbounded" name="FCUBS_ERROR_RESP" type="tns:ERRORType" />
+              <xs:element minOccurs="0" maxOccurs="unbounded" name="FCUBS_WARNING_RESP" type="tns:WARNINGType" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SINGLEDELETE_IOPK_REQ">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Jrnl-Log-IO" type="tns:Detbs_Jrnl_Log_IO_InputFullType" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SINGLEDELETE_IOPK_RES">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element minOccurs="0" name="Jrnl-Log-PK" type="tns:Detbs_jrnl_Delete_PKType" />
+              <xs:element minOccurs="0" name="Jrnl-Log-IO" type="tns:Detbs_Jrnl_Log_IO_InputFullType" />
+              <xs:element minOccurs="0" maxOccurs="unbounded" name="FCUBS_ERROR_RESP" type="tns:ERRORType" />
+              <xs:element minOccurs="0" maxOccurs="unbounded" name="FCUBS_WARNING_RESP" type="tns:WARNINGType" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SINGLENEW_FSFS_REQ">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Jrnl-Log" type="tns:Detbs_Jrnl_Log_Type_InputFullType" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SINGLENEW_FSFS_RES">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Jrnl-Log" type="tns:Detbs_Jrnl_Log_Type_InputFullType" />
+              <xs:element minOccurs="0" maxOccurs="unbounded" name="FCUBS_ERROR_RESP" type="tns:ERRORType" />
+              <xs:element minOccurs="0" maxOccurs="unbounded" name="FCUBS_WARNING_RESP" type="tns:WARNINGType" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SINGLENEW_IOPK_REQ">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Jrnl-Log-IO" type="tns:Detbs_Jrnl_Log_IO_InputFullType" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SINGLENEW_IOPK_RES">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FCUBS_HEADER" type="tns:FCUBS_HEADERType" />
+        <xs:element name="FCUBS_BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element minOccurs="0" name="Jrnl-Log-PK" type="tns:Detbs_jrnl_PKType" />
+              <xs:element minOccurs="0" name="Jrnl-Log-IO" type="tns:Detbs_Jrnl_Log_IO_InputFullType" />
+              <xs:element minOccurs="0" maxOccurs="unbounded" name="FCUBS_ERROR_RESP" type="tns:ERRORType" />
+              <xs:element minOccurs="0" maxOccurs="unbounded" name="FCUBS_WARNING_RESP" type="tns:WARNINGType" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:complexType name="FCUBS_NotifHeaderType">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="SOURCE" type="xs:string" />
+      <xs:element name="MSGID" type="xs:string" />
+      <xs:element name="NOTIF_REF_NO" type="xs:string" />
+      <xs:element name="BRANCH" type="xs:string" />
+      <xs:element name="NOTIF_CODE" type="xs:string" />
+      <xs:element minOccurs="0" name="DESTINATION" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="FCUBS_HEADERType">
+    <xs:sequence>
+      <xs:element name="SOURCE" type="xs:string" />
+      <xs:element name="UBSCOMP" type="tns:UBSCOMPType" />
+      <xs:element minOccurs="0" name="MSGID" type="xs:string" />
+      <xs:element minOccurs="0" name="CORRELID" type="xs:string" />
+      <xs:element name="USERID" type="xs:string" />
+      <xs:element name="BRANCH" type="xs:string" />
+      <xs:element minOccurs="0" name="MODULEID" type="xs:string" />
+      <xs:element name="SERVICE" nillable="true" type="xs:string" />
+      <xs:element name="OPERATION" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="SOURCE_OPERATION" type="xs:string" />
+      <xs:element minOccurs="0" name="SOURCE_USERID" type="xs:string" />
+      <xs:element minOccurs="0" name="DESTINATION" type="xs:string" />
+      <xs:element minOccurs="0" name="MULTITRIPID" type="xs:string" />
+      <xs:element minOccurs="0" name="FUNCTIONID" type="xs:string" />
+      <xs:element minOccurs="0" name="ACTION" type="xs:string" />
+      <xs:element minOccurs="0" name="MSGSTAT" type="tns:MsgStatType" />
+      <xs:element minOccurs="0" name="PASSWORD" type="xs:string" />
+      <xs:element minOccurs="0" name="ADDL">
+        <xs:complexType>
+          <xs:sequence>
+            <xs:element minOccurs="0" maxOccurs="unbounded" name="PARAM">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="NAME" type="xs:string" />
+                  <xs:element name="VALUE" type="xs:string" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+          </xs:sequence>
+        </xs:complexType>
+      </xs:element>
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="ERRORType">
+    <xs:sequence>
+      <xs:element maxOccurs="unbounded" name="ERROR" type="tns:ERRORDETAILSType" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="ERRORDETAILSType">
+    <xs:sequence>
+      <xs:element name="ECODE" type="xs:string" />
+      <xs:element name="EDESC" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="WARNINGType">
+    <xs:sequence>
+      <xs:element maxOccurs="unbounded" name="WARNING" type="tns:WARNINGDETAILSType" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="WARNINGDETAILSType">
+    <xs:sequence>
+      <xs:element name="WCODE" type="xs:string" />
+      <xs:element name="WDESC" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="Accsigdetails-Rollover-IO-Type">
+    <xs:sequence>
+      <xs:element name="BRN" type="xs:string" />
+      <xs:element name="ACC" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="Accsigdetails-Confirm-IO-Type">
+    <xs:sequence>
+      <xs:element name="BRN" type="xs:string" />
+      <xs:element name="ACC" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="CUSTMISType">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="MISGRP" type="xs:string" />
+      <xs:element minOccurs="0" name="LINKGRP" type="xs:string" />
+      <xs:element minOccurs="0" name="CUSTMIS1" type="xs:string" />
+      <xs:element minOccurs="0" name="CUSTMIS2" type="xs:string" />
+      <xs:element minOccurs="0" name="CUSTMIS3" type="xs:string" />
+      <xs:element minOccurs="0" name="CUSTMIS4" type="xs:string" />
+      <xs:element minOccurs="0" name="CUSTMIS5" type="xs:string" />
+      <xs:element minOccurs="0" name="CUSTMIS6" type="xs:string" />
+      <xs:element minOccurs="0" name="CUSTMIS7" type="xs:string" />
+      <xs:element minOccurs="0" name="CUSTMIS8" type="xs:string" />
+      <xs:element minOccurs="0" name="CUSTMIS9" type="xs:string" />
+      <xs:element minOccurs="0" name="CUSTMIS10" type="xs:string" />
+      <xs:element minOccurs="0" name="COMPMIS1" type="xs:string" />
+      <xs:element minOccurs="0" name="COMPMIS2" type="xs:string" />
+      <xs:element minOccurs="0" name="COMPMIS3" type="xs:string" />
+      <xs:element minOccurs="0" name="COMPMIS4" type="xs:string" />
+      <xs:element minOccurs="0" name="COMPMIS5" type="xs:string" />
+      <xs:element minOccurs="0" name="COMPMIS6" type="xs:string" />
+      <xs:element minOccurs="0" name="COMPMIS7" type="xs:string" />
+      <xs:element minOccurs="0" name="COMPMIS8" type="xs:string" />
+      <xs:element minOccurs="0" name="COMPMIS9" type="xs:string" />
+      <xs:element minOccurs="0" name="COMPMIS10" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="Accsigdetails-Delete-IO-Type">
+    <xs:sequence>
+      <xs:element name="BRN" type="xs:string" />
+      <xs:element name="ACC" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="MISDETAILSRESType">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="RTFLAG" type="xs:string" />
+      <xs:element minOccurs="0" name="POOLCD" type="xs:string" />
+      <xs:element minOccurs="0" name="PROCFLG" type="xs:string" />
+      <xs:element minOccurs="0" name="REFRT" type="xs:decimal" />
+      <xs:element minOccurs="0" name="REFRTTYPE" type="xs:string" />
+      <xs:element minOccurs="0" name="CALCMETH" type="xs:string" />
+      <xs:element minOccurs="0" name="CCY" type="xs:string" />
+      <xs:element minOccurs="0" name="REFRTCD" type="xs:string" />
+      <xs:element minOccurs="0" name="REFRTSPRD" type="xs:decimal" />
+      <xs:element minOccurs="0" name="RELACC" type="xs:string" />
+      <xs:element minOccurs="0" name="RELREF" type="xs:string" />
+      <xs:element minOccurs="0" name="MISGRPTXN" type="xs:string" />
+      <xs:element minOccurs="0" name="MISHD" type="xs:string" />
+      <xs:element minOccurs="0" name="MISGRPCOMP" type="xs:string" />
+      <xs:element minOccurs="0" name="TXNMIS1" type="xs:string" />
+      <xs:element minOccurs="0" name="TXNMIS2" type="xs:string" />
+      <xs:element minOccurs="0" name="TXNMIS3" type="xs:string" />
+      <xs:element minOccurs="0" name="TXNMIS4" type="xs:string" />
+      <xs:element minOccurs="0" name="TXNMIS5" type="xs:string" />
+      <xs:element minOccurs="0" name="TXNMIS6" type="xs:string" />
+      <xs:element minOccurs="0" name="TXNMIS7" type="xs:string" />
+      <xs:element minOccurs="0" name="TXNMIS8" type="xs:string" />
+      <xs:element minOccurs="0" name="TXNMIS9" type="xs:string" />
+      <xs:element minOccurs="0" name="TXNMIS10" type="xs:string" />
+      <xs:element minOccurs="0" name="UNTYPE" type="xs:string" />
+      <xs:element minOccurs="0" name="COMPMIS1" type="xs:string" />
+      <xs:element minOccurs="0" name="COMPMIS2" type="xs:string" />
+      <xs:element minOccurs="0" name="COMPMIS3" type="xs:string" />
+      <xs:element minOccurs="0" name="COMPMIS4" type="xs:string" />
+      <xs:element minOccurs="0" name="COMPMIS5" type="xs:string" />
+      <xs:element minOccurs="0" name="COMPMIS6" type="xs:string" />
+      <xs:element minOccurs="0" name="COMPMIS7" type="xs:string" />
+      <xs:element minOccurs="0" name="COMPMIS8" type="xs:string" />
+      <xs:element minOccurs="0" name="COMPMIS9" type="xs:string" />
+      <xs:element minOccurs="0" name="COMPMIS10" type="xs:string" />
+      <xs:element minOccurs="0" name="COSTCOD1" type="xs:string" />
+      <xs:element minOccurs="0" name="COSTCOD2" type="xs:string" />
+      <xs:element minOccurs="0" name="COSTCOD3" type="xs:string" />
+      <xs:element minOccurs="0" name="COSTCOD4" type="xs:string" />
+      <xs:element minOccurs="0" name="COSTCOD5" type="xs:string" />
+      <xs:element minOccurs="0" name="CUST" type="xs:string" />
+      <xs:element minOccurs="0" name="FUNDMIS1" type="xs:string" />
+      <xs:element minOccurs="0" name="FUNDMIS2" type="xs:string" />
+      <xs:element minOccurs="0" name="FUNDMIS3" type="xs:string" />
+      <xs:element minOccurs="0" name="FUNDMIS4" type="xs:string" />
+      <xs:element minOccurs="0" name="FUNDMIS5" type="xs:string" />
+      <xs:element minOccurs="0" name="FUNDMIS6" type="xs:string" />
+      <xs:element minOccurs="0" name="FUNDMIS7" type="xs:string" />
+      <xs:element minOccurs="0" name="FUNDMIS8" type="xs:string" />
+      <xs:element minOccurs="0" name="FUNDMIS9" type="xs:string" />
+      <xs:element minOccurs="0" name="FUNDMIS10" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="MISAMENDDetails">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="CONTREF" type="xs:string" />
+      <xs:element name="RTYPE" type="xs:string" />
+      <xs:element name="RCODE" type="xs:string" />
+      <xs:element name="SPD" type="xs:decimal" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="Accsigdetails-Close-IO-Type">
+    <xs:sequence>
+      <xs:element name="BRN" type="xs:string" />
+      <xs:element name="ACC" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="MIMAINTACCType">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="MISGRP" type="xs:string" />
+      <xs:element minOccurs="0" name="RTFLAG" type="xs:string" />
+      <xs:element minOccurs="0" name="LINKGRP" type="xs:string" />
+      <xs:element minOccurs="0" name="POOLCD" type="xs:string" />
+      <xs:element minOccurs="0" name="REFRTCD" type="xs:string" />
+      <xs:element minOccurs="0" name="REFRTSPRD" type="xs:decimal" />
+      <xs:element minOccurs="0" name="REFRTTYPE" type="xs:string" />
+      <xs:element minOccurs="0" name="CALCMETH" type="xs:integer" />
+      <xs:element minOccurs="0" name="TXNMIS1" type="xs:string" />
+      <xs:element minOccurs="0" name="TXNMIS2" type="xs:string" />
+      <xs:element minOccurs="0" name="TXNMIS3" type="xs:string" />
+      <xs:element minOccurs="0" name="TXNMIS4" type="xs:string" />
+      <xs:element minOccurs="0" name="TXNMIS5" type="xs:string" />
+      <xs:element minOccurs="0" name="TXNMIS6" type="xs:string" />
+      <xs:element minOccurs="0" name="TXNMIS7" type="xs:string" />
+      <xs:element minOccurs="0" name="TXNMIS8" type="xs:string" />
+      <xs:element minOccurs="0" name="TXNMIS9" type="xs:string" />
+      <xs:element minOccurs="0" name="TXNMIS10" type="xs:string" />
+      <xs:element minOccurs="0" name="COMPMIS1" type="xs:string" />
+      <xs:element minOccurs="0" name="COMPMIS2" type="xs:string" />
+      <xs:element minOccurs="0" name="COMPMIS3" type="xs:string" />
+      <xs:element minOccurs="0" name="COMPMIS4" type="xs:string" />
+      <xs:element minOccurs="0" name="COMPMIS5" type="xs:string" />
+      <xs:element minOccurs="0" name="COMPMIS6" type="xs:string" />
+      <xs:element minOccurs="0" name="COMPMIS7" type="xs:string" />
+      <xs:element minOccurs="0" name="COMPMIS8" type="xs:string" />
+      <xs:element minOccurs="0" name="COMPMIS9" type="xs:string" />
+      <xs:element minOccurs="0" name="COMPMIS10" type="xs:string" />
+      <xs:element minOccurs="0" name="COSTCOD1" type="xs:string" />
+      <xs:element minOccurs="0" name="COSTCOD2" type="xs:string" />
+      <xs:element minOccurs="0" name="COSTCOD3" type="xs:string" />
+      <xs:element minOccurs="0" name="COSTCOD4" type="xs:string" />
+      <xs:element minOccurs="0" name="COSTCOD5" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="MISRefineRateDetails">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="UNITREF" type="xs:string" />
+      <xs:element name="BKDATE" type="xs:anySimpleType" />
+      <xs:element minOccurs="0" name="EFFDT" type="xs:anySimpleType" />
+      <xs:element name="REFRT" type="xs:decimal" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="MISCHANGELOGDetails">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="BRN" type="xs:string" />
+      <xs:element minOccurs="0" name="REFNO" type="xs:string" />
+      <xs:element minOccurs="0" name="MIS" type="xs:anySimpleType" />
+      <xs:element minOccurs="0" name="TXNDT" type="xs:string" />
+      <xs:element name="OLDMIS" type="xs:string" />
+      <xs:element name="NEWMIS" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="MISDETAILSType">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="BRANCH" type="xs:string" />
+      <xs:element minOccurs="0" name="CUSTNO" type="xs:string" />
+      <xs:element minOccurs="0" name="MISGRP" type="xs:string" />
+      <xs:element minOccurs="0" name="REL_REF" type="xs:string" />
+      <xs:element minOccurs="0" name="REL_ACC" type="xs:string" />
+      <xs:element minOccurs="0" name="MISHD" type="xs:string" />
+      <xs:element minOccurs="0" name="POOLCD" type="xs:string" />
+      <xs:element minOccurs="0" name="REFRT" type="xs:decimal" />
+      <xs:element minOccurs="0" name="REFRTTYPE" type="xs:string" />
+      <xs:element minOccurs="0" name="REFXRT" type="xs:string" />
+      <xs:element minOccurs="0" name="CALCMETH" type="xs:integer" />
+      <xs:element minOccurs="0" name="MISGRPTXN" type="xs:string" />
+      <xs:element minOccurs="0" name="REFRTCD" type="xs:string" />
+      <xs:element minOccurs="0" name="REFRTSPRD" type="xs:decimal" />
+      <xs:element minOccurs="0" name="FUNDMIS1" type="xs:string" />
+      <xs:element minOccurs="0" name="FUNDMIS2" type="xs:string" />
+      <xs:element minOccurs="0" name="FUNDMIS3" type="xs:string" />
+      <xs:element minOccurs="0" name="FUNDMIS4" type="xs:string" />
+      <xs:element minOccurs="0" name="FUNDMIS5" type="xs:string" />
+      <xs:element minOccurs="0" name="FUNDMIS6" type="xs:string" />
+      <xs:element minOccurs="0" name="FUNDMIS7" type="xs:string" />
+      <xs:element minOccurs="0" name="FUNDMIS8" type="xs:string" />
+      <xs:element minOccurs="0" name="FUNDMIS9" type="xs:string" />
+      <xs:element minOccurs="0" name="FUNDMIS10" type="xs:string" />
+      <xs:element minOccurs="0" name="MISGRPCOMP" type="xs:string" />
+      <xs:element minOccurs="0" name="COMPMIS1" type="xs:string" />
+      <xs:element minOccurs="0" name="COMPMIS2" type="xs:string" />
+      <xs:element minOccurs="0" name="COMPMIS3" type="xs:string" />
+      <xs:element minOccurs="0" name="COMPMIS4" type="xs:string" />
+      <xs:element minOccurs="0" name="COMPMIS5" type="xs:string" />
+      <xs:element minOccurs="0" name="COMPMIS6" type="xs:string" />
+      <xs:element minOccurs="0" name="COMPMIS7" type="xs:string" />
+      <xs:element minOccurs="0" name="COMPMIS8" type="xs:string" />
+      <xs:element minOccurs="0" name="COMPMIS9" type="xs:string" />
+      <xs:element minOccurs="0" name="COMPMIS10" type="xs:string" />
+      <xs:element minOccurs="0" name="COSTCOD1" type="xs:string" />
+      <xs:element minOccurs="0" name="COSTCOD2" type="xs:string" />
+      <xs:element minOccurs="0" name="COSTCOD3" type="xs:string" />
+      <xs:element minOccurs="0" name="COSTCOD4" type="xs:string" />
+      <xs:element minOccurs="0" name="COSTCOD5" type="xs:string" />
+      <xs:element minOccurs="0" name="LINKGRP" type="xs:string" />
+      <xs:element minOccurs="0" name="CCY" type="xs:string" />
+      <xs:element minOccurs="0" name="RTFLAG" type="xs:string" />
+      <xs:element minOccurs="0" name="PROCFLG" type="xs:string" />
+      <xs:element minOccurs="0" name="TXNMIS1" type="xs:string" />
+      <xs:element minOccurs="0" name="TXNMIS2" type="xs:string" />
+      <xs:element minOccurs="0" name="TXNMIS3" type="xs:string" />
+      <xs:element minOccurs="0" name="TXNMIS4" type="xs:string" />
+      <xs:element minOccurs="0" name="TXNMIS5" type="xs:string" />
+      <xs:element minOccurs="0" name="TXNMIS6" type="xs:string" />
+      <xs:element minOccurs="0" name="TXNMIS7" type="xs:string" />
+      <xs:element minOccurs="0" name="TXNMIS8" type="xs:string" />
+      <xs:element minOccurs="0" name="TXNMIS9" type="xs:string" />
+      <xs:element minOccurs="0" name="TXNMIS10" type="xs:string" />
+      <xs:element minOccurs="0" name="FUNDMIS1LBL1" type="xs:string" />
+      <xs:element minOccurs="0" name="FUNDMIS2LBL2" type="xs:string" />
+      <xs:element minOccurs="0" name="FUNDMIS3LBL3" type="xs:string" />
+      <xs:element minOccurs="0" name="FUNDMIS4LBL4" type="xs:string" />
+      <xs:element minOccurs="0" name="FUNDMIS5LBL5" type="xs:string" />
+      <xs:element minOccurs="0" name="FUNDMIS6LBL6" type="xs:string" />
+      <xs:element minOccurs="0" name="FUNDMIS7LBL7" type="xs:string" />
+      <xs:element minOccurs="0" name="FUNDMIS8LBL8" type="xs:string" />
+      <xs:element minOccurs="0" name="FUNDMIS9LBL9" type="xs:string" />
+      <xs:element minOccurs="0" name="FUNDMIS10LBL10" type="xs:string" />
+      <xs:element minOccurs="0" name="COMPMIS1LBL1" type="xs:string" />
+      <xs:element minOccurs="0" name="COMPMIS2LBL2" type="xs:string" />
+      <xs:element minOccurs="0" name="COMPMIS3LBL3" type="xs:string" />
+      <xs:element minOccurs="0" name="COMPMIS4LBL4" type="xs:string" />
+      <xs:element minOccurs="0" name="COMPMIS5LBL5" type="xs:string" />
+      <xs:element minOccurs="0" name="COMPMIS6LBL6" type="xs:string" />
+      <xs:element minOccurs="0" name="COMPMIS7LBL7" type="xs:string" />
+      <xs:element minOccurs="0" name="COMPMIS8LBL8" type="xs:string" />
+      <xs:element minOccurs="0" name="COMPMIS9LBL9" type="xs:string" />
+      <xs:element minOccurs="0" name="COMPMIS10LBL10" type="xs:string" />
+      <xs:element minOccurs="0" name="TXNMIS1LBL1" type="xs:string" />
+      <xs:element minOccurs="0" name="TXNMIS2LBL2" type="xs:string" />
+      <xs:element minOccurs="0" name="TXNMIS3LBL3" type="xs:string" />
+      <xs:element minOccurs="0" name="TXNMIS4LBL4" type="xs:string" />
+      <xs:element minOccurs="0" name="TXNMIS5LBL5" type="xs:string" />
+      <xs:element minOccurs="0" name="TXNMIS6LBL6" type="xs:string" />
+      <xs:element minOccurs="0" name="TXNMIS7LBL7" type="xs:string" />
+      <xs:element minOccurs="0" name="TXNMIS8LBL8" type="xs:string" />
+      <xs:element minOccurs="0" name="TXNMIS9LBL9" type="xs:string" />
+      <xs:element minOccurs="0" name="TXNMIS10LBL10" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="MISDETAILSREQType">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="RTFLAG" type="xs:string" />
+      <xs:element minOccurs="0" name="POOLCD" type="xs:string" />
+      <xs:element minOccurs="0" name="PROCFLG" type="xs:string" />
+      <xs:element minOccurs="0" name="REFRTTYPE" type="xs:string" />
+      <xs:element minOccurs="0" name="CALCMETH" type="xs:string" />
+      <xs:element minOccurs="0" name="CCY" type="xs:string" />
+      <xs:element minOccurs="0" name="REFRTSPRD" type="xs:decimal" />
+      <xs:element minOccurs="0" name="RELACC" type="xs:string" />
+      <xs:element minOccurs="0" name="RELREF" type="xs:string" />
+      <xs:element minOccurs="0" name="MISGRP" type="xs:string" />
+      <xs:element minOccurs="0" name="MISGRPTXN" type="xs:string" />
+      <xs:element minOccurs="0" name="MISGRPCOMP" type="xs:string" />
+      <xs:element minOccurs="0" name="TXNMIS1" type="xs:string" />
+      <xs:element minOccurs="0" name="TXNMIS2" type="xs:string" />
+      <xs:element minOccurs="0" name="TXNMIS3" type="xs:string" />
+      <xs:element minOccurs="0" name="TXNMIS4" type="xs:string" />
+      <xs:element minOccurs="0" name="TXNMIS5" type="xs:string" />
+      <xs:element minOccurs="0" name="TXNMIS6" type="xs:string" />
+      <xs:element minOccurs="0" name="TXNMIS7" type="xs:string" />
+      <xs:element minOccurs="0" name="TXNMIS8" type="xs:string" />
+      <xs:element minOccurs="0" name="TXNMIS9" type="xs:string" />
+      <xs:element minOccurs="0" name="TXNMIS10" type="xs:string" />
+      <xs:element minOccurs="0" name="UNTYPE" type="xs:string" />
+      <xs:element minOccurs="0" name="COMPMIS1" type="xs:string" />
+      <xs:element minOccurs="0" name="COMPMIS2" type="xs:string" />
+      <xs:element minOccurs="0" name="COMPMIS3" type="xs:string" />
+      <xs:element minOccurs="0" name="COMPMIS4" type="xs:string" />
+      <xs:element minOccurs="0" name="COMPMIS5" type="xs:string" />
+      <xs:element minOccurs="0" name="COMPMIS6" type="xs:string" />
+      <xs:element minOccurs="0" name="COMPMIS7" type="xs:string" />
+      <xs:element minOccurs="0" name="COMPMIS8" type="xs:string" />
+      <xs:element minOccurs="0" name="COMPMIS9" type="xs:string" />
+      <xs:element minOccurs="0" name="COMPMIS10" type="xs:string" />
+      <xs:element minOccurs="0" name="COSTCOD1" type="xs:string" />
+      <xs:element minOccurs="0" name="COSTCOD2" type="xs:string" />
+      <xs:element minOccurs="0" name="COSTCOD3" type="xs:string" />
+      <xs:element minOccurs="0" name="COSTCOD4" type="xs:string" />
+      <xs:element minOccurs="0" name="COSTCOD5" type="xs:string" />
+      <xs:element minOccurs="0" name="CUST" type="xs:string" />
+      <xs:element minOccurs="0" name="FUNDMIS1" type="xs:string" />
+      <xs:element minOccurs="0" name="FUNDMIS2" type="xs:string" />
+      <xs:element minOccurs="0" name="FUNDMIS3" type="xs:string" />
+      <xs:element minOccurs="0" name="FUNDMIS4" type="xs:string" />
+      <xs:element minOccurs="0" name="FUNDMIS5" type="xs:string" />
+      <xs:element minOccurs="0" name="FUNDMIS6" type="xs:string" />
+      <xs:element minOccurs="0" name="FUNDMIS7" type="xs:string" />
+      <xs:element minOccurs="0" name="FUNDMIS8" type="xs:string" />
+      <xs:element minOccurs="0" name="FUNDMIS9" type="xs:string" />
+      <xs:element minOccurs="0" name="FUNDMIS10" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="Accsigdetails-Authorize-IO-Type">
+    <xs:sequence>
+      <xs:element name="BRN" type="xs:string" />
+      <xs:element name="ACC" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="Accsigdetails-Full-Type">
+    <xs:sequence>
+      <xs:element name="BRN" type="xs:string" />
+      <xs:element name="ACC" type="xs:string" />
+      <xs:element minOccurs="0" name="CUSTNO" type="xs:string" />
+      <xs:element minOccurs="0" name="ACDESC" type="xs:string" />
+      <xs:element minOccurs="0" name="ACCMSG" type="xs:string" />
+      <xs:element minOccurs="0" name="MINNOSIG" type="xs:decimal" />
+      <xs:element minOccurs="0" name="CUSTNAME" type="xs:string" />
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="Accsigdetails">
+        <xs:complexType>
+          <xs:sequence>
+            <xs:element name="SIGID" type="xs:string" />
+            <xs:element minOccurs="0" name="SIGMSG" type="xs:string" />
+            <xs:element minOccurs="0" name="SIGTYPE" type="xs:string" />
+            <xs:element minOccurs="0" name="APPROVLIMIT" type="xs:decimal" />
+            <xs:element minOccurs="0" name="SIGNAME" type="xs:string" />
+            <xs:element minOccurs="0" name="SOLOSIG" type="xs:decimal" />
+          </xs:sequence>
+        </xs:complexType>
+      </xs:element>
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="Accsigdetails-Query-IO-Type">
+    <xs:sequence>
+      <xs:element name="BRN" type="xs:string" />
+      <xs:element name="ACC" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="Accsigdetails-Reverse-IO-Type">
+    <xs:sequence>
+      <xs:element name="BRN" type="xs:string" />
+      <xs:element name="ACC" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="Accsigdetails-Modify-IO-Type">
+    <xs:sequence>
+      <xs:element name="BRN" type="xs:string" />
+      <xs:element name="ACC" type="xs:string" />
+      <xs:element maxOccurs="unbounded" name="Accsigdetails">
+        <xs:complexType>
+          <xs:sequence />
+        </xs:complexType>
+      </xs:element>
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="MISBALTRANLOGDetails">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="BRN" type="xs:string" />
+      <xs:element minOccurs="0" name="REFNO" type="xs:string" />
+      <xs:element minOccurs="0" name="MIS" type="xs:anySimpleType" />
+      <xs:element minOccurs="0" name="TXNDT" type="xs:string" />
+      <xs:element name="OLDMIS" type="xs:string" />
+      <xs:element name="NEWMIS" type="xs:string" />
+      <xs:element name="PERIOD" type="xs:string" />
+      <xs:element name="FINYR" type="xs:string" />
+      <xs:element name="GLCODE" type="xs:string" />
+      <xs:element name="CCY" type="xs:string" />
+      <xs:element name="AMT" type="xs:decimal" />
+      <xs:element name="EXRATE" type="xs:decimal" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="Accsigdetails-Liquidate-IO-Type">
+    <xs:sequence>
+      <xs:element name="BRN" type="xs:string" />
+      <xs:element name="ACC" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="Accsigdetails-Reopen-IO-Type">
+    <xs:sequence>
+      <xs:element name="BRN" type="xs:string" />
+      <xs:element name="ACC" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="Accsigdetails-Create-IO-Type">
+    <xs:sequence>
+      <xs:element name="BRN" type="xs:string" />
+      <xs:element name="ACC" type="xs:string" />
+      <xs:element minOccurs="0" name="ACCMSG" type="xs:string" />
+      <xs:element minOccurs="0" name="MINNOSIG" type="xs:decimal" />
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="Accsigdetails">
+        <xs:complexType>
+          <xs:sequence>
+            <xs:element name="SIGID" type="xs:string" />
+            <xs:element minOccurs="0" name="SIGMSG" type="xs:string" />
+            <xs:element minOccurs="0" name="SIGTYPE" type="xs:string" />
+            <xs:element minOccurs="0" name="APPROVLIMIT" type="xs:decimal" />
+            <xs:element minOccurs="0" name="SIGNAME" type="xs:string" />
+            <xs:element minOccurs="0" name="SOLOSIG" type="xs:decimal" />
+          </xs:sequence>
+        </xs:complexType>
+      </xs:element>
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="MultiJrnlTeml-Full-Type">
+    <xs:sequence>
+      <xs:element name="TEMPLATE_CODE" type="xs:string" />
+      <xs:element minOccurs="0" name="DESCRIPTION" type="xs:string" />
+      <xs:element minOccurs="0" name="MAKER" type="xs:string" />
+      <xs:element minOccurs="0" name="MAKERSTAMP" type="xs:string" />
+      <xs:element minOccurs="0" name="CHECKER" type="xs:string" />
+      <xs:element minOccurs="0" name="CHECKERSTAMP" type="xs:string" />
+      <xs:element minOccurs="0" name="MODNO" type="xs:decimal" />
+      <xs:element minOccurs="0" name="TXNSTAT" type="xs:string" />
+      <xs:element minOccurs="0" name="AUTHSTAT" type="xs:string" />
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="Detms-Jrnl-Tmpl-Detail">
+        <xs:complexType>
+          <xs:sequence>
+            <xs:element name="TEMPLATE_CODE" type="xs:string" />
+            <xs:element name="SERIAL_NO" type="xs:decimal" />
+            <xs:element minOccurs="0" name="DR_CR" type="xs:string" />
+            <xs:element minOccurs="0" name="ACORGL_NO" type="xs:string" />
+            <xs:element minOccurs="0" name="TXN_CODE" type="xs:string" />
+            <xs:element minOccurs="0" name="ADDL_TEXT" type="xs:string" />
+            <xs:element minOccurs="0" name="CCY" type="xs:string" />
+            <xs:element minOccurs="0" name="CUST_NO" type="xs:string" />
+            <xs:element minOccurs="0" name="BRANCH_CODE" type="xs:string" />
+          </xs:sequence>
+        </xs:complexType>
+      </xs:element>
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="MultiJrnlTeml-Modify-IO-Type">
+    <xs:sequence>
+      <xs:element name="TEMPLATE_CODE" type="xs:string" />
+      <xs:element minOccurs="0" name="DESCRIPTION" type="xs:string" />
+      <xs:element minOccurs="0" name="MODNO" type="xs:integer" />
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="Detms-Jrnl-Tmpl-Detail">
+        <xs:complexType>
+          <xs:sequence>
+            <xs:element name="TEMPLATE_CODE" type="xs:string" />
+            <xs:element name="SERIAL_NO" type="xs:decimal" />
+            <xs:element minOccurs="0" name="DR_CR" type="xs:string" />
+            <xs:element minOccurs="0" name="ACORGL_NO" type="xs:string" />
+            <xs:element minOccurs="0" name="AC_GL_NO1" type="xs:string" />
+            <xs:element minOccurs="0" name="TXN_CODE" type="xs:string" />
+            <xs:element minOccurs="0" name="ADDL_TEXT" type="xs:string" />
+            <xs:element minOccurs="0" name="CCY" type="xs:string" />
+            <xs:element minOccurs="0" name="CUST_NO" type="xs:string" />
+            <xs:element minOccurs="0" name="BRANCH_CODE" type="xs:string" />
+          </xs:sequence>
+        </xs:complexType>
+      </xs:element>
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="Delete-DE-Full-Type">
+    <xs:sequence>
+      <xs:element name="BRN" type="xs:string" />
+      <xs:element name="BATNO" type="xs:string" />
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="DEDBATOT_DETAIL" type="tns:Devws_Dedbatot_detailType" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="Devws_Dedbatot_detailType">
+    <xs:sequence>
+      <xs:element name="BRN" type="xs:string" />
+      <xs:element name="BATNO" type="xs:string" />
+      <xs:element name="DESCRIP" type="xs:string" />
+      <xs:element name="TYP" type="tns:TypTypeBT" />
+      <xs:element name="LASOPID" type="xs:string" />
+      <xs:element name="LASAUID" type="xs:string" />
+      <xs:element name="LASOPDT" type="xs:date" />
+      <xs:element name="LASAUDT" type="xs:date" />
+      <xs:element name="LOK" type="tns:LocTypeBT" />
+      <xs:element name="CRNO" type="xs:integer" />
+      <xs:element name="DRCHKTOT" type="xs:decimal" />
+      <xs:element name="CRCHKTOT" type="xs:decimal" />
+      <xs:element name="DRENTTOT" type="xs:decimal" />
+      <xs:element name="CRENTTOT" type="xs:decimal" />
+      <xs:element name="DIFFER" type="xs:decimal" />
+      <xs:element name="AUSTAT" type="tns:AustatTypeBT" />
+      <xs:element name="UPLOD" type="tns:UplodTypeBT" />
+      <xs:element name="BALAN" type="tns:BalanTypeBT" />
+      <xs:element name="SYSBAT" type="tns:SysbatTypeBT" />
+      <xs:element name="POSREQ" type="tns:PosreqTypeBT" />
+      <xs:element name="DELSTAT" type="tns:DelstatTypeBT" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="SingleJrnl-PK-Type">
+    <xs:sequence>
+      <xs:element name="FCCREF" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="SingleJrnl-Authorize-IO-Type">
+    <xs:sequence>
+      <xs:element name="FCCREF" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="MultiJrnlTeml-Authorize-IO-Type">
+    <xs:sequence>
+      <xs:element name="TEMPLATE_CODE" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="Detbs_Multi_Auth_Input_IO_Type">
+    <xs:sequence>
+      <xs:element name="FCCREF" type="xs:string" />
+      <xs:element name="BATCHNO" type="xs:string" />
+      <xs:element name="CURRNO" type="xs:integer" />
+      <xs:element name="TXNMAIN" type="xs:string" />
+      <xs:element name="TXNOFFSET" type="xs:string" />
+      <xs:element name="MKRID" type="xs:string" />
+      <xs:element name="VALUEDT" type="xs:anySimpleType" />
+      <xs:element name="AMT" type="xs:decimal" />
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="Multi-Offset-Ovd" type="tns:Detbs_Multi_Auth_ovd_InputFullType" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="Detbs_Multi_Auth_ovd_InputFullType">
+    <xs:sequence>
+      <xs:element name="FCCREF" type="xs:string" />
+      <xs:element name="ESQN" type="xs:decimal" />
+      <xs:element minOccurs="0" name="OSQN" type="xs:integer" />
+      <xs:element minOccurs="0" name="MDUL" type="xs:string" />
+      <xs:element minOccurs="0" name="ERRCD" type="xs:string" />
+      <xs:element minOccurs="0" name="PARAM" type="xs:string" />
+      <xs:element minOccurs="0" name="ONAUTHID" type="xs:string" />
+      <xs:element minOccurs="0" name="REMRK" type="xs:string" />
+      <xs:element minOccurs="0" name="AUTHBY" type="xs:string" />
+      <xs:element minOccurs="0" name="AUTHSTAMP" type="xs:anySimpleType" />
+      <xs:element minOccurs="0" name="TXTSTAT" type="tns:TxtstatusType" />
+      <xs:element minOccurs="0" name="OVDSTAT" type="tns:OvdstatusType" />
+      <xs:element minOccurs="0" name="CONFIRM" type="tns:ConfirmedType" />
+      <xs:element minOccurs="0" name="OVDREMRK" type="xs:string" />
+      <xs:element minOccurs="0" name="OVD_TXT" type="xs:string" />
+      <xs:element minOccurs="0" name="TXT_STATUS" type="xs:string" />
+      <xs:element minOccurs="0" name="CONFREQD" type="tns:ConfreqdType" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="SingleJrnl-Full-Type">
+    <xs:sequence>
+      <xs:element name="BATCHNO" type="xs:string" />
+      <xs:element minOccurs="0" name="BTDESC" type="xs:string" />
+      <xs:element name="CURRNO" type="xs:decimal" />
+      <xs:element minOccurs="0" name="FUNDID" type="xs:string" />
+      <xs:element name="ACBRN" type="xs:string" />
+      <xs:element name="ACCNO" type="xs:string" />
+      <xs:element minOccurs="0" name="ACCDESC" type="xs:string" />
+      <xs:element name="CCY" type="xs:string" />
+      <xs:element name="AMT" type="xs:decimal" />
+      <xs:element minOccurs="0" name="LCYAMT" type="xs:decimal" />
+      <xs:element name="VALDT" type="xs:date" />
+      <xs:element name="DRCR" type="xs:string" />
+      <xs:element minOccurs="0" name="EXRATE" type="xs:decimal" />
+      <xs:element name="TXNCD" type="xs:string" />
+      <xs:element minOccurs="0" name="RELCUST" type="xs:string" />
+      <xs:element minOccurs="0" name="PRDCODE" type="xs:string" />
+      <xs:element minOccurs="0" name="MISGRP" type="xs:string" />
+      <xs:element minOccurs="0" name="FINCYCLE" type="xs:string" />
+      <xs:element minOccurs="0" name="INSTNO" type="xs:string" />
+      <xs:element minOccurs="0" name="ADDLETXT" type="xs:string" />
+      <xs:element minOccurs="0" name="TOT_DEBIT" type="xs:decimal" />
+      <xs:element minOccurs="0" name="TOT_CREDIT" type="xs:decimal" />
+      <xs:element minOccurs="0" name="MAKER" type="xs:string" />
+      <xs:element minOccurs="0" name="MAKER_DT_STAMP" type="xs:string" />
+      <xs:element minOccurs="0" name="CHECKER_ID" type="xs:string" />
+      <xs:element minOccurs="0" name="CHECKER_DT_STAMP" type="xs:string" />
+      <xs:element minOccurs="0" name="AUTHSTAT" type="xs:string" />
+      <xs:element minOccurs="0" name="Devws-Batch-Master-1" type="tns:Decbatop-Full-Type" />
+      <xs:element minOccurs="0" name="Misdetails" type="tns:TxnMIS-Full-Type" />
+      <xs:element minOccurs="0" name="Acc-SVCSIGVR" type="tns:Accsigdetails-Full-Type" />
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="TXNUDFDETAILS" type="tns:TXNUDFDETAILSType" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="Decbatop-Full-Type">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="BATCH_NUMBER" type="xs:string" />
+      <xs:element minOccurs="0" name="DESCRIPTION" type="xs:string" />
+      <xs:element minOccurs="0" name="LAST_OPERATED_BY" type="xs:string" />
+      <xs:element minOccurs="0" name="LAST_AUTHORISED_BY" type="xs:string" />
+      <xs:element minOccurs="0" name="CHECHKERDTSTAMP" type="xs:date" />
+      <xs:element minOccurs="0" name="AUTHBYDT" type="xs:date" />
+      <xs:element minOccurs="0" name="DEBIT" type="xs:decimal" />
+      <xs:element minOccurs="0" name="CREDIT" type="xs:decimal" />
+      <xs:element minOccurs="0" name="BALANCING" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="TxnMIS-Full-Type">
+    <xs:sequence>
+      <xs:element name="CONREFNO" type="xs:string" />
+      <xs:element minOccurs="0" name="LATESN" type="xs:decimal" />
+      <xs:element minOccurs="0" name="MISGRP" type="xs:string" />
+      <xs:element minOccurs="0" name="RELACC" type="xs:string" />
+      <xs:element minOccurs="0" name="RELETED_REFERENCE" type="xs:string" />
+      <xs:element minOccurs="0" name="MISHEAD" type="xs:string" />
+      <xs:element minOccurs="0" name="RATEFLG" type="xs:string" />
+      <xs:element minOccurs="0" name="POOLCD" type="xs:string" />
+      <xs:element minOccurs="0" name="REFINANCE_RATE" type="xs:decimal" />
+      <xs:element minOccurs="0" name="REFRATETYP" type="xs:string" />
+      <xs:element minOccurs="0" name="CALCMTH" type="xs:string" />
+      <xs:element minOccurs="0" name="REFSPREAD" type="xs:decimal" />
+      <xs:element minOccurs="0" name="REFRATECD" type="xs:string" />
+      <xs:element minOccurs="0" name="COSTCD1" type="xs:string" />
+      <xs:element minOccurs="0" name="COSTCD2" type="xs:string" />
+      <xs:element minOccurs="0" name="COSTCD3" type="xs:string" />
+      <xs:element minOccurs="0" name="COSTCD4" type="xs:string" />
+      <xs:element minOccurs="0" name="COSTCD5" type="xs:string" />
+      <xs:element minOccurs="0" name="MISGRPCOMP" type="xs:string" />
+      <xs:element minOccurs="0" name="MISGRPTXN" type="xs:string" />
+      <xs:element minOccurs="0" name="MISGRPFUN" type="xs:string" />
+      <xs:element minOccurs="0" name="TRANMIS1" type="xs:string" />
+      <xs:element minOccurs="0" name="TRANMIS2" type="xs:string" />
+      <xs:element minOccurs="0" name="TRANMIS3" type="xs:string" />
+      <xs:element minOccurs="0" name="TRANMIS4" type="xs:string" />
+      <xs:element minOccurs="0" name="TRANMIS5" type="xs:string" />
+      <xs:element minOccurs="0" name="TRANMIS6" type="xs:string" />
+      <xs:element minOccurs="0" name="TRANMIS7" type="xs:string" />
+      <xs:element minOccurs="0" name="TRANMIS8" type="xs:string" />
+      <xs:element minOccurs="0" name="TRANMIS9" type="xs:string" />
+      <xs:element minOccurs="0" name="TRANMIS10" type="xs:string" />
+      <xs:element minOccurs="0" name="COMMIS1" type="xs:string" />
+      <xs:element minOccurs="0" name="COMMIS2" type="xs:string" />
+      <xs:element minOccurs="0" name="COMMIS3" type="xs:string" />
+      <xs:element minOccurs="0" name="COMMIS4" type="xs:string" />
+      <xs:element minOccurs="0" name="COMMIS5" type="xs:string" />
+      <xs:element minOccurs="0" name="COMMIS6" type="xs:string" />
+      <xs:element minOccurs="0" name="COMMIS7" type="xs:string" />
+      <xs:element minOccurs="0" name="COMMIS8" type="xs:string" />
+      <xs:element minOccurs="0" name="COMMIS9" type="xs:string" />
+      <xs:element minOccurs="0" name="COMMIS10" type="xs:string" />
+      <xs:element minOccurs="0" name="FUNMIS1" type="xs:string" />
+      <xs:element minOccurs="0" name="FUNMIS2" type="xs:string" />
+      <xs:element minOccurs="0" name="FUNMIS3" type="xs:string" />
+      <xs:element minOccurs="0" name="FUNMIS4" type="xs:string" />
+      <xs:element minOccurs="0" name="FUNMIS5" type="xs:string" />
+      <xs:element minOccurs="0" name="FUNMIS6" type="xs:string" />
+      <xs:element minOccurs="0" name="FUNMIS7" type="xs:string" />
+      <xs:element minOccurs="0" name="FUNMIS8" type="xs:string" />
+      <xs:element minOccurs="0" name="FUNMIS9" type="xs:string" />
+      <xs:element minOccurs="0" name="FUNMIS10" type="xs:string" />
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="Txnmisdetails">
+        <xs:complexType>
+          <xs:sequence />
+        </xs:complexType>
+      </xs:element>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="Compmisdetails">
+        <xs:complexType>
+          <xs:sequence />
+        </xs:complexType>
+      </xs:element>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="Fundmisdetails">
+        <xs:complexType>
+          <xs:sequence />
+        </xs:complexType>
+      </xs:element>
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="TXNUDFDETAILSType">
+    <xs:sequence>
+      <xs:element name="FLDNAME" type="xs:string" />
+      <xs:element minOccurs="0" name="FLDVAL" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="Devws_Batch_AuthorizeType">
+    <xs:sequence>
+      <xs:element name="BRANCH" type="xs:string" />
+      <xs:element name="BATNO" type="xs:string" />
+      <xs:element name="DESCR" type="xs:string" />
+      <xs:element name="BATYPE" type="tns:TypType6" />
+      <xs:element name="LASOPBY" type="xs:string" />
+      <xs:element name="LASAUTHBY" type="xs:string" />
+      <xs:element name="LASOPDT" type="xs:date" />
+      <xs:element name="LASAUTHDT" type="xs:date" />
+      <xs:element name="LOCKED" type="tns:LocType6" />
+      <xs:element name="ENTTOTDR" type="xs:decimal" />
+      <xs:element name="ENTTOTCR" type="xs:decimal" />
+      <xs:element name="AUTHST" type="tns:AustatType2" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="Detbs_Jrnl_Multi_Type_InputFullType">
+    <xs:sequence>
+      <xs:element name="FCCREF" type="xs:string" />
+      <xs:element name="BATCHNO" type="xs:string" />
+      <xs:element minOccurs="0" name="CURRNO" type="xs:integer" />
+      <xs:element name="ACCOUNT" type="xs:string" />
+      <xs:element name="CCY" type="xs:string" />
+      <xs:element name="TXNMAIN" type="xs:string" />
+      <xs:element name="TXNOFFSET" type="xs:string" />
+      <xs:element name="MKRID" type="xs:string" />
+      <xs:element name="VALUEDT" type="xs:anySimpleType" />
+      <xs:element name="DRCR" type="tns:DrcrType" />
+      <xs:element minOccurs="0" name="BOKDT" type="xs:anySimpleType" />
+      <xs:element name="BRN" type="xs:string" />
+      <xs:element name="AMT" type="xs:decimal" />
+      <xs:element minOccurs="0" name="EXRATE" type="xs:decimal" />
+      <xs:element minOccurs="0" name="LCYAMT" type="xs:decimal" />
+      <xs:element minOccurs="0" name="INSTNO" type="xs:string" />
+      <xs:element name="MAKDTSTMP" type="xs:anySimpleType" />
+      <xs:element minOccurs="0" name="CHKID" type="xs:string" />
+      <xs:element minOccurs="0" name="CHKDTSTMP" type="xs:anySimpleType" />
+      <xs:element minOccurs="0" name="RECSTAT" type="tns:RecstatType" />
+      <xs:element minOccurs="0" name="AUTHSTAT" type="tns:AuthstatusType" />
+      <xs:element minOccurs="0" name="MISCODE" type="xs:string" />
+      <xs:element minOccurs="0" name="FNDREFNO" type="xs:string" />
+      <xs:element minOccurs="0" name="ACCDESC" type="xs:string" />
+      <xs:element minOccurs="0" name="ADDL_TXT" type="xs:string" />
+      <xs:element minOccurs="0" name="TEMPID" type="xs:string" />
+      <xs:element minOccurs="0" name="TOTALOFFAMT" type="xs:string" />
+      <xs:element minOccurs="0" name="CHEQMAIN" type="tns:DelstatType4" />
+      <xs:element minOccurs="0" name="CHEQOFFSET" type="tns:DelstatType4" />
+      <xs:element minOccurs="0" name="FUND_ID" type="xs:string" />
+      <xs:element minOccurs="0" name="SUBSYSTEMSTAT" type="tns:SubsystemstatType" />
+      <xs:element name="Mlt-Offset-Detail" type="tns:Devws_mlt_offset_detailType" />
+      <xs:element name="Batch-Master" type="tns:Devws_batch_masterType" />
+      <xs:element name="Mis-Offset-Master" type="tns:Devws_multi_misType" />
+      <xs:element name="Mis-Details" type="tns:MISDETAILSType" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="Devws_mlt_offset_detailType">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="LCYAMT" type="xs:decimal" />
+      <xs:element minOccurs="0" name="INSTNO" type="xs:string" />
+      <xs:element name="ACCOUNT" type="xs:string" />
+      <xs:element minOccurs="0" name="FCCREF" type="xs:string" />
+      <xs:element name="AMT" type="xs:decimal" />
+      <xs:element name="BRN" type="xs:string" />
+      <xs:element name="SLNO" type="xs:integer" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="Devws_batch_masterType">
+    <xs:sequence>
+      <xs:element name="BRANCH_CODE" type="xs:string" />
+      <xs:element name="BATCH_NO" type="xs:string" />
+      <xs:element name="DESCRIPTION" type="xs:string" />
+      <xs:element minOccurs="0" name="TYPE" type="tns:TypType2" />
+      <xs:element minOccurs="0" name="LAST_OPER_ID" type="xs:string" />
+      <xs:element minOccurs="0" name="LAST_AUTH_ID" type="xs:string" />
+      <xs:element minOccurs="0" name="LAST_OPER_DT_STAMP" type="xs:date" />
+      <xs:element minOccurs="0" name="LAST_AUTH_DT_STAMP" type="xs:date" />
+      <xs:element minOccurs="0" name="LOCKED" type="tns:LocType2" />
+      <xs:element minOccurs="0" name="CURR_NO" type="xs:integer" />
+      <xs:element name="DR_CHK_TOTAL" type="xs:decimal" />
+      <xs:element name="CR_CHK_TOTAL" type="xs:decimal" />
+      <xs:element minOccurs="0" name="DR_ENT_TOTAL" type="xs:decimal" />
+      <xs:element minOccurs="0" name="CR_ENT_TOTAL" type="xs:decimal" />
+      <xs:element minOccurs="0" name="AUTH_STAT" type="tns:AustatType3" />
+      <xs:element minOccurs="0" name="UPLOADED" type="tns:UplodType2" />
+      <xs:element name="BALANCING" type="tns:BalanType2" />
+      <xs:element minOccurs="0" name="SYSTEM_BATCH" type="tns:SysbatType4" />
+      <xs:element minOccurs="0" name="POSITION_REQD" type="tns:PosreqType4" />
+      <xs:element minOccurs="0" name="DELETE_STAT" type="tns:DelstatType4" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="Devws_multi_misType">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="FCCREF" type="xs:string" />
+      <xs:element name="BATCHNO" type="xs:string" />
+      <xs:element minOccurs="0" name="CURRNO" type="xs:integer" />
+      <xs:element name="BRN" type="xs:string" />
+      <xs:element minOccurs="0" name="MISCODE" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="Detbs_jrnl_PKType">
+    <xs:sequence>
+      <xs:element name="FCCREF" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="Detbs_Jrnl_Log_IO_InputFullType">
+    <xs:sequence>
+      <xs:element name="FCCREF" type="xs:string" />
+      <xs:element name="BATCHNO" type="xs:string" />
+      <xs:element name="CURRNO" type="xs:integer" />
+      <xs:element name="CCY" type="xs:string" />
+      <xs:element name="AMOUNT" type="xs:decimal" />
+      <xs:element minOccurs="0" name="LCYAMT" type="xs:decimal" />
+      <xs:element name="BRN" type="xs:string" />
+      <xs:element name="DRCR" type="tns:DrcrType2" />
+      <xs:element name="ACNO" type="xs:string" />
+      <xs:element name="ACBRN" type="xs:string" />
+      <xs:element name="TXNCD" type="xs:string" />
+      <xs:element name="VALDT" type="xs:anySimpleType" />
+      <xs:element name="MAKER_ID" type="xs:string" />
+      <xs:element minOccurs="0" name="AUTH_STATUS" type="tns:AuthstatusType1" />
+      <xs:element minOccurs="0" name="RECSTAT" type="tns:RecstatType2" />
+      <xs:element name="MAKER_DT_STAMP" type="xs:anySimpleType" />
+      <xs:element minOccurs="0" name="CHECKER_ID" type="xs:string" />
+      <xs:element minOccurs="0" name="CHECKER_DT_STAMP" type="xs:anySimpleType" />
+      <xs:element minOccurs="0" name="EXRATE" type="xs:decimal" />
+      <xs:element name="FINCYC" type="xs:string" />
+      <xs:element minOccurs="0" name="INSTNO" type="xs:string" />
+      <xs:element name="PRDCODE" type="xs:string" />
+      <xs:element minOccurs="0" name="RELCUST" type="xs:string" />
+      <xs:element minOccurs="0" name="MISCODE" type="xs:string" />
+      <xs:element minOccurs="0" name="INITDATE" type="xs:anySimpleType" />
+      <xs:element minOccurs="0" name="DWACNO" type="xs:string" />
+      <xs:element minOccurs="0" name="ACCNEW" type="xs:string" />
+      <xs:element minOccurs="0" name="MISGRP" type="xs:string" />
+      <xs:element minOccurs="0" name="ACCDESC" type="xs:string" />
+      <xs:element minOccurs="0" name="BDWACNO" type="xs:string" />
+      <xs:element minOccurs="0" name="ADDLTXT" type="xs:string" />
+      <xs:element minOccurs="0" name="FUNDID" type="xs:string" />
+      <xs:element minOccurs="0" name="SUBSYSTEMSTAT" type="tns:SubsystemstatType2" />
+      <xs:element name="Batch-Master" type="tns:Devws_batch_masterType2" />
+      <xs:element name="Jrnl-Mis" type="tns:Devws_jrnl_misType" />
+      <xs:element name="Mis-Details" type="tns:MISDETAILSType" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="Devws_batch_masterType2">
+    <xs:sequence>
+      <xs:element name="BRANCH_CODE" type="xs:string" />
+      <xs:element name="BATCH_NO" type="xs:string" />
+      <xs:element name="DESCRIPTION" type="xs:string" />
+      <xs:element minOccurs="0" name="TYPE" type="tns:TypType4" />
+      <xs:element minOccurs="0" name="LAST_OPER_ID" type="xs:string" />
+      <xs:element minOccurs="0" name="LAST_AUTH_ID" type="xs:string" />
+      <xs:element minOccurs="0" name="LAST_OPER_DT_STAMP" type="xs:date" />
+      <xs:element minOccurs="0" name="LAST_AUTH_DT_STAMP" type="xs:date" />
+      <xs:element minOccurs="0" name="LOCKED" type="tns:LocType4" />
+      <xs:element minOccurs="0" name="CURR_NO" type="xs:integer" />
+      <xs:element name="DR_CHK_TOTAL" type="xs:decimal" />
+      <xs:element name="CR_CHK_TOTAL" type="xs:decimal" />
+      <xs:element minOccurs="0" name="DR_ENT_TOTAL" type="xs:decimal" />
+      <xs:element minOccurs="0" name="CR_ENT_TOTAL" type="xs:decimal" />
+      <xs:element minOccurs="0" name="AUTH_STAT" type="tns:AustatType1" />
+      <xs:element minOccurs="0" name="UPLOADED" type="tns:UplodType4" />
+      <xs:element name="BALANCING" type="tns:BalanType1" />
+      <xs:element minOccurs="0" name="SYSTEM_BATCH" type="tns:SysbatType2" />
+      <xs:element minOccurs="0" name="POSITION_REQD" type="tns:PosreqType2" />
+      <xs:element minOccurs="0" name="DELETE_STAT" type="tns:DelstatType2" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="Devws_jrnl_misType">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="FCCREF" type="xs:string" />
+      <xs:element name="BATCHNO" type="xs:string" />
+      <xs:element minOccurs="0" name="CURRNO" type="xs:integer" />
+      <xs:element name="BRN" type="xs:string" />
+      <xs:element minOccurs="0" name="MISCODE" type="xs:string" />
+      <xs:element minOccurs="0" name="MISGRP" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="MultiJrnlBook-Full-Type">
+    <xs:sequence>
+      <xs:element name="REFERENCE_NO" type="xs:string" />
+      <xs:element minOccurs="0" name="BATCH_NO" type="xs:string" />
+      <xs:element minOccurs="0" name="CURR_NO" type="xs:decimal" />
+      <xs:element minOccurs="0" name="TEMPLATE_CODE" type="xs:string" />
+      <xs:element minOccurs="0" name="VALUE_DATE" type="xs:date" />
+      <xs:element minOccurs="0" name="BRANCH_CODE" type="xs:string" />
+      <xs:element minOccurs="0" name="CCY" type="xs:string" />
+      <xs:element minOccurs="0" name="TOTAL_DR" type="xs:decimal" />
+      <xs:element minOccurs="0" name="TOTAL_CR" type="xs:decimal" />
+      <xs:element minOccurs="0" name="MAKER" type="xs:string" />
+      <xs:element minOccurs="0" name="MAKDTTIME" type="xs:string" />
+      <xs:element minOccurs="0" name="CHECHKERID" type="xs:string" />
+      <xs:element minOccurs="0" name="CHKDTTIME" type="xs:string" />
+      <xs:element minOccurs="0" name="AUTHSTAT" type="xs:string" />
+      <xs:element minOccurs="0" name="TXNSTAT" type="xs:string" />
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="Detbs-Jrnl-Txn-Detail">
+        <xs:complexType>
+          <xs:sequence>
+            <xs:element name="SERIAL_NO" type="xs:decimal" />
+            <xs:element minOccurs="0" name="USER_REF_NO" type="xs:string" />
+            <xs:element minOccurs="0" name="DR_CR" type="xs:string" />
+            <xs:element minOccurs="0" name="BRANCH_CODE" type="xs:string" />
+            <xs:element minOccurs="0" name="ACORGL" type="xs:string" />
+            <xs:element minOccurs="0" name="ACCOUNT" type="xs:string" />
+            <xs:element minOccurs="0" name="AMOUNT" type="xs:decimal" />
+            <xs:element minOccurs="0" name="CCY" type="xs:string" />
+            <xs:element minOccurs="0" name="TXN_CODE" type="xs:string" />
+            <xs:element minOccurs="0" name="INSTRUMENT_NO" type="xs:string" />
+            <xs:element minOccurs="0" name="LCY_AMOUNT" type="xs:decimal" />
+            <xs:element minOccurs="0" name="ADDL_TEXT" type="xs:string" />
+            <xs:element minOccurs="0" name="ACDESC" type="xs:string" />
+            <xs:element minOccurs="0" name="CUSTOMER" type="xs:string" />
+            <xs:element minOccurs="0" name="EXCH_RATE" type="xs:decimal" />
+          </xs:sequence>
+        </xs:complexType>
+      </xs:element>
+      <xs:element minOccurs="0" name="Detbs-Batch-Master">
+        <xs:complexType>
+          <xs:sequence>
+            <xs:element minOccurs="0" name="BATCH_NO" type="xs:string" />
+            <xs:element minOccurs="0" name="DESCRIPTION" type="xs:string" />
+            <xs:element minOccurs="0" name="DEBIT" type="xs:decimal" />
+            <xs:element minOccurs="0" name="CREDIT" type="xs:decimal" />
+            <xs:element minOccurs="0" name="DR_ENT_TOTAL" type="xs:decimal" />
+            <xs:element minOccurs="0" name="CR_ENT_TOTAL" type="xs:decimal" />
+          </xs:sequence>
+        </xs:complexType>
+      </xs:element>
+      <xs:element minOccurs="0" name="Devws-Batch-Master">
+        <xs:complexType>
+          <xs:sequence>
+            <xs:element name="BATCH_NUMBER" type="xs:string" />
+            <xs:element minOccurs="0" name="DESCRIPTION" type="xs:string" />
+            <xs:element minOccurs="0" name="LAST_OPERATED_BY" type="xs:string" />
+            <xs:element minOccurs="0" name="LAST_AUTHORISED_BY" type="xs:string" />
+            <xs:element minOccurs="0" name="MAKERDT" type="xs:date" />
+            <xs:element minOccurs="0" name="CHECKERDT" type="xs:date" />
+            <xs:element minOccurs="0" name="DEBIT" type="xs:decimal" />
+            <xs:element minOccurs="0" name="CREDIT" type="xs:decimal" />
+            <xs:element minOccurs="0" name="BALANCING" type="xs:string" />
+          </xs:sequence>
+        </xs:complexType>
+      </xs:element>
+      <xs:element minOccurs="0" name="Misdetails" type="tns:TxnMIS-Full-Type" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="TxnMIS-Reverse-IO-Type">
+    <xs:sequence>
+      <xs:element name="CONREFNO" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="Detbs_Multi_PKType">
+    <xs:sequence>
+      <xs:element name="FCCREF" type="xs:string" />
+      <xs:element minOccurs="0" name="Mlt-Offset-Detail-PK" type="tns:Devws_mlt_offset_detail_PKType" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="Devws_mlt_offset_detail_PKType">
+    <xs:sequence>
+      <xs:element name="FCCREF" type="xs:string" />
+      <xs:element name="SLNO" type="xs:integer" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="Multi-DE-Req-IO-Type">
+    <xs:sequence>
+      <xs:element name="FCCREF" type="xs:string" />
+      <xs:element name="BATCHNO" type="xs:string" />
+      <xs:element minOccurs="0" name="CURRNO" type="xs:integer" />
+      <xs:element name="ACCOUNT" type="xs:string" />
+      <xs:element name="CCY" type="xs:string" />
+      <xs:element name="TXNMAIN" type="xs:string" />
+      <xs:element name="TXNOFFSET" type="xs:string" />
+      <xs:element name="MKRID" type="xs:string" />
+      <xs:element name="VALUEDT" type="xs:anySimpleType" />
+      <xs:element name="DRCR" type="tns:DrcrType" />
+      <xs:element name="BRN" type="xs:string" />
+      <xs:element name="AMT" type="xs:decimal" />
+      <xs:element minOccurs="0" name="EXRATE" type="xs:decimal" />
+      <xs:element minOccurs="0" name="INSTNO" type="xs:string" />
+      <xs:element name="MAKDTSTMP" type="xs:anySimpleType" />
+      <xs:element minOccurs="0" name="CHKID" type="xs:string" />
+      <xs:element minOccurs="0" name="CHKDTSTMP" type="xs:anySimpleType" />
+      <xs:element minOccurs="0" name="RECSTAT" type="tns:RecstatType" />
+      <xs:element minOccurs="0" name="AUTHSTAT" type="tns:AuthstatusType" />
+      <xs:element minOccurs="0" name="ADDL_TXT" type="xs:string" />
+      <xs:element minOccurs="0" name="FUND_ID" type="xs:string" />
+      <xs:element name="Mlt-Offset-Detail" type="tns:Devws_mlt_offset_detail_IO_Type" />
+      <xs:element name="Batch-Master" type="tns:Devws_batch_master_IO_Type" />
+      <xs:element name="Mis-Offset-Master" type="tns:Devws_multi_misType" />
+      <xs:element name="Mis-Details" type="tns:MISDETAILSType" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="Devws_mlt_offset_detail_IO_Type">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="INSTNO" type="xs:string" />
+      <xs:element name="ACCOUNT" type="xs:string" />
+      <xs:element minOccurs="0" name="FCCREF" type="xs:string" />
+      <xs:element name="AMT" type="xs:decimal" />
+      <xs:element name="BRN" type="xs:string" />
+      <xs:element name="SLNO" type="xs:integer" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="Devws_batch_master_IO_Type">
+    <xs:sequence>
+      <xs:element name="BRANCH_CODE" type="xs:string" />
+      <xs:element name="BATCH_NO" type="xs:string" />
+      <xs:element name="DESCRIPTION" type="xs:string" />
+      <xs:element name="DR_CHK_TOTAL" type="xs:decimal" />
+      <xs:element name="CR_CHK_TOTAL" type="xs:decimal" />
+      <xs:element name="BALANCING" type="tns:BalanType2" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="MultiJrnlBook-Query-IO-Type">
+    <xs:sequence>
+      <xs:element name="REFERENCE_NO" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="CommonReversal-Reverse-IO-Type">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="TRN_REF_NO" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="Detbs_Jrnl_Auth_Input_IO_Type">
+    <xs:sequence>
+      <xs:element name="TXNCODE" type="xs:string" />
+      <xs:element name="VALDT" type="xs:anySimpleType" />
+      <xs:element name="ACCOUNT" type="xs:string" />
+      <xs:element name="AMOUNT" type="xs:decimal" />
+      <xs:element name="FCCREF" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="Decbatop-Query-IO-Type">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="BRANCH_CODE" type="xs:string" />
+      <xs:element minOccurs="0" name="BATCH_NUMBER" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="MultiJrnlTeml-PK-Type">
+    <xs:sequence>
+      <xs:element name="TEMPLATE_CODE" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="MultiJrnlBook-PK-Type">
+    <xs:sequence>
+      <xs:element name="REFERENCE_NO" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="MultiJrnlBook-Delete-IO-Type">
+    <xs:sequence>
+      <xs:element name="REFERENCE_NO" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="SingleJrnl-Create-IO-Type">
+    <xs:sequence>
+      <xs:element name="FCCREF" type="xs:string" />
+      <xs:element minOccurs="0" name="FUNDID" type="xs:string" />
+      <xs:element name="ACBRN" type="xs:string" />
+      <xs:element name="ACCNO" type="xs:string" />
+      <xs:element name="CCY" type="xs:string" />
+      <xs:element name="AMT" type="xs:decimal" />
+      <xs:element name="VALDT" type="xs:date" />
+      <xs:element name="DRCR" type="xs:string" />
+      <xs:element minOccurs="0" name="EXRATE" type="xs:decimal" />
+      <xs:element name="TXNCD" type="xs:string" />
+      <xs:element minOccurs="0" name="RELCUST" type="xs:string" />
+      <xs:element minOccurs="0" name="PRDCODE" type="xs:string" />
+      <xs:element minOccurs="0" name="MISGRP" type="xs:string" />
+      <xs:element minOccurs="0" name="INSTNO" type="xs:string" />
+      <xs:element minOccurs="0" name="ADDLETXT" type="xs:string" />
+      <xs:element minOccurs="0" name="MAKER" type="xs:string" />
+      <xs:element minOccurs="0" name="Devws-Batch-Master-1" type="tns:Decbatop-Create-IO-Type" />
+      <xs:element minOccurs="0" name="Misdetails" type="tns:TxnMIS-Create-IO-Type" />
+      <xs:element minOccurs="0" name="Acc-SVCSIGVR" type="tns:Accsigdetails-Create-IO-Type" />
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="TXNUDFDETAILS" type="tns:TXNUDFDETAILSType" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="Decbatop-Create-IO-Type">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="BRANCH_CODE" type="xs:string" />
+      <xs:element minOccurs="0" name="BATCH_NUMBER" type="xs:string" />
+      <xs:element minOccurs="0" name="DESCRIPTION" type="xs:string" />
+      <xs:element minOccurs="0" name="DEBIT" type="xs:decimal" />
+      <xs:element minOccurs="0" name="CREDIT" type="xs:decimal" />
+      <xs:element minOccurs="0" name="BALANCING" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="TxnMIS-Create-IO-Type">
+    <xs:sequence>
+      <xs:element name="CONREFNO" type="xs:string" />
+      <xs:element minOccurs="0" name="LATESN" type="xs:decimal" />
+      <xs:element minOccurs="0" name="MISGRP" type="xs:string" />
+      <xs:element minOccurs="0" name="RELACC" type="xs:string" />
+      <xs:element minOccurs="0" name="RELETED_REFERENCE" type="xs:string" />
+      <xs:element minOccurs="0" name="MISHEAD" type="xs:string" />
+      <xs:element minOccurs="0" name="RATEFLG" type="xs:string" />
+      <xs:element minOccurs="0" name="POOLCD" type="xs:string" />
+      <xs:element minOccurs="0" name="REFINANCE_RATE" type="xs:decimal" />
+      <xs:element minOccurs="0" name="REFRATETYP" type="xs:string" />
+      <xs:element minOccurs="0" name="CALCMTH" type="xs:string" />
+      <xs:element minOccurs="0" name="REFSPREAD" type="xs:decimal" />
+      <xs:element minOccurs="0" name="REFRATECD" type="xs:string" />
+      <xs:element minOccurs="0" name="COSTCD1" type="xs:string" />
+      <xs:element minOccurs="0" name="COSTCD2" type="xs:string" />
+      <xs:element minOccurs="0" name="COSTCD3" type="xs:string" />
+      <xs:element minOccurs="0" name="COSTCD4" type="xs:string" />
+      <xs:element minOccurs="0" name="COSTCD5" type="xs:string" />
+      <xs:element minOccurs="0" name="MISGRPCOMP" type="xs:string" />
+      <xs:element minOccurs="0" name="MISGRPTXN" type="xs:string" />
+      <xs:element minOccurs="0" name="MISGRPFUN" type="xs:string" />
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="Txnmisdetails">
+        <xs:complexType>
+          <xs:sequence />
+        </xs:complexType>
+      </xs:element>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="Compmisdetails">
+        <xs:complexType>
+          <xs:sequence />
+        </xs:complexType>
+      </xs:element>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="Fundmisdetails">
+        <xs:complexType>
+          <xs:sequence />
+        </xs:complexType>
+      </xs:element>
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="TxnMIS-Reopen-IO-Type">
+    <xs:sequence>
+      <xs:element name="CONREFNO" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="MultiJrnlBook-Create-IO-Type">
+    <xs:sequence>
+      <xs:element name="REFERENCE_NO" type="xs:string" />
+      <xs:element minOccurs="0" name="BATCH_NO" type="xs:string" />
+      <xs:element minOccurs="0" name="CURR_NO" type="xs:decimal" />
+      <xs:element minOccurs="0" name="TEMPLATE_CODE" type="xs:string" />
+      <xs:element minOccurs="0" name="VALUE_DATE" type="xs:date" />
+      <xs:element minOccurs="0" name="BRANCH_CODE" type="xs:string" />
+      <xs:element minOccurs="0" name="CCY" type="xs:string" />
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="Detbs-Jrnl-Txn-Detail">
+        <xs:complexType>
+          <xs:sequence>
+            <xs:element name="SERIAL_NO" type="xs:decimal" />
+            <xs:element minOccurs="0" name="USER_REF_NO" type="xs:string" />
+            <xs:element minOccurs="0" name="DR_CR" type="xs:string" />
+            <xs:element minOccurs="0" name="BRANCH_CODE" type="xs:string" />
+            <xs:element minOccurs="0" name="ACORGL" type="xs:string" />
+            <xs:element minOccurs="0" name="ACCOUNT" type="xs:string" />
+            <xs:element minOccurs="0" name="AMOUNT" type="xs:decimal" />
+            <xs:element minOccurs="0" name="CCY" type="xs:string" />
+            <xs:element minOccurs="0" name="TXN_CODE" type="xs:string" />
+            <xs:element minOccurs="0" name="INSTRUMENT_NO" type="xs:string" />
+            <xs:element minOccurs="0" name="LCY_AMOUNT" type="xs:decimal" />
+            <xs:element minOccurs="0" name="ADDL_TEXT" type="xs:string" />
+            <xs:element minOccurs="0" name="CUSTOMER" type="xs:string" />
+            <xs:element minOccurs="0" name="EXCH_RATE" type="xs:decimal" />
+          </xs:sequence>
+        </xs:complexType>
+      </xs:element>
+      <xs:element minOccurs="0" name="Devws-Batch-Master">
+        <xs:complexType>
+          <xs:sequence>
+            <xs:element name="BATCH_NUMBER" type="xs:string" />
+            <xs:element minOccurs="0" name="DESCRIPTION" type="xs:string" />
+            <xs:element minOccurs="0" name="DEBIT" type="xs:decimal" />
+            <xs:element minOccurs="0" name="CREDIT" type="xs:decimal" />
+            <xs:element minOccurs="0" name="BALANCING" type="xs:string" />
+          </xs:sequence>
+        </xs:complexType>
+      </xs:element>
+      <xs:element minOccurs="0" name="Misdetails" type="tns:TxnMIS-Create-IO-Type" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="SingleJrnl-Delete-IO-Type">
+    <xs:sequence>
+      <xs:element name="FCCREF" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="MultiJrnlTeml-Close-IO-Type">
+    <xs:sequence>
+      <xs:element name="TEMPLATE_CODE" type="xs:string" />
+      <xs:element minOccurs="0" name="MODNO" type="xs:integer" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="MultiJrnlTeml-Create-IO-Type">
+    <xs:sequence>
+      <xs:element name="TEMPLATE_CODE" type="xs:string" />
+      <xs:element minOccurs="0" name="DESCRIPTION" type="xs:string" />
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="Detms-Jrnl-Tmpl-Detail">
+        <xs:complexType>
+          <xs:sequence>
+            <xs:element name="TEMPLATE_CODE" type="xs:string" />
+            <xs:element name="SERIAL_NO" type="xs:decimal" />
+            <xs:element minOccurs="0" name="DR_CR" type="xs:string" />
+            <xs:element minOccurs="0" name="ACORGL_NO" type="xs:string" />
+            <xs:element minOccurs="0" name="TXN_CODE" type="xs:string" />
+            <xs:element minOccurs="0" name="ADDL_TEXT" type="xs:string" />
+          </xs:sequence>
+        </xs:complexType>
+      </xs:element>
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="Decbatop-Confirm-IO-Type">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="BRANCH_CODE" type="xs:string" />
+      <xs:element minOccurs="0" name="BATCH_NUMBER" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="BatAuth-DE-Req-IO-Type">
+    <xs:sequence>
+      <xs:element name="BRANCH" type="xs:string" />
+      <xs:element name="BATNO" type="xs:string" />
+      <xs:element name="LASAUTHBY" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="MultiJrnlBook-Modify-IO-Type">
+    <xs:sequence>
+      <xs:element name="REFERENCE_NO" type="xs:string" />
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="Detbs-Jrnl-Txn-Detail">
+        <xs:complexType>
+          <xs:sequence>
+            <xs:element name="SERIAL_NO" type="xs:decimal" />
+            <xs:element minOccurs="0" name="DR_CR" type="xs:string" />
+            <xs:element minOccurs="0" name="BRANCH_CODE" type="xs:string" />
+            <xs:element minOccurs="0" name="ACORGL" type="xs:string" />
+            <xs:element minOccurs="0" name="ACCOUNT" type="xs:string" />
+            <xs:element minOccurs="0" name="AMOUNT" type="xs:decimal" />
+            <xs:element minOccurs="0" name="CCY" type="xs:string" />
+            <xs:element minOccurs="0" name="TXN_CODE" type="xs:string" />
+            <xs:element minOccurs="0" name="INSTRUMENT_NO" type="xs:string" />
+            <xs:element minOccurs="0" name="LCY_AMOUNT" type="xs:decimal" />
+            <xs:element minOccurs="0" name="ADDL_TEXT" type="xs:string" />
+            <xs:element minOccurs="0" name="ACDESC" type="xs:string" />
+            <xs:element minOccurs="0" name="CUSTOMER" type="xs:string" />
+            <xs:element minOccurs="0" name="EXCH_RATE" type="xs:decimal" />
+          </xs:sequence>
+        </xs:complexType>
+      </xs:element>
+      <xs:element minOccurs="0" name="Misdetails" type="tns:TxnMIS-Modify-IO-Type" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="TxnMIS-Modify-IO-Type">
+    <xs:sequence>
+      <xs:element name="CONREFNO" type="xs:string" />
+      <xs:element minOccurs="0" name="MISGRP" type="xs:string" />
+      <xs:element minOccurs="0" name="RELACC" type="xs:string" />
+      <xs:element minOccurs="0" name="RELETED_REFERENCE" type="xs:string" />
+      <xs:element minOccurs="0" name="MISHEAD" type="xs:string" />
+      <xs:element minOccurs="0" name="RATEFLG" type="xs:string" />
+      <xs:element minOccurs="0" name="POOLCD" type="xs:string" />
+      <xs:element minOccurs="0" name="REFINANCE_RATE" type="xs:decimal" />
+      <xs:element minOccurs="0" name="REFRATETYP" type="xs:string" />
+      <xs:element minOccurs="0" name="CALCMTH" type="xs:string" />
+      <xs:element minOccurs="0" name="REFXRATE" type="xs:decimal" />
+      <xs:element minOccurs="0" name="REFSPREAD" type="xs:decimal" />
+      <xs:element minOccurs="0" name="REFRATECD" type="xs:string" />
+      <xs:element minOccurs="0" name="COSTCD1" type="xs:string" />
+      <xs:element minOccurs="0" name="COSTCD2" type="xs:string" />
+      <xs:element minOccurs="0" name="COSTCD3" type="xs:string" />
+      <xs:element minOccurs="0" name="COSTCD4" type="xs:string" />
+      <xs:element minOccurs="0" name="COSTCD5" type="xs:string" />
+      <xs:element minOccurs="0" name="MISGRPCOMP" type="xs:string" />
+      <xs:element minOccurs="0" name="MISGRPTXN" type="xs:string" />
+      <xs:element maxOccurs="unbounded" name="Txnmisdetails">
+        <xs:complexType>
+          <xs:sequence />
+        </xs:complexType>
+      </xs:element>
+      <xs:element maxOccurs="unbounded" name="Compmisdetails">
+        <xs:complexType>
+          <xs:sequence />
+        </xs:complexType>
+      </xs:element>
+      <xs:element maxOccurs="unbounded" name="Fundmisdetails">
+        <xs:complexType>
+          <xs:sequence />
+        </xs:complexType>
+      </xs:element>
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="MultiJrnlTeml-Delete-IO-Type">
+    <xs:sequence>
+      <xs:element name="TEMPLATE_CODE" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="Detbs_Jrnl_Log_Type_InputFullType">
+    <xs:sequence>
+      <xs:element name="FCCREF" type="xs:string" />
+      <xs:element name="BATCHNO" type="xs:string" />
+      <xs:element name="CURRNO" type="xs:integer" />
+      <xs:element name="CCY" type="xs:string" />
+      <xs:element name="AMOUNT" type="xs:decimal" />
+      <xs:element minOccurs="0" name="LCYAMT" type="xs:decimal" />
+      <xs:element name="BRN" type="xs:string" />
+      <xs:element name="DRCR" type="tns:DrcrType2" />
+      <xs:element name="ACNO" type="xs:string" />
+      <xs:element name="ACBRN" type="xs:string" />
+      <xs:element name="TXNCD" type="xs:string" />
+      <xs:element name="VALDT" type="xs:anySimpleType" />
+      <xs:element name="MAKERID" type="xs:string" />
+      <xs:element minOccurs="0" name="AUTH_STATUS" type="tns:AuthstatusType1" />
+      <xs:element minOccurs="0" name="RECSTAT" type="tns:RecstatType2" />
+      <xs:element name="MAKERSTAMP" type="xs:anySimpleType" />
+      <xs:element minOccurs="0" name="CHECKERID" type="xs:string" />
+      <xs:element minOccurs="0" name="CHECKERSTAMP" type="xs:anySimpleType" />
+      <xs:element minOccurs="0" name="EXRATE" type="xs:decimal" />
+      <xs:element name="FINCYC" type="xs:string" />
+      <xs:element minOccurs="0" name="INSTNO" type="xs:string" />
+      <xs:element name="PRDCODE" type="xs:string" />
+      <xs:element minOccurs="0" name="RELCUST" type="xs:string" />
+      <xs:element minOccurs="0" name="MISCODE" type="xs:string" />
+      <xs:element minOccurs="0" name="INITDATE" type="xs:anySimpleType" />
+      <xs:element minOccurs="0" name="DWACNO" type="xs:string" />
+      <xs:element minOccurs="0" name="ACCNEW" type="xs:string" />
+      <xs:element minOccurs="0" name="MISGRP" type="xs:string" />
+      <xs:element minOccurs="0" name="ACCDESC" type="xs:string" />
+      <xs:element minOccurs="0" name="BDWACNO" type="xs:string" />
+      <xs:element minOccurs="0" name="ADDLTXT" type="xs:string" />
+      <xs:element minOccurs="0" name="FUNDID" type="xs:string" />
+      <xs:element minOccurs="0" name="SUBSYSTEMSTAT" type="tns:SubsystemstatType2" />
+      <xs:element name="Batch-Master" type="tns:Devws_batch_masterType2" />
+      <xs:element name="Jrnl-Mis" type="tns:Devws_jrnl_misType" />
+      <xs:element name="Mis-Details" type="tns:MISDETAILSType" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="MultiJrnlBook-Authorize-IO-Type">
+    <xs:sequence>
+      <xs:element name="REFERENCE_NO" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="SingleJrnl-Query-IO-Type">
+    <xs:sequence>
+      <xs:element name="FCCREF" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="TxnMIS-Liquidate-IO-Type">
+    <xs:sequence>
+      <xs:element name="CONREFNO" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="Detbs_jrnl_Delete_PKType">
+    <xs:sequence>
+      <xs:element name="FCCREF" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="TxnMIS-Confirm-IO-Type">
+    <xs:sequence>
+      <xs:element name="CONREFNO" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="Detbs_Multi_Auth_InputFullType">
+    <xs:sequence>
+      <xs:element name="FCCREF" type="xs:string" />
+      <xs:element name="BATCHNO" type="xs:string" />
+      <xs:element name="CURRNO" type="xs:integer" />
+      <xs:element name="TXNMAIN" type="xs:string" />
+      <xs:element name="TXNOFFSET" type="xs:string" />
+      <xs:element name="MKRID" type="xs:string" />
+      <xs:element name="VALUEDT" type="xs:anySimpleType" />
+      <xs:element name="AMT" type="xs:decimal" />
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="Multi-Offset-Ovd" type="tns:Detbs_Multi_Auth_ovd_InputFullType" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="TxnMIS-Rollover-IO-Type">
+    <xs:sequence>
+      <xs:element name="CONREFNO" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="CommonReversal-Full-Type">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="AMOUNT_TAGG" type="xs:string" />
+      <xs:element minOccurs="0" name="TRN_REF_NO" type="xs:string" />
+      <xs:element minOccurs="0" name="EVENT_SR_NOO" type="xs:string" />
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="Acvws-All-Ac-Entries-A">
+        <xs:complexType>
+          <xs:sequence>
+            <xs:element minOccurs="0" name="TRN_REF_NO" type="xs:string" />
+            <xs:element minOccurs="0" name="AC_ENTRY_SR_NO" type="xs:decimal" />
+            <xs:element minOccurs="0" name="EVENTT" type="xs:string" />
+            <xs:element minOccurs="0" name="DRCR_INDD" type="xs:string" />
+            <xs:element minOccurs="0" name="TRN_CODE" type="xs:string" />
+            <xs:element minOccurs="0" name="FCY_AMOUNTT" type="xs:decimal" />
+            <xs:element minOccurs="0" name="EXCH_RATE" type="xs:decimal" />
+            <xs:element minOccurs="0" name="LCY_AMOUNTT" type="xs:decimal" />
+            <xs:element minOccurs="0" name="TRN_DT" type="xs:date" />
+            <xs:element minOccurs="0" name="VALUE_DT" type="xs:date" />
+            <xs:element minOccurs="0" name="RELATED_ACCOUNT" type="xs:string" />
+            <xs:element minOccurs="0" name="RELATED_REFERENCE" type="xs:string" />
+            <xs:element minOccurs="0" name="MODULE" type="xs:string" />
+            <xs:element minOccurs="0" name="AMOUNT_TAG" type="xs:string" />
+          </xs:sequence>
+        </xs:complexType>
+      </xs:element>
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="MultiJrnlTeml-Query-IO-Type">
+    <xs:sequence>
+      <xs:element name="TEMPLATE_CODE" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="Delete-DE-Req-IO-Type">
+    <xs:sequence>
+      <xs:element name="BRN" type="xs:string" />
+      <xs:element name="BATNO" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="Detbs_Jrnl_Auth_ovd_InputFullType">
+    <xs:sequence>
+      <xs:element name="FCCREF" type="xs:string" />
+      <xs:element minOccurs="0" name="ESN" type="xs:decimal" />
+      <xs:element minOccurs="0" name="OVDSN" type="xs:integer" />
+      <xs:element name="MODULE" type="xs:string" />
+      <xs:element minOccurs="0" name="ERRCODE" type="xs:string" />
+      <xs:element minOccurs="0" name="PARAM" type="xs:string" />
+      <xs:element minOccurs="0" name="ONLAUTHID" type="xs:string" />
+      <xs:element minOccurs="0" name="REMARKS" type="xs:string" />
+      <xs:element minOccurs="0" name="AUTHBY" type="xs:string" />
+      <xs:element minOccurs="0" name="AUTHDTSTAMP" type="xs:anySimpleType" />
+      <xs:element minOccurs="0" name="TXTSTATUS" type="tns:TxtstatusType2" />
+      <xs:element minOccurs="0" name="OVDSTATUS" type="tns:OvdstatusType2" />
+      <xs:element minOccurs="0" name="CONFIRMED" type="tns:ConfirmedType1" />
+      <xs:element minOccurs="0" name="OVDREMARKS" type="xs:string" />
+      <xs:element minOccurs="0" name="OVDTXT" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="Detms_Batauth_Master_PKType">
+    <xs:sequence>
+      <xs:element name="BRANCH" type="xs:string" />
+      <xs:element name="BATNO" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="Detms_Batauth_Master_IOType">
+    <xs:sequence>
+      <xs:element name="BRANCH" type="xs:string" />
+      <xs:element name="BATNO" type="xs:string" />
+      <xs:element name="LASAUTHBY" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="Devws_Batch_ReassignType">
+    <xs:sequence>
+      <xs:element name="BRN" type="xs:string" />
+      <xs:element name="BATNO" type="xs:string" />
+      <xs:element name="DESCRIP" type="xs:string" />
+      <xs:element name="TYP" type="tns:TypTypeBT" />
+      <xs:element name="LASOPID" type="xs:string" />
+      <xs:element name="LASAUID" type="xs:string" />
+      <xs:element name="LASOPDT" type="xs:date" />
+      <xs:element name="LASAUDT" type="xs:date" />
+      <xs:element name="LOK" type="tns:LocTypeBT" />
+      <xs:element name="CRNO" type="xs:integer" />
+      <xs:element name="DRCHKTOT" type="xs:decimal" />
+      <xs:element name="CRCHKTOT" type="xs:decimal" />
+      <xs:element name="DRENTTOT" type="xs:decimal" />
+      <xs:element name="CRENTTOT" type="xs:decimal" />
+      <xs:element name="AUSTAT" type="tns:AustatTypeBT" />
+      <xs:element name="UPLOD" type="tns:UplodTypeBT" />
+      <xs:element name="BALAN" type="tns:BalanTypeBT" />
+      <xs:element name="SYSBAT" type="tns:SysbatTypeBT" />
+      <xs:element name="POSREQ" type="tns:PosreqTypeBT" />
+      <xs:element name="DELSTAT" type="tns:DelstatTypeBT" />
+      <xs:element name="ASSID" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="Decbatop-Reopen-IO-Type">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="BRANCH_CODE" type="xs:string" />
+      <xs:element minOccurs="0" name="BATCH_NUMBER" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="Decbatop-Authorize-IO-Type">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="BRANCH_CODE" type="xs:string" />
+      <xs:element minOccurs="0" name="BATCH_NUMBER" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="Decbatop-Modify-IO-Type">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="BRANCH_CODE" type="xs:string" />
+      <xs:element minOccurs="0" name="BATCH_NUMBER" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="TxnMIS-Query-IO-Type">
+    <xs:sequence>
+      <xs:element name="CONREFNO" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="Detbs_jrnl_Auth_PKType">
+    <xs:sequence>
+      <xs:element name="FCCREF" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="Devws_batch_master_IO_Type2">
+    <xs:sequence>
+      <xs:element name="BRANCH_CODE" type="xs:string" />
+      <xs:element name="BATCH_NO" type="xs:string" />
+      <xs:element name="DESCRIPTION" type="xs:string" />
+      <xs:element name="DR_CHK_TOTAL" type="xs:decimal" />
+      <xs:element name="CR_CHK_TOTAL" type="xs:decimal" />
+      <xs:element name="BALANCING" type="tns:BalanType1" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="Detbs_Multi_Auth_PKType">
+    <xs:sequence>
+      <xs:element name="FCCREF" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="Detms_Bat_Master_PKType">
+    <xs:sequence>
+      <xs:element name="BRN" type="xs:string" />
+      <xs:element name="BATNO" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="Detms_Bat_Master_IOType">
+    <xs:sequence>
+      <xs:element name="BRN" type="xs:string" />
+      <xs:element name="BATNO" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="Devws_batch_lcy_sumsType">
+    <xs:sequence>
+      <xs:element name="BRN" type="xs:string" />
+      <xs:element name="BATCH" type="xs:string" />
+      <xs:element name="DR_ENT_TOTAL" type="xs:decimal" />
+      <xs:element name="CR_ENT_TOTAL" type="xs:decimal" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="Decbatop-Close-IO-Type">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="BRANCH_CODE" type="xs:string" />
+      <xs:element minOccurs="0" name="BATCH_NUMBER" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="Multi-DE-AUTH-Req-IO-Type">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="FCCREF" type="xs:string" />
+      <xs:element name="BATCHNO" type="xs:string" />
+      <xs:element minOccurs="0" name="CURRNO" type="xs:integer" />
+      <xs:element name="ACCOUNT" type="xs:string" />
+      <xs:element name="CCY" type="xs:string" />
+      <xs:element name="TXNMAIN" type="xs:string" />
+      <xs:element name="TXNOFFSET" type="xs:string" />
+      <xs:element name="MKRID" type="xs:string" />
+      <xs:element name="VALUEDT" type="xs:anySimpleType" />
+      <xs:element name="DRCR" type="tns:DrcrType" />
+      <xs:element name="BRN" type="xs:string" />
+      <xs:element name="AMT" type="xs:decimal" />
+      <xs:element minOccurs="0" name="EXRATE" type="xs:decimal" />
+      <xs:element minOccurs="0" name="INSTNO" type="xs:string" />
+      <xs:element name="MAKDTSTMP" type="xs:anySimpleType" />
+      <xs:element minOccurs="0" name="CHKID" type="xs:string" />
+      <xs:element minOccurs="0" name="CHKDTSTMP" type="xs:anySimpleType" />
+      <xs:element minOccurs="0" name="RECSTAT" type="tns:RecstatType" />
+      <xs:element minOccurs="0" name="AUTHSTAT" type="tns:AuthstatusType" />
+      <xs:element minOccurs="0" name="ADDL_TXT" type="xs:string" />
+      <xs:element minOccurs="0" name="FUND_ID" type="xs:string" />
+      <xs:element minOccurs="0" name="Mlt-Offset-Detail" type="tns:Devws_mlt_offset_detail_IO_Type" />
+      <xs:element minOccurs="0" name="Batch-Master" type="tns:Devws_batch_master_IO_Type" />
+      <xs:element minOccurs="0" name="Mis-Offset-Master" type="tns:Devws_multi_misType" />
+      <xs:element maxOccurs="unbounded" name="Mis-Details" type="tns:MISDETAILSType" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="Decbatop-Rollover-IO-Type">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="BRANCH_CODE" type="xs:string" />
+      <xs:element minOccurs="0" name="BATCH_NUMBER" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="Detbs_Jrnl_Auth_InputFullType">
+    <xs:sequence>
+      <xs:element name="BATCHNO" type="xs:string" />
+      <xs:element name="CURRNO" type="xs:integer" />
+      <xs:element name="TXNCODE" type="xs:string" />
+      <xs:element name="VALDT" type="xs:anySimpleType" />
+      <xs:element name="ACCOUNT" type="xs:string" />
+      <xs:element name="AMOUNT" type="xs:decimal" />
+      <xs:element name="MKRID" type="xs:string" />
+      <xs:element name="FCCREF" type="xs:string" />
+      <xs:element maxOccurs="unbounded" name="Single-Contract-Ovd" type="tns:Detbs_Jrnl_Auth_ovd_InputFullType" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="CommonReversal-PK-Type">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="TRN_REF_NO" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="Decbatop-Liquidate-IO-Type">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="BRANCH_CODE" type="xs:string" />
+      <xs:element minOccurs="0" name="BATCH_NUMBER" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="TxnMIS-Authorize-IO-Type">
+    <xs:sequence>
+      <xs:element name="CONREFNO" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="Decbatop-Delete-IO-Type">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="BRANCH_CODE" type="xs:string" />
+      <xs:element minOccurs="0" name="BATCH_NUMBER" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="Decbatop-Reverse-IO-Type">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="BRANCH_CODE" type="xs:string" />
+      <xs:element minOccurs="0" name="BATCH_NUMBER" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="TxnMIS-Close-IO-Type">
+    <xs:sequence>
+      <xs:element name="CONREFNO" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="TxnMIS-Delete-IO-Type">
+    <xs:sequence>
+      <xs:element name="CONREFNO" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:simpleType name="UBSCOMPType">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="FCUBS" />
+      <xs:enumeration value="FCIS" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="MsgStatType">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="SUCCESS" />
+      <xs:enumeration value="WARNING" />
+      <xs:enumeration value="FAILURE" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="TypTypeBT">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="J" />
+      <xs:enumeration value="M" />
+      <xs:enumeration value="T" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="LocTypeBT">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="Y" />
+      <xs:enumeration value="N" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="AustatTypeBT">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="U" />
+      <xs:enumeration value="A" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="UplodTypeBT">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="Y" />
+      <xs:enumeration value="N" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="BalanTypeBT">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="Y" />
+      <xs:enumeration value="N" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="SysbatTypeBT">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="Y" />
+      <xs:enumeration value="N" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="PosreqTypeBT">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="Y" />
+      <xs:enumeration value="N" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="DelstatTypeBT">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="Y" />
+      <xs:enumeration value="N" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="TxtstatusType">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="A" />
+      <xs:enumeration value="U" />
+      <xs:enumeration value="R" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="OvdstatusType">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="Y" />
+      <xs:enumeration value="N" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="ConfirmedType">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="Y" />
+      <xs:enumeration value="N" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="ConfreqdType">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="Y" />
+      <xs:enumeration value="N" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="TypType6">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="J" />
+      <xs:enumeration value="M" />
+      <xs:enumeration value="T" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="LocType6">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="Y" />
+      <xs:enumeration value="N" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="AustatType2">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="U" />
+      <xs:enumeration value="A" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="DrcrType">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="D" />
+      <xs:enumeration value="C" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="RecstatType">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="O" />
+      <xs:enumeration value="C" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="AuthstatusType">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="U" />
+      <xs:enumeration value="A" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="DelstatType4">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="Y" />
+      <xs:enumeration value="N" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="SubsystemstatType">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="D" />
+      <xs:enumeration value="C" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="TypType2">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="J" />
+      <xs:enumeration value="M" />
+      <xs:enumeration value="T" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="LocType2">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="Y" />
+      <xs:enumeration value="N" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="AustatType3">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="U" />
+      <xs:enumeration value="A" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="UplodType2">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="Y" />
+      <xs:enumeration value="N" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="BalanType2">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="Y" />
+      <xs:enumeration value="N" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="SysbatType4">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="Y" />
+      <xs:enumeration value="N" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="PosreqType4">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="Y" />
+      <xs:enumeration value="N" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="DrcrType2">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="D" />
+      <xs:enumeration value="C" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="AuthstatusType1">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="U" />
+      <xs:enumeration value="A" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="RecstatType2">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="O" />
+      <xs:enumeration value="C" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="SubsystemstatType2">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="D" />
+      <xs:enumeration value="C" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="TypType4">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="J" />
+      <xs:enumeration value="M" />
+      <xs:enumeration value="T" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="LocType4">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="Y" />
+      <xs:enumeration value="N" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="AustatType1">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="U" />
+      <xs:enumeration value="A" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="UplodType4">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="Y" />
+      <xs:enumeration value="N" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="BalanType1">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="Y" />
+      <xs:enumeration value="N" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="SysbatType2">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="Y" />
+      <xs:enumeration value="N" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="PosreqType2">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="Y" />
+      <xs:enumeration value="N" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="DelstatType2">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="Y" />
+      <xs:enumeration value="N" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="TxtstatusType2">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="A" />
+      <xs:enumeration value="U" />
+      <xs:enumeration value="R" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="OvdstatusType2">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="Y" />
+      <xs:enumeration value="N" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="ConfirmedType1">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="Y" />
+      <xs:enumeration value="N" />
+    </xs:restriction>
+  </xs:simpleType>
+</xs:schema>

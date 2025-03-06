@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+
+<Configuration>
+  <DBLINK>yT1jiq+fvMTmYYde0KxOPY+yfe+BZmP47rjmR6VbiPVDUpJWUVMLyUyQXmRN2u+B9wzYm1zIY95hYByxsE90/klwkqQY0JyAMxorPEXOH073i2nIxrX6VPLsU+9h6PwxkfDidCKO5/RRtO4/IJZ19GVCnpu4XfEVapNyYpCgSqIUsqTsPbEh+dEdIOPdBFXR97HsComEH3ie7N6Q7ily4w==</DBLINK>
+  <ViewQuery>SELECT  `id`,`Internal_reference`,`Tele_reference`,`Transaction_status`,`Phone_number`,`Amount`,DATE_FORMAT(`Transaction_date`,'%d/%m/%Y'),`Transaction_source`,`Destination`, 'TOPUP' AS NETWORK_NAME FROM `topupdb`.`topup_history` WHERE Transaction_date LIKE '%@@DATE%'</ViewQuery>
+  <Desfloderpath>C:\inetpub\wwwroot\StarRECON\Files\Extraction\Files</Desfloderpath>
+  <Filename>TOPUP</Filename>
+  <filedateformart>ddMMyyyy</filedateformart>  
+</Configuration>
+

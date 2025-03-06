@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+
+<Configuration>
+  <host>10.3.13.81</host>
+  <username>mesfin</username>
+  <password>ykvSQEDEMh6I3vWQlH3qsSXZ7cCo/vfmBFm5Vxf/qng=</password>
+  <Desfloderpath>C:\inetpub\wwwroot\RECONUAT\Files\Extraction\Files</Desfloderpath>
+  <remoteDirectory>/Swift-Files/RECEPTION/</remoteDirectory>
+</Configuration>
+

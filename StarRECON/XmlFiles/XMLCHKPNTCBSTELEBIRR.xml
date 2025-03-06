@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+
+<Configuration>
+<DBLINK>xt1ZcH09c0acZ8d1vxpdvNcs22j9ZM3a0MIZFWCOZdrRQDcYns6MiiVkjISZ8/lauMU2EsrVkaQD5PiMOhv1mPGA5rRTAUJAGwTiXAnlZ3+pJVxah3XXktYChyHW4w7HWRyWxImc7meT2BCggucxsQ76IohjxO05igJKmsH36B9ynYzH3yzcNDunpJ3/pJyC</DBLINK>
+  <DBLINKOLD>SeRx4jQHxR1RdsyeCzeuCbk0KdcstYCmdo81HkNNrDGzXDVyjZpNrJN2EhGYw6waxqYh71omndv6lfkj5AJoASHs0CHvYGQv66QOCCTJcI3tTPhAMpf4PRYhM887nLGxSZAS3FPYaEWroWN6SB4RulbKus3xRipL93ADtMB6AAA22lsSlw5R1k2lu0mBHpOxkbX3NBYzLZ3bxus58vABSIPKQ6NSEZDInaH0n0ZotmX+v3ejTNEEozB2A7nUucuR9o4V5XJyefuDaZtJF9wftggSgUU+yPRzGB1VrY50gcwfl6yS2QjjLJvULet9fQPA2SWriRsHRoTo6zk6KajYWCQ018GuWmSPFIf2JQhKn0rHUQ0+h+J2UNWHL1whJzu3hY8SDLDJHhh0B4uOQM5oMHe/dZBH1CmNwqYrqP16Bc1v05hxqXLYNpaxz+l6sHMh</DBLINKOLD>
+  <ViewQuery>select a.*, CASE WHEN debit_amount is null then a.credit_amount ELSE a.debit_amount END amt, CASE WHEN RESULTCODE is null then 0 ELSE a.RESULTCODE END RC, CASE WHEN credIT_ACCT_NO='67302907' THEN 'MONEY LOAD' ELSE 'MONEY RECEIVED' END,TO_CHAR(TO_DATE(a.DEBIT_VALUE_DATE,'DD-MON-YY'),'DD-MON-YY') AS TXN_DATE from MIS_TELEBIRR_WALLET_STMT a where  record_status not like 'REVE' AND DEBIT_VALUE_DATE='@@DATE'</ViewQuery>
+  <Desfloderpath>C:\inetpub\wwwroot\RECONUAT\Files\Extraction\Files</Desfloderpath>
+  <Filename>BOATELEBIRR</Filename>
+  <filedateformart>ddMMyyyy</filedateformart>  
+</Configuration>
+

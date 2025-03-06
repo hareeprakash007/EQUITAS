@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- 
+  //RECON CONFIGURATION
+  //AUTHOR : SASIKUMAR
+  //DATE   : 06/MAY/2016
+-->
+<Configuration>
+  <!--File Upload Config for SQL Server-->
+  <DB_SERVER_NAME>CGS-250116</DB_SERVER_NAME>
+  <!--<DB_SERVER_IP>\\192.168.2.101</DB_SERVER_IP>-->
+  <DB_SERVER_IP>\\10.5.36.250</DB_SERVER_IP>
+<!--<DB_SERVER_IP>\\100.67.69.159</DB_SERVER_IP>-->
+  <!--<DB_SERVER_IP>\\CGS-250116</DB_SERVER_IP>-->
+  <DB_SERVER_UPLOADFILE_PATH>\StarRECON\Upload\Files\</DB_SERVER_UPLOADFILE_PATH>
+  <DB_SERVER_CONTROLFILE_PATH>\StarRECON\Upload\ControlFiles\</DB_SERVER_CONTROLFILE_PATH>
+  <DB_SERVER_ERRORFILE_PATH>\StarRECON\Upload\ErrorLogs\</DB_SERVER_ERRORFILE_PATH>
+  <!--Report Logo Should be in .jpg image-->
+  <BANKLOGO>
+    <!--<HB>HB_logo.jpg</HB>-->
+    <CBE>CBE.jpg</CBE>
+    <!--<DB>dashen_logo.jpg</DB>-->
+  </BANKLOGO>
+  <!--ATM APPENDING IN SAME FILE -->
+  <PREVIOUS_FILE_DEL_ENTITY_ID>E8,E3,E2,E16</PREVIOUS_FILE_DEL_ENTITY_ID>
+  <!--DEFAULT USER-->
+  <!--Defualt-ADMIN,HMAADMIN-->
+  <DEFAULTUSER>Pvp1ZM215aEPm4hkddJxcg==,mIuQcKNO2ddCAJRbQt3vwtz5BIgnFZ5SxJyNwyJvG9k=</DEFAULTUSER>
+  <!--bank-bankadmin-->
+  <BANKUSER>cfXu7QUQwt+FQ9zRAX7o+dfZuRUfSqPKX/XKfa1iuYg=</BANKUSER>
+ 
+  <SETTLEMNT_DETAILS>
+    <DB>
+      <Settle_Gains_Loss_Account>12345678</Settle_Gains_Loss_Account>
+      <Settle_Diff_Amount>2</Settle_Diff_Amount>
+      <Settle_Account_Br_Code>040</Settle_Account_Br_Code>
+    </DB>
+  </SETTLEMNT_DETAILS>
+  <SETTLEMENTDATEFORMAT>
+    dd/MM/yyyy,M/d/yyyy,M/d/yy,MM/dd/yy,MM/dd/yy,MM/dd/yyyy,yyyy-MM-dd,dd-MMM-yy,dd-MM-yy,dd-MM-yyyy,ddMMyy,ddMMyyyy,yyMMdd,yyyyMMdd,MMyydd,MMyyyydd,MMddyy,MMddyyyy
+  </SETTLEMENTDATEFORMAT>
+</Configuration>
+

@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+
+<Configuration>
+  <DBLINK>SeRx4jQHxR1RdsyeCzeuCbk0KdcstYCmdo81HkNNrDGzXDVyjZpNrJN2EhGYw6waxqYh71omndv6lfkj5AJoASHs0CHvYGQv66QOCCTJcI3tTPhAMpf4PRYhM887nLGxSZAS3FPYaEWroWN6SB4RulbKus3xRipL93ADtMB6AAA22lsSlw5R1k2lu0mBHpOxkbX3NBYzLZ3bxus58vABSIPKQ6NSEZDInaH0n0ZotmX+v3ejTNEEozB2A7nUucuR9o4V5XJyefuDaZtJF9wftggSgUU+yPRzGB1VrY50gcwfl6yS2QjjLJvULet9fQPA2SWriRsHRoTo6zk6KajYWCQ018GuWmSPFIf2JQhKn0rHUQ0+h+J2UNWHL1whJzu3hY8SDLDJHhh0B4uOQM5oMHe/dZBH1CmNwqYrqP16Bc1v05hxqXLYNpaxz+l6sHMh</DBLINK>
+  <ViewQuery>select to_char(to_date(MIS_GIZEPAY_STMT.DEBIT_VALUE_DATE,'DD-MON-YY'),'DD-MON-YY') ,MIS_GIZEPAY_STMT.*, substr(ref_no, 1,12) FTREF, case when credit_their_ref is not null then credit_their_ref else substr(debit_their_ref,2,13) end their_ref,CASE WHEN CONF_CODE IS NULL THEN  SUBSTR(REF_NO,0,12) ELSE "CONF_CODE" END CONF_CODE2 from MIS_GIZEPAY_STMT where record_status='MAT' and debit_value_date like '@@DATE' order by debit_value_date</ViewQuery>
+  <Desfloderpath>C:\inetpub\wwwroot\STARRECON\Files\Extraction\Files</Desfloderpath>
+  <Filename>BOAGIZECBS</Filename>
+  <filedateformart>ddMMyyyy</filedateformart>  
+</Configuration>
+

@@ -1,0 +1,967 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<configuration>
+  <appSettings>
+
+    <!-- Common Error Message -->
+    <add key="ERR_MSG_1" value="Unable to connect to Database.Please contact Administrator...!"/>
+    <add key="ERR_MSG_2" value="Unable to connect to your Financial.Please contact Administrator...!"/>
+    <add key="ERR_MSG_3" value="Unable to change your password.Please contact Administrator...!"/>
+    <!--<add key="ERR_MSG_4" value="Unable to Search User Name...Please contact Administrator...!"/>-->
+    <add key="ERR_MSG_4" value="User Name does not exist...!"/>
+    <add key="ERR_MSG_5" value="Unable to get your password...Please contact Administrator...!"/>
+    <add key="ERR_MSG_6" value="Unable to clear your given details...Please contact Administrator...!"/>
+    <add key="ERR_MSG_7" value="Unable to lock user...Please contact Administrator...!"/>
+
+    <!--LICENSE-->
+    <add key="LIC_MSG_1" value="License File not found...Contact Administrator..!" />
+    <add key="LIC_MSG_2" value="Invalid License, Please Contact Administrator..." />
+    <add key="LIC_MSG_3" value="Invalid LicenseKey...Contact Administrator..!" />
+    <add key="LIC_MSG_4" value="StarRECON License has Expired...!" />
+    <add key="LIC_MSG_5" value="Configuration Date Not available - Demo Version Expired...!" />
+    <add key="LIC_MSG_5" value="Configuration Date Not available - Demo Version Expired...!" />
+    <add key="LIC_MSG_6" value="License/Some of the Information in License File is Missing.Please Contact Administrator...!"/>
+    <add key="LIC_MSG_7" value="Exceeds the concurrent user access limit.. please wait for some time and try....!"/>
+    <add key="LIC_MSG_8" value="User creation exceeds the limit for this institution....!"/>
+    
+
+    <!--Populate Length-->
+    <add key="POPLEN_MSG_1" value="You are not allowed to Login..First Configure User Minimum,Maximum Length and Password Minimum,Maximum Length...!" />
+    <add key="POPLEN_MSG_2" value="You are not allowed to Login..First Configure User Minimum and Maximum Length...!" />
+    <add key="POPLEN_MSG_3" value="You are not allowed to Login..First Configure User Maximum Length...!" />
+    <add key="POPLEN_MSG_4" value="You are not allowed to Login..First Configure Password Minimum Length...!" />
+    <add key="POPLEN_MSG_5" value="You are not allowed to Login..First Configure Password Maximum Length...!" />
+    <add key="POPLEN_MSG_6" value="You are not allowed to Login..First Configure User Name should contain Special character (and/or) Character (and/or) Numbers...!" />
+    <add key="POPLEN_MSG_7" value="You are not allowed to Login..First Configure Password should contain Special character (and/or) Character (and/or) Numbers...!" />
+
+    <!--Login User-->
+    <add key="L_MSG_1" value="Invalid User...!" />
+    <add key="L_MSG_2" value="Valid User/Wrong Password...!" />
+    <add key="L_MSG_3" value="User Already Login...!" />
+    <add key="L_MSG_4" value="User Locked, Please Contact Administrator...!" />
+    <add key="L_MSG_5" value="Login Retry Exceeds the limit..Contact Administrator...!" />
+    <add key="L_MSG_6" value="Access Denied for this User...!" />
+    <add key="L_MSG_7" value="No Financial Configure to this user...!" />
+    <add key="L_MSG_8" value="Due to Session Expired,You are not allowed to Change Password...Please Login again...!" />
+    <add key="L_MSG_9" value="Your Password has been Expired.. Enter Your new Password...!"/>
+    <add key="L_MSG_10" value="Your Password Changed Successfully.. Please Login with your new Password...!"/>
+    <add key="L_MSG_11" value="User does not exist...Enter valid User Name...!"/>
+    <add key="L_MSG_12" value="Invalid Details to get Password.. Please give correct details..!"/>
+    <add key="L_MSG_13" value="User Login Status is null...!"/>
+    <add key="L_MSG_14" value="Currently User not Locked...Please Login...!"/>
+    <add key="L_MSG_15" value="Invalid Details to Unlock User.. Please give correct details..!"/>
+    <add key="L_MSG_16" value="User has Unlocked Successfully...Please Login again...!"/>
+    <add key="L_MSG_17" value="Financial Changed Successfully...!"/>
+    <add key="L_MSG_18" value="Old Password and New Password should not be same...!"/>
+    <add key="L_MSG_20" value="Incorrect Old Password...!"/>
+    <add key="L_MSG_19" value="Invalid Financial...!"/>
+    <add key="L_MSG_21" value="Currently User has requested for Password Reset...!"/>
+    <add key="L_MSG_22" value="Reset Password Key is not matching, Please Enter Correct Key...!"/>
+    <add key="L_MSG_23" value="Request made for Forget Password...!"/>
+    <add key="L_MSG_24" value="Unable connect to Database!..Contact Administrator...!"/>
+
+    <!--<add key="L_MSG_1" value="This user is already Login..!" />
+    <add key="L_MSG_2" value="Invalid UserName" />
+    <add key="L_MSG_3" value="Invalid Password" />
+    <add key="L_MSG_4" value="Successfully Unlocked the User" />
+    <add key="L_MSG_5" value="User Locked, Please Contact Administrator..." />
+    <add key="L_MSG_6" value="Invalid License, Please Contact Administrator..." />
+    <add key="L_MSG_7" value="License File not found...Contact Administrator..!" />
+    <add key="L_MSG_8" value="Invalid LicenseKey...Contact Administrator..!" />
+    <add key="L_MSG_9" value="Login Retry Exceeds the limit..Contact Administrator..!" />
+    <add key="L_MSG_10" value="Database Connection not established...!" />
+    <add key="L_MSG_11" value="User Session Expired.Please Unlock to Proceed..!" />-->
+
+    <!--Financial Institution-->
+    <add key="FI_MSG_1" value="Financial Inserted Successfully" />
+    <add key="FI_MSG_2" value="Financial Updated Successfully"/>
+    <add key="FI_MSG_3" value="Financial Deleted Successfully"/>
+    <add key="FI_MSG_4" value="Are you Sure Do you want to DELETE"/>
+    <add key="FI_MSG_5" value="Are you Sure Do you want to SAVE"/>
+    <add key="FI_MSG_6" value="Values Can not be Null"/>
+    <add key="FI_MSG_7" value="Financial Name Can not be Null"/>
+    <add key="FI_MSG_8" value="Financial Name accepts only alphabets"/>
+    <add key="FI_MSG_9" value="Financial Description accepts only alphabets and Numbers"/>
+    <add key="FI_MSG_10" value="Financial Description accepts only 100 characters"/>
+    <add key="FI_MSG_11" value="Financial Name Already Exist"/>
+    <add key="FI_MSG_12" value="Selected Financial ID is referred by other Screen(s), Please remove that referrence and then Delete"/>
+
+    <!--Financial SubType-->
+    <add key="I_MSG_1" value="Institution Inserted Successfully" />
+    <add key="I_MSG_2" value="Institution Updated Successfully"/>
+    <add key="I_MSG_3" value="Institution Deleted Successfully"/>
+    <add key="I_MSG_4" value="Are you Sure Do you want to DELETE"/>
+    <add key="I_MSG_5" value="Are you Sure Do you want to SAVE"/>
+    <add key="I_MSG_6" value="Institution ID Can not be Null"/>
+    <add key="I_MSG_7" value="Institution ID accepts only Numbers"/>
+    <add key="I_MSG_8" value="Please Select the Financial name"/>
+    <add key="I_MSG_9" value="Institution ID Already Exist"/>
+    <add key="I_MSG_10" value="Please Select the Entity name"/>
+
+    <!--Entity Details-->
+    <add key="E_MSG_1" value="Entity Inserted Successfully" />
+    <add key="E_MSG_2" value="Entity Updated Successfully"/>
+    <add key="E_MSG_3" value="Entity Deleted Successfully"/>
+    <add key="E_MSG_4" value="Are you Sure Do you want to DELETE"/>
+    <add key="E_MSG_5" value="Are you Sure Do you want to SAVE"/>
+    <add key="E_MSG_6" value="Upload Table Name can not be Null"/>
+    <add key="E_MSG_7" value="Please Select the Financial Name"/>
+    <add key="E_MSG_8" value="Entity Description accepts only alphabets and Numbers"/>
+    <add key="E_MSG_9" value="Entity Description accepts only 100 characters"/>
+    <add key="E_MSG_10" value="Entity Name Already Exist"/>
+    <add key="E_MSG_11" value="Selected Entity ID is referred by other Screen(s), Please remove that referrence and then Delete"/>
+    <add key="E_MSG_12" value="Entity Name accepts only alphabets"/>
+    <add key="E_MSG_13" value="Reconcile Table Name can not be Null"/>
+    <add key="E_MSG_14" value="Pending Table Name can not be Null"/>
+    <add key="E_MSG_15" value="Please Enter Financial Name"/>
+    <add key="E_MSG_16" value="Please Enter User Name"/>
+    <add key="E_MSG_17" value="Invaild Financial Name"/>
+    <add key="E_MSG_18" value="Invaild User Name"/>
+    <add key="E_MSG_19" value="Reset Password Request Already is in waiting process"/>
+    <add key="E_MSG_20" value="Please Enter Password"/>
+    <add key="E_MSG_21" value="Invalid Password"/>
+    <add key="E_MSG_22" value="User Not Locked"/>
+    <add key="E_MSG_23" value="Reset Password Request Already is in waiting process"/>
+	<add key="E_MSG_24" value="This User is InActive."/>
+    
+    
+    <!--Entity Details-->
+    <add key="EM_MSG_1" value="Entity Mapping Inserted Successfully" />
+    <add key="EM_MSG_2" value="Entity Mapping Updated Successfully"/>
+    <add key="EM_MSG_3" value="Are you Sure Do you want to SAVE"/>
+    <add key="EM_MSG_4" value="Please Select Type To Map Entities"/>
+    <add key="EM_MSG_5" value="Please Select From Entity"/>
+    <add key="EM_MSG_6" value="Please Select To Entity"/>
+    <add key="EM_MSG_7" value="Please Select Financial Name"/>
+    <add key="EM_MSG_8" value="Entity Mapping Already Exist"/>
+    <add key="EM_MSG_9" value="Super User Unable to Reset Password"/>
+
+
+
+    <!--KeyField Configuration-->
+    <add key="KF_MSG_1" value="KeyField Inserted Successfully" />
+    <add key="KF_MSG_2" value="KeyField Updated Successfully"/>
+    <add key="KF_MSG_3" value="KeyField Deleted Successfully"/>
+    <add key="KF_MSG_4" value="Are you Sure Do you want to DELETE"/>
+    <add key="KF_MSG_5" value="Are you Sure Do you want to SAVE"/>
+    <add key="KF_MSG_6" value="Entity is not Configured,Please Configure Entity for this Financial Name...! "/>
+    <add key="KF_MSG_7" value="Table is not Configured,Please Configure table for this Entity...! "/>
+    <add key="KF_MSG_8" value="Please Select the Financial name"/>
+    <add key="KF_MSG_9" value="Please Select the Entity name"/>
+    <add key="KF_MSG_10" value="KeyField Description accepts only alphabets and Numbers"/>
+    <add key="KF_MSG_11" value="Entity Description accepts only 500 characters"/>
+    <add key="KF_MSG_12" value="Please Select the Keyfield Status"/>
+    <add key="KF_MSG_13" value="Table Field(s) is not Configured,Please Configure Table Field(s) for this Entity...! "/>
+    <add key="KF_MSG_14" value="Please Select the Mapped Table"/>
+    <add key="KF_MSG_15" value="Please Select the From Table Field(s)"/>
+    <add key="KF_MSG_16" value="Please Select the To Table Field(s)"/>
+
+    <!--Currency Configuration-->
+    <add key="CC_MSG_1" value="Currency Code Inserted Successfully" />
+    <add key="CC_MSG_2" value="Currency Code Updated Successfully"/>
+    <add key="CC_MSG_3" value="Currency Code Deleted Successfully"/>
+    <add key="CC_MSG_4" value="Are you Sure Do you want to DELETE"/>
+    <add key="CC_MSG_5" value="Are you Sure Do you want to SAVE"/>
+    <add key="CC_MSG_6" value="Values Cannot be Null"/>
+    <add key="CC_MSG_7" value="Currency Code Cannot be Null"/>
+    <add key="CC_MSG_8" value="Currency Name Cannot be Null"/>
+    <add key="CC_MSG_9" value="Country Cannot be Null"/>
+    <add key="CC_MSG_10" value="Abbreviation Cannot be Null"/>
+    <add key="CC_MSG_11" value="Currency Code accepts only Numbers"/>
+    <add key="CC_MSG_12" value="Currency Name accepts only alphabets"/>
+    <add key="CC_MSG_13" value="Country accepts only alphabets"/>
+    <add key="CC_MSG_14" value="Abbreviation accepts only alphabets"/>
+    <add key="CC_MSG_15" value="Description accepts only alphabets and Numbers"/>
+    <add key="CC_MSG_16" value="Description accepts only 50 characters"/>
+    <add key="CC_MSG_17" value="Currency Code Already Exist"/>
+    <add key="CC_MSG_18" value="Currency Name Already Exist"/>
+    <add key="CC_MSG_19" value="Abbreviation Already Exist"/>
+    <add key="CC_MSG_20" value="Selected Currency Code is referred by other Screen(s), Please remove that referrence and then Delete"/>
+
+    <!--Menu Configuration-->
+    <add key="MC_MSG_1" value="Menu Information Inserted Successfully" />
+    <add key="MC_MSG_2" value="Menu Information Updated Successfully"/>
+    <add key="MC_MSG_3" value="Menu Information Deleted Successfully"/>
+    <add key="MC_MSG_4" value="Are you Sure Do you want to DELETE"/>
+    <add key="MC_MSG_5" value="Are you Sure Do you want to SAVE"/>
+    <add key="MC_MSG_6" value="Values Cannot be Null"/>
+    <add key="MC_MSG_7" value="Menu Name Cannot be Null"/>
+    <add key="MC_MSG_8" value="Please Select the URL for this Menu"/>
+    <add key="MC_MSG_9" value="Please Select the Menu Status"/>
+    <add key="MC_MSG_10" value="Menu Name accepts only alphabets"/>
+    <add key="MC_MSG_11" value="Description accepts only alphabets and Numbers"/>
+    <add key="MC_MSG_12" value="Description accepts only 100 characters"/>
+    <add key="MC_MSG_13" value="Menu Name Already Exist"/>
+    <add key="MC_MSG_14" value="Menu URL is Assigned to Another Menu"/>
+    <add key="MC_MSG_15" value="Selected Menu is referred by Profile(s), Please remove that referrence and then Delete"/>
+    <add key="MC_MSG_16" value="Selected Menu is a Parent For an Menu(s), Please remove that referrence and then Delete"/>
+    <add key="MC_MSG_17" value="Please Select the Parent for this Menu"/>
+    <add key="MC_MSG_18" value="Selected Menu is a Parent for an Menu(s), Please remove that referrence to make parent to be acted as Child Menu"/>
+    <add key="MC_MSG_19" value="Only Group Menu for the reports can be create for this Menu,Please Click Cancel If you dont want to do further operations. Else to configure Report,Please Select the Report Configuration Menu"/>
+    <add key="MC_MSG_20" value="Selected Menu is a Group Menu referred by Report(s), Please remove that referrence and then Delete"/>
+    <add key="MC_MSG_21" value="Please Select the URL"/>
+    <add key="MC_MSG_22" value="Please Select the Parent Name"/>
+
+
+    <!--Report Configuration-->
+    <add key="RC_MSG_1" value="Report Information Inserted Successfully" />
+    <add key="RC_MSG_2" value="Report Information Updated Successfully"/>
+    <add key="RC_MSG_3" value="Report Information Deleted Successfully"/>
+    <add key="RC_MSG_4" value="Are you Sure Do you want to DELETE"/>
+    <add key="RC_MSG_5" value="Are you Sure Do you want to SAVE"/>
+    <add key="RC_MSG_6" value="Values Cannot be Null"/>
+    <add key="RC_MSG_7" value="Report Name Cannot be Null"/>
+    <add key="RC_MSG_8" value="File Name Cannot be Null"/>
+    <add key="RC_MSG_9" value="Please Select the Report Status"/>
+    <add key="RC_MSG_10" value="Report Name accepts only alphabets"/>
+    <add key="RC_MSG_11" value="Description accepts only alphabets and Numbers"/>
+    <add key="RC_MSG_12" value="Description accepts only 500 characters"/>
+    <add key="RC_MSG_13" value="Report Name Already Exist"/>
+    <add key="RC_MSG_14" value="Report File Name Already Exist"/>
+    <add key="RC_MSG_15" value="Selected Report is referred by other Screen(s), Please remove that referrence and then Delete"/>
+    <add key="RC_MSG_16" value="Please Select the File Name"/>
+    <add key="RC_MSG_17" value="Please Select the Group Name"/>
+    <add key="RC_MSG_18" value="Please Select the Table Name"/>
+
+    <!--SQL Configuration-->
+    <add key="SC_MSG_1" value="SQL Query Inserted Successfully" />
+    <add key="SC_MSG_2" value="SQL Query  Updated Successfully"/>
+    <add key="SC_MSG_3" value="SQL Query  Deleted Successfully"/>
+    <add key="SC_MSG_4" value="Are you Sure Do you want to DELETE"/>
+    <add key="SC_MSG_5" value="Are you Sure Do you want to SAVE"/>
+    <add key="SC_MSG_6" value="Values Can not be Null"/>
+    <add key="SC_MSG_7" value="SQL Query Can not be Null"/>
+    <add key="SC_MSG_8" value="Please Select the status"/>
+    <add key="SC_MSG_9" value="SQL QUERY accepts only alphabets"/>
+    <add key="SC_MSG_10" value="SQL Description accepts only alphabets and Numbers"/>
+    <add key="SC_MSG_11" value="SQL Description accepts only 1000 characters"/>
+    <add key="SC_MSG_12" value="SQL Description accepts only 500 characters"/>
+    <add key="SC_MSG_13" value="SQL Query Already Exist"/>
+    <add key="SC_MSG_14" value="Selected SQL ID is referred by other Screen(s), Please remove that referrence and then Delete"/>
+    <add key="SC_MSG_15" value="Accepts Only SELECT Query"/>
+
+    <!--Report-SQL Relation Configuration-->
+    <add key="RSC_MSG_1" value="Report-SQL Relation Inserted Successfully" />
+    <add key="RSC_MSG_2" value="Report-SQL Relation Updated Successfully"/>
+    <add key="RSC_MSG_3" value="Report-SQL Relation Deleted Successfully"/>
+    <add key="RSC_MSG_4" value="Are you Sure Do you want to DELETE"/>
+    <add key="RSC_MSG_5" value="Are you Sure Do you want to SAVE"/>
+    <add key="RSC_MSG_6" value="Please Select the Report Name"/>
+    <add key="RSC_MSG_7" value="Please Select the SQL Query ID"/>
+    <add key="RSC_MSG_8" value="Report-SQL Relation Already Exist"/>
+
+    <!--Matched Table Field Configuration-->
+    <add key="MTF_MSG_1" value="Matched Table Field Inserted Successfully" />
+    <add key="MTF_MSG_2" value="Matched Table Field Updated Successfully"/>
+    <add key="MTF_MSG_3" value="Matched Table Field Deleted Successfully"/>
+    <add key="MTF_MSG_4" value="Are you Sure Do you want to DELETE"/>
+    <add key="MTF_MSG_5" value="Are you Sure Do you want to SAVE"/>
+    <add key="MTF_MSG_6" value="Please Select the Financial name"/>
+    <add key="MTF_MSG_7" value="Please Select the Entity name"/>
+    <add key="MTF_MSG_8" value="Please Select the Matched Table Field"/>
+    <add key="MTF_MSG_9" value="Please Select the Mapping Field"/>
+    <add key="MTF_MSG_10" value="Match Field Mapping Aleardy Exist for "/>
+    <add key="MTF_MSG_11" value="Entity is not Configured,Please Configure Entity for this Financial Name...! "/>
+    <add key="MTF_MSG_12" value="Field(s) is not Configured,Please Configure Filed(s) for this Entity...! "/>
+    <add key="MTF_MSG_13" value="Financial Name is not configured...! "/>
+    <add key="MTF_MSG_14" value="Matched Table is not configured...! "/>
+    <add key="MTF_MSG_15" value=" This Match Table Field is Aleardy Mapped with another Mapping Field "/>
+    <add key="MTF_MSG_16" value=" This Mapping Field is Aleardy Mapped with another Match table Field "/>
+
+    <!--Terminal ID Configuration-->
+    <add key="TC_MSG_1" value="Terminal Detail Inserted Successfully" />
+    <add key="TC_MSG_2" value="Terminal Detail Updated Successfully"/>
+    <add key="TC_MSG_3" value="Terminal Detail Deleted Successfully"/>
+    <add key="TC_MSG_4" value="Are you Sure Do you want to DELETE"/>
+    <add key="TC_MSG_5" value="Are you Sure Do you want to SAVE"/>
+    <add key="TC_MSG_6" value="Terminal ID can not be Null"/>
+    <add key="TC_MSG_7" value="Terminal Account Number can not be Null"/>
+    <add key="TC_MSG_8" value="Terminal Location can not be Null"/>
+    <add key="TC_MSG_9" value="Terminal ID accepts only alphabets and Numbers without any Space"/>
+    <add key="TC_MSG_10" value="Terminal Account accepts only Numbers"/>
+    <add key="TC_MSG_11" value="Terminal Location accepts only alphabets"/>
+    <add key="TC_MSG_12" value="Terminal Location accepts only 100 characters"/>
+    <add key="TC_MSG_13" value="Terminal ID Already Exist"/>
+    <add key="TC_MSG_14" value="Terminal Account Already Exist"/>
+    <add key="TC_MSG_15" value="Selected Terminal ID is referred by other Screen(s), Please remove that referrence and then Delete"/>
+    <add key="TC_MSG_16" value="Terminal Name can not be Null"/>
+    <add key="TC_MSG_17" value="Terminal Name Already Exist"/>
+    <add key="TC_MSG_18" value="Please Select the Branch Name"/>
+    <add key="TC_MSG_19" value="Please Select the Terminal Type"/>
+
+    <!--Agent ID Configuration-->
+    <add key="AC_MSG_1" value="Agent Detail Inserted Successfully" />
+    <add key="AC_MSG_2" value="Agent Detail Updated Successfully"/>
+    <add key="AC_MSG_3" value="Agent Detail Deleted Successfully"/>
+    <add key="AC_MSG_4" value="Are you Sure Do you want to DELETE"/>
+    <add key="AC_MSG_5" value="Are you Sure Do you want to SAVE"/>
+    <add key="AC_MSG_13" value="Agent ID Already Exist"/>
+    <add key="AC_MSG_14" value="Agent Account Already Exist"/>
+    <add key="AC_MSG_15" value="Selected Agent ID is referred by other Screen(s), Please remove that referrence and then Delete"/>
+    <add key="AC_MSG_16" value="Agent Name can not be Null"/>
+    <add key="AC_MSG_17" value="Agent Name Already Exist"/>
+
+    <!--Region ID Configuration-->
+    <add key="RC_MSG_1" value="Region Detail Inserted Successfully" />
+    <add key="RC_MSG_2" value="Region Detail Updated Successfully"/>
+    <add key="RC_MSG_3" value="Region Detail Deleted Successfully"/>
+    <add key="RC_MSG_4" value="Are you Sure Do you want to DELETE"/>
+    <add key="RC_MSG_5" value="Are you Sure Do you want to SAVE"/>
+    <add key="RC_MSG_13" value="Region ID Already Exist"/>
+    <add key="RC_MSG_14" value="Region Account Already Exist"/>
+    <add key="RC_MSG_15" value="Selected Region ID is referred by other Screen(s), Please remove that referrence and then Delete"/>
+    <add key="RC_MSG_16" value="Region Name can not be Null"/>
+    <add key="RC_MSG_17" value="Region Name Already Exist"/>
+
+    <!--Group ID Configuration-->
+    <add key="GC_MSG_1" value="Group Detail Inserted Successfully" />
+    <add key="GC_MSG_2" value="Group Detail Updated Successfully"/>
+    <add key="GC_MSG_3" value="Group Detail Deleted Successfully"/>
+    <add key="GC_MSG_4" value="Are you Sure Do you want to DELETE"/>
+    <add key="GC_MSG_5" value="Are you Sure Do you want to SAVE"/>
+    <add key="GC_MSG_13" value="Group ID Already Exist"/>
+    <add key="GC_MSG_14" value="Group Account Already Exist"/>
+    <add key="GC_MSG_15" value="Selected Group ID is referred by other Screen(s), Please remove that referrence and then Delete"/>
+    <add key="GC_MSG_16" value="Group Name can not be Null"/>
+    <add key="GC_MSG_17" value="Group Name Already Exist"/>
+
+    <!--FTP Configuration-->
+    <add key="FTPC_MSG_1" value="FTP Detail Inserted Successfully"/>
+    <add key="FTPC_MSG_2" value="FTP Detail Updated Successfully"/>
+    <add key="FTPC_MSG_3" value="FTP Detail Deleted Successfully"/>
+    <add key="FTPC_MSG_4" value="Are you Sure Do you want to DELETE"/>
+    <add key="FTPC_MSG_5" value="Are you Sure Do you want to SAVE"/>
+    <add key="FTPC_MSG_6" value="Please Select the Terminal Type"/>
+    <add key="FTPC_MSG_7" value="Please Select the Terminal name"/>
+    <add key="FTPC_MSG_8" value="HOST IP can not be Null"/>
+    <add key="FTPC_MSG_9" value="HOST Name can not be Null"/>
+    <add key="FTPC_MSG_10" value="User Name can not be Null"/>
+    <add key="FTPC_MSG_11" value="Password can not be Null"/>
+    <add key="FTPC_MSG_12" value="Download File Can't be Null"/>
+    <add key="FTPC_MSG_13" value="Source Path Can't be Null"/>
+    <add key="FTPC_MSG_14" value="Please Select the Status"/>
+    <add key="FTPC_MSG_15" value="Host IP Can Accept Only IP Format"/>
+    <add key="FTPC_MSG_16" value="HOST IP Already Exist"/>
+    <add key="FTPC_MSG_17" value="HOST Name Already Exist"/>
+    <add key="FTPC_MSG_18" value="User Name Already Exist"/>
+    <add key="FTPC_MSG_19" value="HOST IP accepts Only Numbers"/>
+    <add key="FTPC_MSG_20" value="FTP configuration is already exist for this Terminal"/>
+
+
+    <!--Settlement Statement Account Configuration-->
+    <add key="SS_MSG_1" value="Settlement Statement Accoutn Details Inserted Successfully" />
+    <add key="SS_MSG_2" value="Settlement Statement Accoutn Details Updated Successfully"/>
+    <add key="SS_MSG_3" value="Settlement Statement Accoutn Details Deleted Successfully"/>
+    <add key="SS_MSG_4" value="Are you Sure Do you want to SAVE"/>
+    <add key="SS_MSG_5" value="Are you Sure Do you want to DELETE"/>
+    <add key="SS_MSG_6" value="Description Cannot be Null"/>
+    <add key="SS_MSG_7" value="Account Number Cannot be Null"/>
+    <add key="SS_MSG_8" value="Display Order Cannot be Null"/>
+    <add key="SS_MSG_9" value="Description accepts only alphabets and Numbers"/>
+    <add key="SS_MSG_10" value="Account Number accepts only Numbers"/>
+    <add key="SS_MSG_11" value="Display Order accepts only Numbers"/>
+    <add key="SS_MSG_12" value="Description already Exist"/>
+    <add key="SS_MSG_13" value="Account Number already Exist"/>
+    <add key="SS_MSG_14" value="Display Order already Exist"/>
+
+
+
+    <!--Settlement Statement Entry Option-->
+    <add key="SSOP_MSG_1" value="Are you Sure Do you want to FIND"/>
+    <add key="SSOP_MSG_2" value="Please Select Entity Name"/>
+    <add key="SSOP_MSG_3" value="Please Select Settlement Date"/>
+    <add key="SSOP_MSG_4" value="Does Not Allow Settlement Date"/>
+
+    <!--Mailing-->
+    <add key="MAIL_MSG_1" value="Are you sure Do you want to Send Mail"/>
+    <add key="MAIL_MSG_2" value="Are you sure Do you want to Attach this File"/>
+    <add key="MAIL_MSG_3" value="Are you sure Do you want to Remove this File"/>
+    <add key="MAIL_MSG_4" Value="Cannot Attach .exe Files"/>
+    <add key="MAIL_MSG_5" Value="Cannot Attach Files, File count exceeds the limit"/>
+    <add key="MAIL_MSG_6" Value="Please Select the file for Attachment"/>
+    <add key="MAIL_MSG_7" Value="Cannot Attach File, Already Exist"/>
+    <add key="MAIL_MSG_8" Value="No Contents Available"/>
+    <add key="MAIL_MSG_9" Value="File Size is too big to attach"/>
+    <add key="MAIL_MSG_10" Value="Please Enter To E-mail ID"/>
+    <add key="MAIL_MSG_11" Value="Please Click Add Attachments to attach File"/>
+    <add key="MAIL_MSG_12" Value="Please Enter Proper To E-mail ID, Else use Comma Separator for many EmailIds"/>
+    <add key="MAIL_MSG_13" Value="The Following are Imporper To Email IDs"/>
+    <add key="MAIL_MSG_14" Value="Please Enter Proper CC E-mail ID, Else use Comma Separator for many EmailIds"/>
+    <add key="MAIL_MSG_15" Value="The Following are Imporper CC Email IDs"/>
+    <add key="MAIL_MSG_16" Value="Please Enter Proper BCC E-mail ID, Else use Comma Separator for two or more EmailIds"/>
+    <add key="MAIL_MSG_17" Value="The Following are Imporper BCC Email IDs"/>
+    <add key="MAIL_MSG_18" Value="You are not having the privilege to send Mail Or Dont Have e-Mail ID,Contact Administrator"/>
+    <add key="MAIL_MSG_19" Value="Mail Sending Failure...!,Try Again, Else Contact Administrator"/>
+    <add key="MAIL_MSG_20" Value="Mail Send Successfully"/>
+    <add key="MAIL_MSG_21" Value="Please Items from the List to Remove"/>
+    <add key="MAIL_MSG_22" Value=""/>
+    <add key="MAIL_MSG_23" Value=""/>
+    <add key="MAIL_MSG_24" Value=""/>
+
+    <!--Manual Reconciliation-->
+    <add key="MR_MSG_1" Value="Are you sure Do you want to Match the Transaction"/>
+    <add key="MR_MSG_2" Value="Response Code can not be Null"/>
+    <add key="MR_MSG_3" Value="Response Code accepts only Numbers"/>
+    <add key="MR_MSG_4" Value="Trace Number can not be Null"/>
+    <add key="MR_MSG_5" Value="Trace Number accepts only Numbers"/>
+    <add key="MR_MSG_6" Value="CHN accepts only Numbers"/>
+    <add key="MR_MSG_7" Value="Amount accepts only Numbers"/>
+
+    <add key="MR_MSG_3" Value="Do You want To Match the transaction"/>
+    <add key="MR_MSG_4" Value=" accepts only Numbers"/>
+    <add key="MR_MSG_5" Value=" accepts only Alphabets and Numbers"/>
+    <add key="MR_MSG_6" Value=" "/>
+    <add key="MR_MSG_7" Value="Response Code accepts only Numbers"/>
+
+    <!--FTP Process-->
+    <add key="FTPP_1" value="FTP will use the configured parameter to perform this action.Do you like to perform FTP now?"/>
+    <add key="FTPP_2" value="FTP Process completed Successfully"/>
+
+
+    <!-- Add User  -->
+    <add key="AU_MSG_1" value="user name already exist" />
+    <add key="AU_MSG_2" value="password should have alphabetic,number,special charactor" />
+    <add key="AU_MSG_3" value="password should have alphabetic,number" />
+    <add key="AU_MSG_4" value="password should have alphabetic,special charactor" />
+    <add key="AU_MSG_5" value="password should have number,special charactor" />
+    <add key="AU_MSG_6" value="password should have alphabetic" />
+    <add key="AU_MSG_7" value="password should have number" />
+    <add key="AU_MSG_8" value="password should have special charactor" />
+    <add key="AU_MSG_9" value="User Name should be alphabetic,number only" />
+    <add key="AU_MSG_10" value="Password and ConfirmPassword should be same" />
+    <add key="AU_MSG_11" value="Email Id should be in correct format" />
+    <add key="AU_MSG_12" value="Select Profile Name" />
+    <add key="AU_MSG_13" value="user description should not be empty" />
+    <add key="AU_MSG_14" value="user added successfully" />
+    <add key="AU_MSG_15" value="user description allow 250 charactors only" />
+    <add key="AU_MSG_16" value="Please Enter UserName" />
+    <add key="AU_MSG_17" value="Please Enter Password" />
+    <add key="AU_MSG_18" value="Please Enter Confirm Password" />
+    - <!--  Edit User  -->
+    <add key="EU_MSG_1" value="Please select the user" />
+    <add key="EU_MSG_2" value="user details updated successfully" />
+    - <!--  Delete User  -->
+    <add key="DU_MSG_1" value="This user is currently login" />
+    <add key="DU_MSG_3" value="user details deleted successfully" />
+    - <!-- View User  -->
+    <add key="VU_MSG_1" value="Please select the user" />
+    - <!--  Add Profile  -->
+    <add key="AP_MSG_1" value="Please Enter Profile Name" />
+    <add key="AP_MSG_2" value="Profile Name should be alphabetic,numbers only" />
+    <add key="AP_MSG_3" value="ProfileDescription should be alphabetic only" />
+    <add key="AP_MSG_4" value="profile added successfully" />
+    <add key="AP_MSG_5" value="profile description allow 100 charactors only" />
+    - <!--  Edit Profile  -->
+    <add key="EP_MSG_1" value="profile updated successfully" />
+    - <!--  Delete Profile -->
+    <add key="DP_MSG_1" value="Currently Profile is being accessed by a User...Remove the User and try Again." />
+    <add key="DP_MSG_2" value="select the profile name" />
+    <add key="DP_MSG_3" value="Profile Deleted Successfully" />
+    - <!-- View Profile -->
+    <add key="VP_MSG_1" value="Please select the profile" />
+
+    <!-- Complaint Register -->
+    <add key="CR_MSG_1" value="BankName should be alphabetic"/>
+    <add key="CR_MSG_2" value="NameofCustomer should be alphabetic"/>
+    <add key="CR_MSG_3" value="BranchName should be alphabetic"/>
+    <add key="CR_MSG_4" value="TerminalID should be alphanumeric"/>
+    <add key="CR_MSG_5" value="Network should be alphabetic"/>
+    <add key="CR_MSG_6" value="Description should be alphanumeric"/>
+    <add key="CR_MSG_7" value="Select Date Of Claim"/>
+    <add key="CR_MSG_8" value="Select Transaction Date"/>
+    <add key="CR_MSG_9" value="CardHolderNumber should be numbers"/>
+    <add key="CR_MSG_10" value="BranchCode should be numbers"/>
+    <add key="CR_MSG_11" value="AccountNumber should be numbers"/>
+    <add key="CR_MSG_12" value="TraceNumber should be numbers"/>
+    <add key="CR_MSG_13" value="SwitchRspCode should be numbers"/>
+    <add key="CR_MSG_14" value="AmountofTxn should be numbers"/>
+    <add key="CR_MSG_15" value="MemberRspCode should be numbers"/>
+    <add key="CR_MSG_16" value="AmountDispensed should be numbers"/>
+    <add key="CR_MSG_17" value="AmountClaimed should be numbers"/>
+    <add key="CR_MSG_18" value="The Complaint has been registered successfully!"/>
+    <add key="CR_MSG_19" value="Select Complaint Id"/>
+    <add key="CR_MSG_20" value="Complaint Id should be numbers"/>
+    <add key="CR_MSG_21" value="The Complaint has been updated successfully!"/>
+    <add key="CR_MSG_22" value="The Complaint has been deleted successfully!"/>
+    <add key="CR_MSG_23" value="Complaint is not registered for this id"/>
+    <add key="CR_MSG_24" value="Are you Sure Do you want to UPDATE STATUS"/>
+    <add key="CR_MSG_25" value="Complaint status updated successfully!"/>
+    <add key="CR_MSG_26" value="Mobile Code and Number should be numbers"/>
+    <add key="CR_MSG_27" value="Card Holder Number should be 16 digits or 19 digits"/>
+    <add key="CR_MSG_28" value="Do you want to register this transaction as Complaint.!!!"/>
+    <add key="CR_MSG_29" value="Chargeback has been raised already for this Compliant.!!!"/>
+    <add key="CR_MSG_30" value="Claim date should be greater then Transaction date.!!!"/>
+    <add key="CR_MSG_31" value="Enter Complaint Id"/>
+    <add key="CR_MSG_32" value="Transaction date should not be greater then today date.!!!"/>
+    <add key="CR_MSG_33" value="Due date should be greater then today date.!!!"/>
+    <add key="CR_MSG_34" value="Please Enter Mobile Code.!!!"/>
+    <add key="CR_MSG_35" value="Please Enter Mobile Number.!!!"/>
+    <add key="CR_MSG_36" value="Chargeback is raised for this complaint cannot Delete or Modify"/>
+    <add key="CR_MSG_37" value="There is no complaint present for the entered Id"/>
+    <add key="CR_MSG_38" value="No Records Found"/>
+
+
+    <!-- Charge Back-->
+    <add key="CB_MSG_1" value="Select Entity Name"/>
+    <add key="CB_MSG_2" value="Please Enter Chargeback Id"/>
+    <add key="CB_MSG_3" value="Chargeback Id should be numbers"/>
+    <add key="CB_MSG_4" value="Chargeback is not registered for this id"/>
+    <add key="CB_MSG_5" value="The Chargeback has been registered !"/>
+    <add key="CB_MSG_6" value="The Chargeback has been updated successfully!"/>
+    <add key="CB_MSG_7" value="The Chargeback has been deleted successfully!"/>
+    <add key="CB_MSG_8" value="Chargeback status updated successfully!"/>
+    <add key="CB_MSG_9" value="Select Due Date"/>
+    <add key="CB_MSG_10" value="Already Status is Updated to this ChargeBack Id"/>
+    <add key="CB_MSG_11" value="Please Enter CHN"/>
+    <add key="CB_MSG_12" value="CardHolderNumber should be numbers"/>
+    <add key="CB_MSG_13" value="Card Holder Number should be 16 digits or 19 digits"/>
+    <add key="CB_MSG_14" value="due date should not be lesser than date of claim and date of transaction date"/>
+    <add key="CB_MSG_15" value="Date of settlement Should not be Future date"/>
+    <add key="CB_MSG_16" value="Date Info to bank Should not be Future date"/>
+    <add key="CB_MSG_17" value="Lodgment Date Should not be Future date"/>
+    <add key="CB_MSG_18" value="There is no transaction present for the selected Entity"/>
+    <add key="CB_MSG_19" value="Please Select Chargeback"/>
+    <add key="CB_MSG_20" value="There is no Chargeback present for the entered Id"/>
+
+
+    <!-- Report -->
+    <add key="R_MSG_1" value="Select Report Name"/>
+
+
+    <!--AuditTrail Profile -->
+    <add key="AT_MSG_1" value="Select From Date and To Date"/>
+    <add key="AT_MSG_2" value="From Date should be less than To Date "/>
+    <add key="AT_MSG_6" value="No activity log for this user"/>
+
+    <!--Password Configuration-->
+    - <!-- Password Configuration
+  -->
+    <add key="P_MSG_1" value="Password will expiry soon. please change the password" />
+    <add key="P_MSG_2" value="Please Enter the Correct Old Password" />
+    <add key="P_MSG_3" value="Password updated successfully" />
+    <add key="P_MSG_4" value="Password Renewal Days should be Numeric only" />
+    <add key="P_MSG_5" value="Password Reminder should be Numeric only" />
+    <add key="P_MSG_6" value="password configuration added successfully" />
+    <add key="P_MSG_7" value="Password Renewal should be less than 365 days only" />
+    <add key="P_MSG_8" value="password Reminder should be less than 10 days only" />
+
+    <!-- File Structure Configuration-->
+    <add key="FS_MSG_1" value="Record Separate Character cannot be Null"/>
+    <add key="FS_MSG_2" value="Record Length should be Numeric"/>
+    <add key="FS_MSG_3" value="Only Special Charcters allowed"/>
+    <add key="FS_MSG_4" value="Inserted Successfully"/>
+    <add key="FS_MSG_5" value="Updated Successfully"/>
+    <add key="FS_MSG_6" value="Deleted Successfully"/>
+    <add key="FS_MSG_7" value="Select Record Length Type"/>
+    <add key="FS_MSG_8" value="File Structure Cannot be Deleted. Entity and Record Type is mapped in Field Detail"/>
+    <add key="FS_MSG_9" value="File Structure Cannot be Updated. Table Name is mapped in Field Detail"/>
+    <add key="FS_MSG_10" value="Select Table(s) to Map"/>
+    <add key="FS_MSG_11" value="Are you Sure Do you want to SAVE"/>
+    <add key="FS_MSG_12" value="Are you Sure Do you want to DELETE"/>
+    <add key="FS_MSG_13" value="Maximum Five Tables can be Mapped"/>
+
+    <!-- File Detail Configuration-->
+    <add key="FD_MSG_1" value="Inserted Successfully"/>
+    <add key="FD_MSG_2" value="Updated Successfully"/>
+    <add key="FD_MSG_3" value="Deleted Successfully"/>
+    <add key="FD_MSG_4" value="Field Name should be Alpha Numeric"/>
+    <add key="FD_MSG_5" value="Field Place should be Numeric"/>
+    <add key="FD_MSG_6" value="Field Place is already Mapped"/>
+    <add key="FD_MSG_7" value="Select the Field Type"/>
+    <add key="FD_MSG_8" value="Field Length should be Numeric"/>
+    <add key="FD_MSG_9" value="Field Allowed Length should be Numeric"/>
+    <add key="FD_MSG_10" value="Field Allowed Length should not be greater than Field Length"/>
+    <add key="FD_MSG_11" value="Field Start Position should be Numeric"/>
+    <add key="FD_MSG_12" value="Field Length should not be greater than Maximum Length of the Structure"/>
+    <add key="FD_MSG_13" value="Field is already Mapped"/>
+    <add key="FD_MSG_14" value="Field Name is already Mapped"/>
+    <add key="FD_MSG_15" value="Invalid Length! Length is greater than the Map Field"/>
+    <add key="FD_MSG_16" value="Field Format Should not be null"/>
+    <add key="FD_MSG_17" value="Select Any Table to Map"/>
+    <add key="FD_MSG_18" value="Are you Sure Do you want to SAVE"/>
+    <add key="FD_MSG_19" value="Are you Sure Do you want to DELETE"/>
+    <add key="FD_MSG_20" value="Field Place is Updated Successfully"/>
+    <add key="FD_MSG_21" value="Select Entity Name and Record Type to Swap the Field Place"/>
+
+    <!-- ==================ADDED BY SARAVANAN.R ON 27.09.10=================-->
+
+    <add key="FD_MSG_22" value="Select Extraction Date Format"/>
+    <add key="FD_MSG_23" value="Select Decimal Value"/>
+
+    <!--====================================================================-->
+
+
+    <!-- Upload -->
+    <add key="UP_MSG_1" value="Select Entity Name to Upload!"/>
+    <add key="UP_MSG_2" value="Selected Folder is Empty!"/>
+    <add key="UP_MSG_3" value="File is Empty!"/>
+    <add key="UP_MSG_4" value="Selected File is already uploaded"/>
+    <add key="UP_MSG_5" value="Structure of this Entity is not defined"/>
+    <add key="UP_MSG_6" value="Field Detailed information is not configured for this Entity"/>
+    <add key="UP_MSG_7" value="File Field Structure is not fully Defined"/>
+    <add key="UP_MSG_8" value="Invalid Length in Header"/>
+    <add key="UP_MSG_9" value="Invalid Data Type in Header"/>
+    <add key="UP_MSG_10" value="Invalid Length in Footer"/>
+    <add key="UP_MSG_11" value="Invalid Data Type in Footer"/>
+    <add key="UP_MSG_12" value="Invalid Length in Header"/>
+    <add key="UP_MSG_13" value="Invalid Record Length!Record Length is set to Fixed"/>
+    <add key="UP_MSG_14" value="Invalid Record Length in Detail"/>
+    <add key="UP_MSG_15" value="Invalid Data Type in Detail"/>
+    <add key="UP_MSG_16" value="Process Completed"/>
+    <add key="UP_MSG_17" value="Invalid File for Upload!"/>
+    <add key="UP_MSG_18" value="File is not found!"/>
+    <add key="UP_MSG_19" value="Select File to Upload!"/>
+    <add key="UP_MSG_20" value="No File(s) is Uploaded For This Entity!"/>
+    <add key="UP_MSG_21" value="Selected File Name is already Attached!"/>
+    <add key="UP_MSG_22" value="Select Finacial Name to know the Upload Status"/>
+    <add key="UP_MSG_23" value="Select Entity Name to know the Upload Status"/>
+    <add key="UP_MSG_24" value="Select Financial Name to Upload!"/>
+    <add key="UP_MSG_25" value="Error while Reading the File!"/>
+
+
+    <!-- Recon Configuration -->
+    <add key="CRC_MSG_1" value="Only Numeric is allowed"/>
+    <add key="CRC_MSG_2" value="Minimum Purge Months is Configured Successfully" />
+    <add key="CRC_MSG_3" value="ChargeBack Wait Days [Our Customer] Should be Numeric"/>
+    <add key="CRC_MSG_4" value="ChargeBack Wait Days [Other Customer] Should be Numeric"/>
+    <add key="CRC_MSG_5" value="ChargeBack Wait Days is Configured Successfully"/>
+    <add key="CRC_MSG_6" value="Invalid IP Address"/>
+    <add key="CRC_MSG_7" value="Port Number Should be Numeric" />
+    <add key="CRC_MSG_8" value="Select Entity ID"/>
+    <add key="CRC_MSG_9" value="Updated Successfully"/>
+
+    <!-- SMS -->
+    <add key="SMS_MSG_1" value="Mobile Number Should be Numeric"/>
+    <add key="SMS_MSG_2" value ="SMS Message Should be Alpa Numeric"/>
+    <add key="SMS_MSG_3" value="SMS Send To "/>
+    <add key="SMS_MSG_4" value="Problem While Connecting To The Server To Send SMS"/>
+
+    <!-- =================ADDED BY SARAVANAN.R ON 30.09.10================= -->
+
+    <!--Branch Configuration-->
+    <add key="BC_MSG_1" value="Branch Detail Inserted Successfully" />
+    <add key="BC_MSG_2" value="Branch Detail Updated Successfully"/>
+    <add key="BC_MSG_3" value="Branch Detail Deleted Successfully"/>
+    <add key="BC_MSG_4" value="Are you Sure Do you want to DELETE"/>
+    <add key="BC_MSG_5" value="Are you Sure Do you want to SAVE"/>
+    <add key="BC_MSG_6" value="Branch Code can not be Null"/>
+    <add key="BC_MSG_7" value="Branch Name Already Exist"/>
+    <add key="BC_MSG_8" value="Branch Address can not be Null"/>
+    <add key="BC_MSG_9" value="Branch Name accepts only alphabets and Numbers without any Space"/>
+    <add key="BC_MSG_10" value="Branch Name can not be Null"/>
+    <add key="BC_MSG_11" value="Branch Location accepts only alphabets and numerics"/>
+    <add key="BC_MSG_12" value="Branch Address accepts only 500 characters"/>
+    <add key="BC_MSG_13" value="Branch CODE is Already Exist"/>
+    <add key="BC_MSG_14" value="Selected Branch details is referred by other Screen(s), Please remove that referrence and then Delete"/>
+    <add key="BC_MSG_15" value="Contact Number can not be Null"/>
+    <add key="BC_MSG_16" value="Contact Number accepts only Numbers"/>
+
+
+    <!-- Member Bank Configuration-->
+    <add key="MBANC_MSG_1" value="Are you Sure Do you want to DELETE" />
+    <add key="MBANC_MSG_2" value="Are you Sure Do you want to SAVE"/>
+    <add key="MBANC_MSG_3" value="Bank Code can not be Null"/>
+    <add key="MBANC_MSG_4" value="Bank Name can not be Null"/>
+    <add key="MBANC_MSG_5" value="Bank Alias Name can not be Null"/>
+    <add key="MBANC_MSG_6" value="Bank Code accepts only Numbers without any Space"/>
+    <add key="MBANC_MSG_7" value="Bank Name accepts only alphabets and Space"/>
+    <add key="MBANC_MSG_8" value="Bank Alias Name accepts only alphabets without any Space"/>
+    <add key="MBANC_MSG_9" value="Description Length should be lessthan 500"/>
+    <add key="MBANC_MSG_10" value="Bank Code Is Already Existing"/>
+    <add key="MBANC_MSG_11" value="Bank Name Is Already Existing"/>
+    <add key="MBANC_MSG_12" value="Bank Alais Name Is Already Existing"/>
+    <add key="MBANC_MSG_13" value="Bank Details Inserted Successfully"/>
+    <add key="MBANC_MSG_14" value="Bank Details Updated Successfully"/>
+    <add key="MBANC_MSG_15" value="Bank Details Deleted Successfully"/>
+    <add key="MBANC_MSG_16" value="Selected Bank details is referred by other Screen(s), Please remove that referrence and then Delete"/>
+
+
+    <!-- Member BIN Configuration-->
+
+    <add key="MBINC_MSG_1" value="Are you Sure Do you want to DELETE" />
+    <add key="MBINC_MSG_2" value="Are you Sure Do you want to SAVE"/>
+    <add key="MBINC_MSG_3" value="Bank BIN Number can not be Null"/>
+    <add key="MBINC_MSG_4" value="Bank BIN Number accepts only Numbers without any Space"/>
+    <add key="MBINC_MSG_5" value="Bank Code is Already Existing"/>
+    <add key="MBINC_MSG_6" value="Bank BIN Number is Already Existing"/>
+    <add key="MBINC_MSG_7" value="Bank BIN Details is Inserted Successfully"/>
+    <add key="MBINC_MSG_8" value="Bank BIN Details Updated Successfully"/>
+    <add key="MBINC_MSG_9" value="Bank BIN Details Deleted Successfully"/>
+    <add key="MBINC_MSG_10" value="Selected Bank BIN details is referred by other Screen(s), Please remove that referrence and then Delete"/>
+
+    <!-- Rollback -->
+
+    <add key="RB_MSG_1" value="No Records Found" />
+    <add key="RB_MSG_2" value="Rollback Successfully" />
+    <add key="RB_MSG_3" value="Rollback Failed" />
+    <add key="RB_MSG_4" value="Please Select Rollback Date" />
+
+    <!-- Entity BIN-Bank Configuration-->
+
+    <add key="MAPBINC_MSG_1" value="Are you Sure Do you want to DELETE" />
+    <add key="MAPBINC_MSG_2" value="Are you Sure Do you want to SAVE"/>
+    <add key="MAPBINC_MSG_3" value="Bank Code can not be Null"/>
+    <add key="MAPBINC_MSG_4" value="Bank Code accepts only Numbers without any Space"/>
+    <add key="MAPBINC_MSG_5" value="Network BIN Number can not be Null"/>
+    <add key="MAPBINC_MSG_6" value="Network BIN Number accepts only Numbers without any Space"/>
+    <add key="MAPBINC_MSG_7" value="Entity Mapping is Already Existing"/>
+    <add key="MAPBINC_MSG_8" value="Entity Mapping Details Inserted Successfully"/>
+    <add key="MAPBINC_MSG_9" value="Entity Mapping Details Updated Successfully"/>
+    <add key="MAPBINC_MSG_10" value="Entity Mapping Details Deleted Successfully"/>
+    <add key="MAPBINC_MSG_11" value="Selected Entity Mapping details is referred by other Screen(s), Please remove that referrence and then Delete"/>
+    <add key="MAPBINC_MSG_12" value="Selected Entity Name Does not have a Entity Id"/>
+
+
+    <!-- Manual GL Posting-->
+    <add key="MGLP_MSG_1" value="No rows selected" />
+    <add key="MGLP_MSG_2" value="Select From Date" />
+    <add key="MGLP_MSG_3" value="Select To Date" />
+    <add key="MGLP_MSG_4" value="Please Enter Remark" />
+    <add key="MGLP_MSG_5" value="Please Enter Amount" />
+    <add key="MGLP_MSG_6" value="Enter Valid Number" />
+    <add key="MGLP_MSG_7" value="GL Posting Inserted Successfully" />
+    <add key="MGLP_MSG_8" value="Please Select GL Account" />
+    <add key="MGLP_MSG_9" value="No Records Found" />
+
+
+    <add key="AT_MSG_7" value="Date Should not be Future date"/>
+
+
+
+
+
+    <!--Purging Configuration-->
+    <add key="PUR_MSG_1" value="Purging Detail Inserted Successfully" />
+    <add key="PUR_MSG_2" value="Purging Detail Updated Successfully" />
+    <add key="PUR_MSG_3" value="Purging Detail Deleted Successfully" />
+
+    <!--TransID Configuration-->
+    <add key="TIC_MSG_1" value="Trans Detail Inserted Successfully" />
+    <add key="TIC_MSG_2" value="Trans Detail Updated Successfully" />
+    <add key="TIC_MSG_3" value="Trans Detail Deleted Successfully" />
+
+    <!--MERCHANT CATEGORY Configuration-->
+    <add key="MERC_MSG_1" value="Merchant Category Detail Inserted Successfully" />
+    <add key="MERC_MSG_2" value="Merchant Category Detail Updated Successfully"/>
+    <add key="MERC_MSG_3" value="Merchant Category Detail Deleted Successfully"/>
+    <add key="MC_MSG_4" value="Are you Sure Do you want to DELETE"/>
+    <add key="MC_MSG_5" value="Are you Sure Do you want to SAVE"/>
+    <add key="MERC_MSG_6" value=""/>
+
+
+    <!--Merchant Information-->
+    <add key="MI_MSG_0" value="Values Cannot be null"/>
+    <add key="MI_MSG_1" value="Merchant Saved Successfully"/>
+    <add key="MI_MSG_2" value="Merchant Updated Successfully"/>
+    <add key="MI_MSG_3" value="Merchant Deleted Successfully"/>
+    <add key="MI_MSG_4" value="Pos Added Successfully"/>
+    <add key="MI_MSG_5" value="Pos Updated Successfully"/>
+    <add key="MI_MSG_6" value="Pos Deleted Successfully"/>
+    <add key="MI_MSG_7" value="Are you Sure Do you want to DELETE"/>
+    <add key="MI_MSG_8" value="Are you Sure Do you want to SAVE"/>
+    <add key="MI_MSG_9" value="Merchant ID is already exist"/>
+    <add key="MI_MSG_10" value="Merchant Name is already exist"/>
+    <add key="MI_MSG_11" value="Pos Machine ID is already exist"/>
+    <add key="MI_MSG_12" value="Merchant ID Cannot be Null"/>
+    <add key="MI_MSG_13" value="Merchant Name Cannot be Null"/>
+    <add key="MI_MSG_14" value="Account Number Cannot be Null"/>
+    <add key="MI_MSG_15" value="Door Number Cannot be Null"/>
+    <add key="MI_MSG_16" value="Street Name Cannot be Null"/>
+    <add key="MI_MSG_17" value="City Name Cannot be Null"/>
+    <add key="MI_MSG_18" value="State Name Cannot be Null"/>
+    <add key="MI_MSG_19" value="Country Name Cannot be Null"/>
+    <add key="MI_MSG_20" value="PinCode Cannot be Null"/>
+    <add key="MI_MSG_21" value="Primary Phone Code Cannot be Null"/>
+    <add key="MI_MSG_22" value="Primary Phone Number Cannot be Null"/>
+    <add key="MI_MSG_23" value="Secondary Phone Code Cannot be Null"/>
+    <add key="MI_MSG_24" value="Secondary Phone Number Cannot be Null"/>
+    <add key="MI_MSG_25" value="Fax Code Cannot be Null"/>
+    <add key="MI_MSG_26" value="Fax Number Cannot be Null"/>
+    <add key="MI_MSG_27" value="Mail Id Cannot be Null"/>
+    <add key="MI_MSG_28" value="Pos Machine ID Cannot be Null"/>
+    <add key="MI_MSG_29" value="Pos Machine Type Cannot be Null"/>
+    <add key="MI_MSG_30" value="Merchant ID accepts only Numbers"/>
+    <add key="MI_MSG_31" value="Merchant Name accepts only alphabets"/>
+    <add key="MI_MSG_32" value="Account Number accepts only Numbers"/>
+    <add key="MI_MSG_33" value="Invalid Door No, Eg: 37/60 or 37A or 37A-2 or 40"/>
+    <add key="MI_MSG_34" value="Invalid street Name, Accepts only Alphabetic and Special Character ','"/>
+    <add key="MI_MSG_35" value="City accepts only alphabets"/>
+    <add key="MI_MSG_36" value="State accepts only alphabets"/>
+    <add key="MI_MSG_37" value="Country accepts only alphabets"/>
+    <add key="MI_MSG_38" value="PinCode accepts only Numbers"/>
+    <add key="MI_MSG_39" value="Primary Phone Code accepts only Numbers"/>
+    <add key="MI_MSG_40" value="Primary Phone Number accepts only Numbers"/>
+    <add key="MI_MSG_41" value="Secondary Phone Code accepts only Numbers"/>
+    <add key="MI_MSG_42" value="Secondary Phone Number accepts only Numbers"/>
+    <add key="MI_MSG_43" value="Mobile Code accepts only Numbers"/>
+    <add key="MI_MSG_44" value="Mobile Number accepts only Numbers"/>
+    <add key="MI_MSG_45" value="Fax Code accepts only Numbers"/>
+    <add key="MI_MSG_46" value="Fax Number accepts only Numbers"/>
+    <add key="MI_MSG_47" value="Invalid Email format Eg:xyz@hmastarware.com"/>
+    <add key="MI_MSG_48" value="Pos Machine ID accepts only alphabets and Numbers"/>
+    <add key="MI_MSG_49" value="Pos Machine Type accepts only alphabets and Numbers"/>
+    <add key="MI_MSG_50" value="Merchant Description accepts only alphabets and Numbers"/>
+    <add key="MI_MSG_51" value="Merchant Description accepts only 500 characters"/>
+    <add key="MI_MSG_52" value="Merchant Account Number is already exist"/>
+    <add key="MI_MSG_53" value="Selected Merchant ID is referred by other Screen(s), Please remove that referrence and then Delete"/>
+    <add key="MI_MSG_MAIL_FROM" Value="admin@hmastarware.com"/>
+    <add key="MI_MSG_MAIL_SUBJECT" value="Bank Name - StarRECON"/>
+    <add key="MI_MSG_MAIL_BODY" value="The following are the Details of your Account in Our bank"/>
+    <add key="MI_MSG_MAIL_FOOTER1" value="With thanks and Regards"/>
+    <add key="MI_MSG_MAIL_FOOTER2" value="StarRECON"/>
+
+    <!--ATM ERROR CODE CONFIGURATION-->
+    <!--<add key="ERR_MSG_1" value="Error Code Saved Successfully" />-->
+    <!--<add key="ERR_MSG_2" value="Error Code Updated Successfully"/>-->
+    <!--<add key="ERR_MSG_3" value="Error Code Detail Deleted Successfully"/>-->
+    <!--<add key="ERR_MSG_4" value="Are you Sure Do you want to DELETE"/>-->
+    <!--<add key="ERR_MSG_5" value="Are you Sure Do you want to SAVE"/>
+    <add key="ERR_MSG_6" value="Error Code can not be Empty"/>-->
+    <add key="ERR_MSG_7" value="Error Code accept only 50 characters"/>
+    <add key="ERR_MSG_8" value="Please select Financial Name"/>
+    <add key="ERR_MSG_9" value="Error Code accepts only alphabets and Numbers without any Space"/>
+    <add key="ERR_MSG_10" value="Error Category can not be Empty"/>
+    <add key="ERR_MSG_11" value="Error Category accepts only alphabets"/>
+    <add key="ERR_MSG_12" value="Error Category accepts only 25 characters"/>
+    <add key="ERR_MSG_13" value="Error Code Already Exist"/>
+    <add key="ERR_MSG_14" value="Error Decription accepts only 100 characters"/>
+    <add key="ERR_MSG_15" value="Selected Error Code is referred by other Screen(s), Please remove that referrence and then Delete"/>
+    <add key="ERR_MSG_16" value="Error Decription can not be Empty"/>
+    <add key="ERR_MSG_17" value="Terminal Name Already Exist"/>
+    <add key="ERR_MSG_18" value="Please Select the Branch Name"/>
+    <add key="ERR_MSG_19" value="Please Select the Terminal Type"/>
+
+
+
+
+    <!-- ==========================extraction error message config========================= -->
+    <add key="EXTERR_MSG_1" value="File Extracted but records not found" /> <!-- =C3R FILE= -->
+    <add key="EXTERR_MSG_2" value="Invalid file format"/><!-- =C3R FILE= -->
+    <add key="EXTERR_MSG_3" value="File Extracted but records not found"/><!-- =EJ FILE= -->
+    <add key="EXTERR_MSG_4" value="Invalid file format"/><!-- =EJ FILE= -->
+    <!-- =================================================== -->
+
+
+    <!--Report Configuration-->
+    <add key="RP_MSG_1" value="Report Information Inserted Successfully" />
+    <add key="RP_MSG_2" value="Report Information Updated Successfully"/>
+    <add key="RP_MSG_3" value="Report Information Deleted Successfully"/>
+    <add key="RP_MSG_4" value="Are you Sure Do you want to DELETE"/>
+    <add key="RP_MSG_5" value="Are you Sure Do you want to SAVE"/>
+    <add key="RP_MSG_6" value="Values Cannot be Null"/>
+    <add key="RP_MSG_7" value="Report Name Cannot be Null"/>
+    <add key="RP_MSG_8" value="File Name Cannot be Null"/>
+    <add key="RP_MSG_9" value="Please Select the Report Status"/>
+    <add key="RP_MSG_10" value="Report Name accepts only alphabets"/>
+    <add key="RP_MSG_11" value="Description accepts only alphabets and Numerics"/>
+    <add key="RP_MSG_12" value="Description accepts only 500 characters"/>
+    <add key="RP_MSG_13" value="Report Name Already Exist"/>
+    <add key="RP_MSG_14" value="Report File Name Already Exist"/>
+    <add key="RP_MSG_15" value="Selected Report is referred by other Screen(s), Please remove that referrence and then Delete"/>
+    <add key="RP_MSG_16" value="Please Select the File Name"/>
+    <add key="RP_MSG_17" value="Please Select the Group Name"/>
+    <add key="RP_MSG_18" value="Please Select the Table Name"/>
+
+
+    <!--Reports Details Configuration-->
+
+
+    <add key="RDC_MSG_1" value="Please Select the Report Name"/>
+    <add key="RDC_MSG_2" value="Please Select the Header Flag"/>
+    <add key="RDC_MSG_3" value="Please Select the Footer Flag"/>
+    <add key="RDC_MSG_4" value="Please Select the Date Flag"/>
+    <add key="RDC_MSG_5" value="Please Select the Author Flag"/>
+    <add key="RDC_MSG_6" value="Report Details configuration Saved Successfully"/>
+    <add key="RDC_MSG_7" value="Report Details configuration Updated Successfully"/>
+    <add key="RDC_MSG_8" value="Report Details configuration Deleted Successfully"/>
+    <add key="RDC_MSG_9" value="Report Details not configured for this Report name"/>
+    <add key="RDC_MSG_10" value="Please Enter The Header Text"/>
+    <add key="RDC_MSG_11" value="Please Enter The Footer Text"/>
+    <add key="RDC_MSG_12" value="Please Select The Date Format"/>
+    <add key="RDC_MSG_13" value="Please Enter The Author Name"/>
+
+    <!--Reports Details Configuration-->
+
+    <!--SQL Configuration-->
+    <add key="SC_MSG_1" value="SQL Query Inserted Successfully" />
+    <add key="SC_MSG_2" value="SQL Query  Updated Successfully"/>
+    <add key="SC_MSG_3" value="SQL Query  Deleted Successfully"/>
+    <add key="SC_MSG_4" value="Are you Sure Do you want to DELETE"/>
+    <add key="SC_MSG_5" value="Are you Sure Do you want to SAVE"/>
+    <add key="SC_MSG_6" value="Values Can not be Null"/>
+    <add key="SC_MSG_7" value="SQL Query Can not be Null"/>
+    <add key="SC_MSG_8" value="Please Select the status"/>
+    <add key="SC_MSG_9" value="Please select the Arithematic operator"/>
+    <add key="SC_MSG_10" value="Please select the conditional fields"/>
+    <add key="SC_MSG_11" value="Please select the Conditional operators"/>
+    <add key="SC_MSG_12" value="Please enter the Default value"/>
+    <add key="SC_MSG_13" value="Please Select the query status"/>
+    <add key="SC_MSG_14" value="Please select the Report Name"/>
+    <add key="SC_MSG_15" value="Accepts Only SELECT Query"/>
+    <add key="SC_MSG_16" value="The Default value only accepts 500 charactors"/>
+    <add key="SC_MSG_17" value="Default value only should allows the AlphaNumeric"/>
+    <add key="SC_MSG_18" value="This report already assigned the where condition . Please choose any other Arithmatic Operator"/>
+
+
+
+    <!--Report-SQL Relation Configuration-->
+    <add key="RSC_MSG_1" value="Report-SQL Relation Inserted Successfully" />
+    <add key="RSC_MSG_2" value="Report-SQL Relation Updated Successfully"/>
+    <add key="RSC_MSG_3" value="Report-SQL Relation Deleted Successfully"/>
+    <add key="RSC_MSG_4" value="Are you Sure Do you want to DELETE"/>
+    <add key="RSC_MSG_5" value="Are you Sure Do you want to SAVE"/>
+    <add key="RSC_MSG_6" value="Please Select the Report Name"/>
+    <add key="RSC_MSG_7" value="Please Select the SQL Query ID"/>
+    <add key="RSC_MSG_8" value="Report-SQL Relation Already Exist"/>
+
+    <!--Matched Table Field Configuration-->
+    <add key="MTF_MSG_1" value="Matched Table Field Inserted Successfully" />
+    <add key="MTF_MSG_2" value="Matched Table Field Updated Successfully"/>
+    <add key="MTF_MSG_3" value="Matched Table Field Deleted Successfully"/>
+    <add key="MTF_MSG_4" value="Are you Sure Do you want to DELETE"/>
+    <add key="MTF_MSG_5" value="Are you Sure Do you want to SAVE"/>
+    <add key="MTF_MSG_6" value="Please Select the Financial name"/>
+    <add key="MTF_MSG_7" value="Please Select the Entity name"/>
+    <add key="MTF_MSG_8" value="Please Select the Matched Table Field"/>
+    <add key="MTF_MSG_9" value="Please Select the Mapping Field"/>
+    <add key="MTF_MSG_10" value="Match Field Mapping Aleardy Exist for "/>
+    <add key="MTF_MSG_11" value="Entity is not Configured,Please Configure Entity for this Financial Name...! "/>
+    <add key="MTF_MSG_12" value="Field(s) is not Configured,Please Configure Filed(s) for this Entity...! "/>
+    <add key="MTF_MSG_13" value="Financial Name is not configured...! "/>
+    <add key="MTF_MSG_14" value="Matched Table is not configured...! "/>
+    <add key="MTF_MSG_15" value=" This Match Table Field is Aleardy Mapped with another Mapping Field "/>
+    <add key="MTF_MSG_16" value=" This Mapping Field is Aleardy Mapped with another Match table Field "/>
+
+
+    <!-- Schedular Configuration -->
+    <add key="SCH_MSG_1" value="Please Select Start Date"/>
+    <add key="SCH_MSG_2" value="Please Select Stop Date"/>
+    <add key="SCH_MSG_3" value="Please Select Run Once Date"/>
+    <add key="SCH_MSG_4" value="Schedule Task Configuration Deleted Successfully"/>
+    <add key="SCH_MSG_5" value="Schedule Task Configuration Saved Successfully"/>
+
+
+
+
+    <!-- Settlement Statement-->
+    <add key="SS_MSG_1" value="Please Select the Settlement Type..." />
+    <add key="SS_MSG_2" value="Please Select Settlement Date..." />
+    <add key="SS_MSG_3" value="Please Select valid Settlement Date..." />
+    <add key="SS_MSG_4" value="Selected date should not be greater than todays date..." />
+    <add key="SS_MSG_5" value="Please Select the Network..." />
+    - <!-- Networkwise Daily Settlement Statement-->
+    <add key="NDSS_MSG_1" value="Please Enter Gross USD Amount....!" />
+    <add key="NDSS_MSG_2" value="Please Enter Gross BIRR Amount....!" />
+
+
+  </appSettings>
+</configuration>
+
+<!--///////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+//                          Product Name: StarRECON (Web Development)
+//                          Developed By: B.Saranya,
+//                                        Software Engineer Trainee,
+//                                        HMA STARWare Pvt Ltd,
+//                                        Egmore,
+//                                        Chennai.
+//                          Completed On: 20/10/08
+///////////////////////////////////////////////////////////////////////////////////////////////////////////////////-->

@@ -1,0 +1,3069 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{8631CFDD-CCDF-4E34-9DBF-4585AD17D088}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>StarRECON</RootNamespace>
+    <AssemblyName>StarRECON</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <UseIISExpress>false</UseIISExpress>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <PublishDatabases>false</PublishDatabases>
+    <DesktopBuildPackageLocation>obj\Release\Package\StarRecon.zip</DesktopBuildPackageLocation>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <PublishDatabases>false</PublishDatabases>
+    <FilesToIncludeForPublish>OnlyFilesToRunTheApp</FilesToIncludeForPublish>
+    <PackageAsSingleFile>true</PackageAsSingleFile>
+    <DesktopBuildPackageLocation />
+    <DeployIisAppPath />
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <GenerateSerializationAssemblies>Off</GenerateSerializationAssemblies>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>
+    </ApplicationIcon>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x86'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\x86\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisIgnoreBuiltInRuleSets>false</CodeAnalysisIgnoreBuiltInRuleSets>
+    <CodeAnalysisIgnoreBuiltInRules>false</CodeAnalysisIgnoreBuiltInRules>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x86'">
+    <OutputPath>bin\x86\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisIgnoreBuiltInRuleSets>false</CodeAnalysisIgnoreBuiltInRuleSets>
+    <CodeAnalysisIgnoreBuiltInRules>false</CodeAnalysisIgnoreBuiltInRules>
+    <CodeAnalysisFailOnMissingRules>false</CodeAnalysisFailOnMissingRules>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x64'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\x64\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x64</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisIgnoreBuiltInRuleSets>false</CodeAnalysisIgnoreBuiltInRuleSets>
+    <CodeAnalysisIgnoreBuiltInRules>false</CodeAnalysisIgnoreBuiltInRules>
+    <CodeAnalysisFailOnMissingRules>false</CodeAnalysisFailOnMissingRules>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x64'">
+    <OutputPath>bin\x64\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisIgnoreBuiltInRuleSets>false</CodeAnalysisIgnoreBuiltInRuleSets>
+    <CodeAnalysisIgnoreBuiltInRules>false</CodeAnalysisIgnoreBuiltInRules>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Accessibility">
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="AjaxControlToolkit">
+      <HintPath>..\..\..\AjaxControlToolkit.dll</HintPath>
+      <Private>True</Private>
+      <EmbedInteropTypes>False</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="AJAXExtensionsToolbox">
+      <HintPath>..\..\..\AJAXExtensionsToolbox.dll</HintPath>
+    </Reference>
+    <Reference Include="ATMEJPARSER">
+      <HintPath>..\..\..\ESQ_New\test\WebRECON\Bin\ATMEJPARSER.dll</HintPath>
+    </Reference>
+    <Reference Include="ClosedXML">
+      <HintPath>E:\EQUITAS\EQTSMar16_22 (1)\EQTSMar16_22\Files\ClosedXML.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.ReportAppServer.ClientDoc, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <EmbedInteropTypes>False</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="CrystalDecisions.ReportSource, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Shared, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Web, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Windows.Forms, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="DocumentFormat.OpenXml">
+      <HintPath>..\..\..\..\Jul_14_22\esfb\StarRECON\bin\DocumentFormat.OpenXml.dll</HintPath>
+    </Reference>
+    <Reference Include="EBCDICTOASCII, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\EBCDICTOASCII\EBCDICTOASCIICONV\EBCDICTOASCIICONV\bin\EBCDICTOASCII.dll</HintPath>
+    </Reference>
+    <Reference Include="EncryptDecrypt, Version=1.0.0.0, Culture=neutral, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\Users\cgspls\Desktop\EncryptDecrypt.dll</HintPath>
+    </Reference>
+    <Reference Include="Excel">
+      <HintPath>D:\Iyappan_Work\StarRECON\StarRECON\StarRECON\StarRECON\bin\Excel.dll</HintPath>
+    </Reference>
+    <Reference Include="FusionCharts">
+      <HintPath>..\..\..\FusionCharts.dll</HintPath>
+    </Reference>
+    <Reference Include="ionic.zip.reduced">
+      <HintPath>C:\Users\C\Downloads\RMU UP\RMU\ionic.zip.reduced.dll</HintPath>
+    </Reference>
+    <Reference Include="itextsharp">
+      <HintPath>..\..\..\ESQ_New\test\WebRECON\Bin\itextsharp.dll</HintPath>
+    </Reference>
+    <Reference Include="log4net, Version=1.2.10.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=AMD64">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>E:\Softwares\oracle\ORACLEEE\log4net\log4net.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="Microsoft.Office.Interop.Excel, Version=14.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <EmbedInteropTypes>False</EmbedInteropTypes>
+      <HintPath>..\..\..\ESQ_New\test\WebRECON\Bin\Microsoft.Office.Interop.Excel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.WebForms, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL" />
+    <Reference Include="Microsoft.Vbe.Interop, Version=14.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <EmbedInteropTypes>False</EmbedInteropTypes>
+      <HintPath>..\..\..\ESQ_New\test\WebRECON\Bin\Microsoft.Vbe.Interop.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.VisualBasic" />
+    <Reference Include="MySql.Data">
+      <HintPath>C:\Users\cgspls\Downloads\MySql.Data (1)\MySql.Data.DLL</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=6.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>..\packages\Newtonsoft.Json.6.0.3\lib\net40\Newtonsoft.Json.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="OtpDotNet">
+      <HintPath>..\..\StarRECON_Nov_16\StarRECON\bin\OtpDotNet.dll</HintPath>
+    </Reference>
+    <Reference Include="PCIDSS, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\PCIDSS.dll</HintPath>
+    </Reference>
+    <Reference Include="Renci.SshNet">
+      <HintPath>C:\Users\Recon\Desktop\Renci.SshNet.dll</HintPath>
+    </Reference>
+    <Reference Include="sampleCLib, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\Users\cgs\Desktop\Web Service sample req resp files\sampleCLib.dll</HintPath>
+    </Reference>
+    <Reference Include="Spire.Pdf">
+      <HintPath>D:\Iyappan_Work\StarRECON\StarRECON\StarRECON\StarRECON\bin\Spire.Pdf.dll</HintPath>
+    </Reference>
+    <Reference Include="Spire.XLS">
+      <HintPath>D:\Iyappan_Work\StarRECON\StarRECON\StarRECON\StarRECON\bin\Spire.XLS.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Data.OracleClient" />
+    <Reference Include="System.DirectoryServices" />
+    <Reference Include="System.ServiceModel" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.EnterpriseServices" />
+    <Reference Include="System.Web.DynamicData" />
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.Web.ApplicationServices" />
+    <Reference Include="Tamir.SharpSSH, Version=1.1.1.13, Culture=neutral">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\HNB\Updated\StarRECON\StarRECON\bin\Tamir.SharpSSH.dll</HintPath>
+    </Reference>
+    <Reference Include="WindowsBase" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="BankMailConfiguration.aspx" />
+    <Content Include="BankReportStatus.aspx" />
+    <Content Include="BRS_Tally.aspx" />
+    <Content Include="BR_Branch_Configuration.aspx" />
+    <Content Include="CBSPostingMaker.aspx" />
+    <Content Include="Config_AsbaInsurance.aspx" />
+    <Content Include="Config_BackDate.aspx" />
+    <Content Include="Config_BankMailReport.aspx" />
+    <Content Include="Config_FilenameBrowse.aspx" />
+    <Content Include="Config_Gl_Add.aspx" />
+    <Content Include="Config_Hardware.aspx" />
+    <Content Include="Config_Device_Source_Map.aspx" />
+    <Content Include="Config_MATM_Account.aspx" />
+    <Content Include="Config_RMU.aspx" />
+    <Content Include="Config_UPI_Lite_Tally.aspx" />
+    <Content Include="DB_Window.aspx" />
+    <Content Include="Encollect_Movement.aspx" />
+    <Content Include="Error.aspx" />
+    <Content Include="FIleWatcherCheck.aspx" />
+    <Content Include="GL_Tally_Manual_Recon.aspx" />
+    <Content Include="Images\download-icon-3.png" />
+    <Content Include="Images\download-icon-5.jpg" />
+    <Content Include="LiabilityCBSposting.aspx" />
+    <Content Include="LiabilityManRollback.aspx" />
+    <Content Include="LiabilityManulRecon.aspx" />
+    <Content Include="LiabilityTransactionSearch.aspx" />
+    <Content Include="Liability_Manual_Upload.aspx" />
+    <Content Include="LookUP_MicroATM.aspx" />
+    <Content Include="Mf_Collections.aspx" />
+    <Content Include="NotFound.aspx" />
+    <Content Include="Download.aspx" />
+    <Content Include="EOM.aspx" />
+    <Content Include="File_Reupload.aspx" />
+    <Content Include="ManageMenu.aspx" />
+    <Content Include="Ajax.aspx" />
+    <Content Include="ATMEJRenaming.aspx" />
+    <Content Include="ATMTicketDetails.aspx" />
+    <Content Include="AuthDeAuthDispute.aspx" />
+    <Content Include="bin\AjaxControlToolkit.dll" />
+    <Content Include="bin\AJAXExtensionsToolbox.dll" />
+    <Content Include="bin\ATMEJPARSER.dll" />
+    <Content Include="bin\EBCDICTOASCII.dll" />
+    <Content Include="bin\EncryptDecrypt.dll" />
+    <Content Include="bin\itextsharp.dll" />
+    <Content Include="bin\LicenseKey.dll" />
+    <Content Include="bin\PCIDSS.dll" />
+    <Content Include="bin\ReconDAL.dll" />
+    <Content Include="bin\StarRecon.dll" />
+    <Content Include="bin\StarRecon.pdb" />
+    <Content Include="BRManual.aspx" />
+    <Content Include="BR_Manual_Upload.aspx" />
+    <Content Include="BR_Rollback_File.aspx" />
+    <Content Include="BR_Rollback_txn.aspx" />
+    <Content Include="BR_Search.aspx" />
+    <Content Include="CashRptView.aspx" />
+    <Content Include="CashTallyingProcess.aspx" />
+    <Content Include="CBSDirectPosting.aspx" />
+    <Content Include="CBSDirectPosting1.aspx" />
+    <Content Include="CleanFiles.aspx" />
+    <Content Include="CommissionFee.aspx" />
+    <Content Include="ComplaintRegister.aspx" />
+    <Content Include="Config_Adjustmentype.aspx" />
+    <Content Include="Config_Agent.aspx" />
+    <Content Include="Config_ATMErrorCode.aspx" />
+    <Content Include="Config_Bin.aspx" />
+    <Content Include="Config_Branch.aspx" />
+    <Content Include="Config_cardtype.aspx" />
+    <Content Include="Config_CounterInfo.aspx" />
+    <Content Include="Config_Counterinformation.aspx" />
+    <Content Include="Config_Country.aspx" />
+    <Content Include="Config_Currency.aspx" />
+    <Content Include="Config_Devicetype.aspx" />
+    <Content Include="Config_DomesticFee.aspx" />
+    <Content Include="Config_Encrypt.aspx" />
+    <Content Include="Config_Exception.aspx" />
+    <Content Include="Config_Financial.aspx" />
+    <Content Include="Config_GL_Account.aspx" />
+    <Content Include="Config_GL_Posting.aspx" />
+    <Content Include="Config_Group.aspx" />
+    <Content Include="Config_InternationalFee.aspx" />
+    <Content Include="Config_ManualReconFilter.aspx" />
+    <Content Include="Config_ManualRecon_Txntype.aspx" />
+    <Content Include="Config_MemBank.aspx" />
+    <Content Include="Config_MerchantFee.aspx" />
+    <Content Include="Config_Merchant_Det_Info.aspx" />
+    <Content Include="Config_Module.aspx" />
+    <Content Include="Config_NostroAcct.aspx" />
+    <Content Include="Config_OutFileDetail.aspx" />
+    <Content Include="Config_OutFileStructure.aspx" />
+    <Content Include="Config_OutFileType.aspx" />
+    <Content Include="Config_Outsource.aspx" />
+    <Content Include="Config_PCI.aspx" />
+    <Content Include="Config_processcode.aspx" />
+    <Content Include="Config_Purge.aspx" />
+    <Content Include="Config_ReasonCode.aspx" />
+    <Content Include="Config_Recon.aspx" />
+    <Content Include="Config_Region.aspx" />
+    <Content Include="Config_Report.aspx" />
+    <Content Include="Config_SettlementAccount.aspx" />
+    <Content Include="Config_SFTP.aspx" />
+    <Content Include="Config_SQLFunction.aspx" />
+    <Content Include="Config_Terminal.aspx" />
+    <Content Include="Config_terminaltype.aspx" />
+    <Content Include="Config_TranID.aspx" />
+    <Content Include="Config_Mail.aspx" />
+    <Content Include="Config_Transactiontype.aspx" />
+    <Content Include="BRManualEntry.aspx" />
+    <Content Include="BRManualEntryTXN.aspx" />
+    <Content Include="Recon_API_Fileinfo.aspx" />
+    <Content Include="Recon_check.aspx" />
+    <Content Include="RollbackEntity.aspx" />
+    <Content Include="RoutineWork.aspx" />
+    <Content Include="Scripts\datepicker_init.js" />
+    <Content Include="Scripts\decimal.min.js" />
+    <Content Include="Scripts\jquery-3.6.4.min.js" />
+    <Content Include="Scripts\jquery.multiselect.js" />
+    <Content Include="Scripts\jquery.searchabledropdown.js" />
+    <Content Include="Scripts\jsAmountInput.js" />
+    <Content Include="SendMailBank.aspx" />
+    <Content Include="SessionExpired.aspx" />
+    <Content Include="CurrencyRateEntry.aspx" />
+    <Content Include="Default.aspx" />
+    <Content Include="DeleteAuthDeAuthDispute.aspx" />
+    <Content Include="DeleteDispute.aspx" />
+    <Content Include="DirectPostingChecker.aspx" />
+    <Content Include="DisputeAutorize.aspx" />
+    <Content Include="DisputeManagement.aspx" />
+    <Content Include="DisputeRegistration.aspx" />
+    <Content Include="DisputeRegistrationStatus.aspx" />
+    <Content Include="DisputeStatusManagement.aspx" />
+    <Content Include="DisputeTxnInquery.aspx" />
+    <Content Include="DsputeTransactionEnquiry.aspx" />
+    <Content Include="EditComplaint.aspx" />
+    <Content Include="EditDispute.aspx" />
+    <Content Include="EJLogView.aspx" />
+    <Content Include="ExtractANDUpload.aspx" />
+    <Content Include="FCRView.aspx" />
+    <Content Include="FileName.aspx" />
+    <Content Include="ForgetPwd.aspx" />
+    <Content Include="Global.asax" />
+    <Content Include="HostPosting.aspx" />
+    <Content Include="Images\add.png" />
+    <Content Include="Images\AddMore.png" />
+    <Content Include="Images\arrow.gif" />
+    <Content Include="Images\back.png" />
+    <Content Include="Images\bar-pix.jpg" />
+    <Content Include="Images\blue2.jpg" />
+    <Content Include="Images\bluebtn.jpg" />
+    <Content Include="Images\bluebtn135.jpg" />
+    <Content Include="Images\bluebtn21.jpg" />
+    <Content Include="Images\bluebtn90.jpg" />
+    <Content Include="Images\blue_bg_Tab.gif" />
+    <Content Include="Images\blue_left_Tab.gif" />
+    <Content Include="Images\blue_right_Tab.gif" />
+    <Content Include="Images\btnred.bmp" />
+    <Content Include="Images\bullist.gif" />
+    <Content Include="Images\button.gif" />
+    <Content Include="Images\button21.jpg" />
+    <Content Include="Images\calendar1.gif" />
+    <Content Include="Images\cancel.png" />
+    <Content Include="Images\CBE.jpg" />
+    <Content Include="Images\Center.gif" />
+    <Content Include="Images\CGS-logo.png" />
+    <Content Include="Images\cgs_logo_1.png" />
+    <Content Include="Images\change-pass.png" />
+    <Content Include="Images\check-button.jpg" />
+    <Content Include="Images\clear.png" />
+    <Content Include="Images\close.gif" />
+    <Content Include="Images\close.png" />
+    <Content Include="Images\close_over.gif" />
+    <Content Include="Images\Container_Header.gif" />
+    <Content Include="Images\Copy.gif" />
+    <Content Include="Images\cureve_01.jpg" />
+    <Content Include="Images\cureve_02.jpg" />
+    <Content Include="Images\cureve_03.jpg" />
+    <Content Include="Images\cureve_05.jpg" />
+    <Content Include="Images\cureve_06.jpg" />
+    <Content Include="Images\cureve_08.jpg" />
+    <Content Include="Images\cureve_11.jpg" />
+    <Content Include="Images\cureve_12.jpg" />
+    <Content Include="Images\cureve_14.jpg" />
+    <Content Include="Images\cur_bot_bg.gif" />
+    <Content Include="Images\cur_bot_lef.gif" />
+    <Content Include="Images\cur_bot_rig.gif" />
+    <Content Include="Images\cur_lef_bg.gif" />
+    <Content Include="Images\cur_rig_bg.gif" />
+    <Content Include="Images\cur_top_bg.gif" />
+    <Content Include="Images\cur_top_lef.gif" />
+    <Content Include="Images\cur_top_rig.gif" />
+    <Content Include="Images\Cut.gif" />
+    <Content Include="Images\Delete.gif" />
+    <Content Include="Images\divbtm.jpg" />
+    <Content Include="Images\divbtm1.jpg" />
+    <Content Include="Images\divbtm1000.jpg" />
+    <Content Include="Images\divbtm2.jpg" />
+    <Content Include="Images\divcen.jpg" />
+    <Content Include="Images\divcen1.jpg" />
+    <Content Include="Images\divcen1000.jpg" />
+    <Content Include="Images\divloginbtm.jpg" />
+    <Content Include="Images\divloginbtm.png" />
+    <Content Include="Images\divlogincen.jpg" />
+    <Content Include="Images\divloginimg.jpg" />
+    <Content Include="Images\divloginsubbtm.jpg" />
+    <Content Include="Images\divloginsubcen.jpg" />
+    <Content Include="Images\divloginsubtop.jpg" />
+    <Content Include="Images\divlogintop.jpg" />
+    <Content Include="Images\divlogintop.png" />
+    <Content Include="Images\divtop.jpg" />
+    <Content Include="Images\divtop1.jpg" />
+    <Content Include="Images\divtop1000.jpg" />
+    <Content Include="Images\down.gif" />
+    <Content Include="Images\down.jpg" />
+    <Content Include="Images\down_over.gif" />
+    <Content Include="Images\down_time.gif" />
+    <Content Include="Images\down_time_over.gif" />
+    <Content Include="Images\Edit.gif" />
+    <Content Include="Images\equitas_starrecon_header.jpg" />
+    <Content Include="Images\ESQ.png" />
+    <Content Include="Images\Financial-box.png" />
+    <Content Include="Images\Financial.png" />
+    <Content Include="Images\form_bg.jpg" />
+    <Content Include="Images\form_bottom_bg.jpg" />
+    <Content Include="Images\form_img_bottom_left.jpg" />
+    <Content Include="Images\form_img_bottom_right.jpg" />
+    <Content Include="Images\form_img_left.jpg" />
+    <Content Include="Images\form_img_right.jpg" />
+    <Content Include="Images\form_top_bg.jpg" />
+    <Content Include="Images\forward.png" />
+    <Content Include="Images\go-small.png" />
+    <Content Include="Images\go.png" />
+    <Content Include="Images\Grid_ActionDelete.gif" />
+    <Content Include="Images\Grid_Footer.gif" />
+    <Content Include="Images\Grid_Header.gif" />
+    <Content Include="Images\Grid_RowAlternate.gif" />
+    <Content Include="Images\Grid_RowHover.gif" />
+    <Content Include="Images\Grid_RowNormal.gif" />
+    <Content Include="Images\Grid_RowNumber.gif" />
+    <Content Include="Images\header-pix-new.gif" />
+    <Content Include="Images\header-pix.gif" />
+    <Content Include="Images\header-pix.jpg" />
+    <Content Include="Images\header.jpg" />
+    <Content Include="Images\header1.jpg" />
+    <Content Include="Images\header2.jpg" />
+    <Content Include="Images\header_old.jpg" />
+    <Content Include="Images\head_bg.jpg" />
+    <Content Include="Images\hma-logo.png" />
+    <Content Include="Images\hma_logo_gif.JPG" />
+    <Content Include="Images\home.png" />
+    <Content Include="Images\HorizandalProgress.gif" />
+    <Content Include="Images\HTML_off.jpg" />
+    <Content Include="Images\HTML_on.jpg" />
+    <Content Include="Images\imghead.JPG" />
+    <Content Include="Images\Info.png" />
+    <Content Include="Images\inindent.gif" />
+    <Content Include="Images\InsertImage.gif" />
+    <Content Include="Images\Italic.gif" />
+    <Content Include="Images\item-pointer-mover.gif" />
+    <Content Include="Images\item-pointer.gif" />
+    <Content Include="Images\item.jpg" />
+    <Content Include="Images\itemhov.jpg" />
+    <Content Include="Images\lava.gif" />
+    <Content Include="Images\lava.png" />
+    <Content Include="Images\left.gif" />
+    <Content Include="Images\left.png" />
+    <Content Include="Images\left1.png" />
+    <Content Include="Images\left_over.gif" />
+    <Content Include="Images\left_side_bg.jpg" />
+    <Content Include="Images\Link.gif" />
+    <Content Include="Images\loading.gif" />
+    <Content Include="Images\loading4.gif" />
+    <Content Include="Images\loading4_new.gif" />
+    <Content Include="Images\login.jpg" />
+    <Content Include="Images\login.png" />
+    <Content Include="Images\LoginScreen.jpg" />
+    <Content Include="Images\Logout.png" />
+    <Content Include="Images\main-bg.png" />
+    <Content Include="Images\main-delimiter.png" />
+    <Content Include="Images\MainMenu.bmp" />
+    <Content Include="Images\MainMenuTop.bmp" />
+    <Content Include="Images\menu.jpg" />
+    <Content Include="Images\menu1.JPG" />
+    <Content Include="Images\menuhov.bmp" />
+    <Content Include="Images\menu_black.jpg" />
+    <Content Include="Images\menu_black1.jpg" />
+    <Content Include="Images\menu_green.jpg" />
+    <Content Include="Images\menu_green1.jpg" />
+    <Content Include="Images\menu_left.jpg" />
+    <Content Include="Images\menu_over.jpg" />
+    <Content Include="Images\menu_right.jpg" />
+    <Content Include="Images\Message_Error.png" />
+    <Content Include="Images\Message_Information.png" />
+    <Content Include="Images\Message_Success.png" />
+    <Content Include="Images\Message_Warning.png" />
+    <Content Include="Images\mes_bg.jpg" />
+    <Content Include="Images\mid.gif" />
+    <Content Include="Images\mid2.JPG" />
+    <Content Include="Images\middle-image.jpg" />
+    <Content Include="Images\mitem.JPG" />
+    <Content Include="Images\mitemhov.bmp" />
+    <Content Include="Images\mmm.bmp" />
+    <Content Include="Images\No.png" />
+    <Content Include="Images\Normal_off.jpg" />
+    <Content Include="Images\Normal_on.jpg" />
+    <Content Include="Images\numlist.gif" />
+    <Content Include="Images\Paste.gif" />
+    <Content Include="Images\processing.gif" />
+    <Content Include="Images\Progressbar_Content.gif" />
+    <Content Include="Images\Progressbar_Wrapper.gif" />
+    <Content Include="Images\que_icon.gif" />
+    <Content Include="Images\recbg.jpg" />
+    <Content Include="Images\recbg1.jpg" />
+    <Content Include="Images\recbg2.jpg" />
+    <Content Include="Images\recbg3.jpg" />
+    <Content Include="Images\recon-logo.png" />
+    <Content Include="Images\redbtn.jpg" />
+    <Content Include="Images\redbtn_old.jpg" />
+    <Content Include="Images\report.JPG" />
+    <Content Include="Images\reports.jpg" />
+    <Content Include="Images\reports1 %282%29.jpg" />
+    <Content Include="Images\reports1.jpg" />
+    <Content Include="Images\reports2.jpg" />
+    <Content Include="Images\reports730.jpg" />
+    <Content Include="Images\right-logo.png" />
+    <Content Include="Images\right.gif" />
+    <Content Include="Images\right.png" />
+    <Content Include="Images\right_over.gif" />
+    <Content Include="Images\right_side_bg.jpg" />
+    <Content Include="Images\search.gif" />
+    <Content Include="Images\SelectAll.gif" />
+    <Content Include="Images\selectedtab.GIF" />
+    <Content Include="Images\sign-in-box.png" />
+    <Content Include="Images\spacer.gif" />
+    <Content Include="Images\star.ico" />
+    <Content Include="Images\starrecon-logo.gif" />
+    <Content Include="Images\starrecon-logo.png" />
+    <Content Include="Images\starrecon.jpg" />
+    <Content Include="Images\starrecon_logo.jpg" />
+    <Content Include="Images\su.JPG" />
+    <Content Include="Images\su1.JPG" />
+    <Content Include="Images\Sub.bmp" />
+    <Content Include="Images\subBottom.jpg" />
+    <Content Include="Images\subCenter.jpg" />
+    <Content Include="Images\SubHov.bmp" />
+    <Content Include="Images\submit.png" />
+    <Content Include="Images\subTop.jpg" />
+    <Content Include="Images\suhov.JPG" />
+    <Content Include="Images\suhov1.JPG" />
+    <Content Include="Images\top-banner-new.jpg" />
+    <Content Include="Images\top.png" />
+    <Content Include="Images\topmenu.jpg" />
+    <Content Include="Images\topmenu1.jpg" />
+    <Content Include="Images\topmenu1_hover.jpg" />
+    <Content Include="Images\topmenu_hover.jpg" />
+    <Content Include="Images\tr.gif" />
+    <Content Include="Images\tri.gif" />
+    <Content Include="Images\tridown.gif" />
+    <Content Include="Images\trileft.gif" />
+    <Content Include="Images\ui-bg_flat_0_aaaaaa_40x100.png" />
+    <Content Include="Images\ui-bg_flat_55_fbec88_40x100.png" />
+    <Content Include="Images\ui-bg_glass_75_d0e5f5_1x400.png" />
+    <Content Include="Images\ui-bg_glass_85_dfeffc_1x400.png" />
+    <Content Include="Images\ui-bg_glass_95_fef1ec_1x400.png" />
+    <Content Include="Images\ui-bg_gloss-wave_55_5c9ccc_500x100.png" />
+    <Content Include="Images\ui-bg_inset-hard_100_f5f8f9_1x100.png" />
+    <Content Include="Images\ui-bg_inset-hard_100_fcfdfd_1x100.png" />
+    <Content Include="Images\ui-icons_217bc0_256x240.png" />
+    <Content Include="Images\ui-icons_2e83ff_256x240.png" />
+    <Content Include="Images\ui-icons_469bdd_256x240.png" />
+    <Content Include="Images\ui-icons_6da8d5_256x240.png" />
+    <Content Include="Images\ui-icons_cd0a0a_256x240.png" />
+    <Content Include="Images\ui-icons_d8e7f3_256x240.png" />
+    <Content Include="Images\ui-icons_f9bd01_256x240.png" />
+    <Content Include="Images\UnlockUser.png" />
+    <Content Include="Images\up.jpg" />
+    <Content Include="Images\Update.png" />
+    <Content Include="Images\User.png" />
+    <Content Include="Logo\ESQ.png" />
+    <Content Include="NetworkSettlementEntryDetails.aspx" />
+    <Content Include="NetworkSettlementEntryENS.aspx" />
+    <Content Include="NetworkSettlentry.aspx" />
+    <Content Include="NetworkwiseDailySettlementStatementProcess.aspx" />
+    <Content Include="NostroExchangerate.aspx" />
+    <Content Include="NostroHistoryTxn.aspx" />
+    <Content Include="NostroManualApproveTXN.aspx" />
+    <Content Include="NostroManualEditTXN.aspx" />
+    <Content Include="NostroManualEntry.aspx" />
+    <Content Include="NostroManualEntryTXN.aspx" />
+    <Content Include="NostroMatchedRollback.aspx" />
+    <Content Include="NostroMatchedTxn.aspx" />
+    <Content Include="NostroPendingEditTxn.aspx" />
+    <Content Include="NostroTxnEnquiry.aspx" />
+    <Content Include="Posting.aspx" />
+    <Content Include="Posting_Checker.aspx" />
+    <Content Include="Recon.aspx" />
+    <Content Include="ReconcileBtn.aspx" />
+    <Content Include="RejectionReport.aspx" />
+    <Content Include="ReportFields.aspx" />
+    <Content Include="RollbackReconcilied.aspx" />
+    <Content Include="RptViewer.aspx" />
+    <Content Include="Scripts\FusionCharts.js" />
+    <Content Include="Scripts\jquery-1.4.3.min.js" />
+    <Content Include="Scripts\jquery.min.js" />
+    <Content Include="Scripts\jquery.tablesorter.min.js" />
+    <Content Include="Scripts\quicksearch.js" />
+    <Content Include="Scripts\Sorter.js" />
+    <Content Include="Scripts\System.BigInt.debug.js" />
+    <Content Include="Scripts\System.BitConverter.debug.js" />
+    <Content Include="Scripts\System.Convert.debug.js" />
+    <Content Include="Scripts\System.debug.js" />
+    <Content Include="Scripts\System.IO.BinaryReader.debug.js" />
+    <Content Include="Scripts\System.IO.debug.js" />
+    <Content Include="Scripts\System.Security.Cryptography.debug.js" />
+    <Content Include="Scripts\System.Security.Cryptography.HMACSHA1.debug.js" />
+    <Content Include="Scripts\System.Security.Cryptography.RSA.debug.js" />
+    <Content Include="Scripts\System.Security.Cryptography.SHA1.debug.js" />
+    <Content Include="Scripts\System.Text.debug.js" />
+    <Content Include="SettlementCheckOptionProcess.aspx" />
+    <Content Include="SettlementDetails.aspx" />
+    <Content Include="SettlementEntryProcess.aspx" />
+    <Content Include="SettlementProcess.aspx" />
+    <Content Include="SettlementStatementProcess.aspx" />
+    <Content Include="SettlementUploadProcess.aspx" />
+    <Content Include="Style\Calender.css" />
+    <Content Include="Style\jquery.multiselect.css" />
+    <Content Include="Style\menu.css" />
+    <Content Include="Style\msg.css" />
+    <Content Include="Style\Style.css" />
+    <Content Include="Style\ThemeBlue.css" />
+    <Content Include="SystemAdminAuth.aspx" />
+    <Content Include="Task_ManualReconcile.aspx" />
+    <Content Include="Task_Reconcile.aspx" />
+    <Content Include="Config_Account.aspx" />
+    <Content Include="ForecastingProcess.aspx" />
+    <Content Include="Transaction_Encollect_Edit.aspx" />
+    <Content Include="Transaction_Inquiry.aspx" />
+    <Content Include="Txn_Split.aspx" />
+    <Content Include="UserControls\ReconSearch\ReconSearch.ascx" />
+    <Content Include="UserControls\ReconSearch\ReconSearchAjax.aspx" />
+    <Content Include="Scripts\CalenderConstruct.js" />
+    <Content Include="Scripts\CalenderSupport.js" />
+    <Content Include="Scripts\jquery-1.4.1-vsdoc.js" />
+    <Content Include="Scripts\jquery-1.4.1.js" />
+    <Content Include="Scripts\jquery-1.4.1.min.js" />
+    <Content Include="Scripts\jquery.js" />
+    <Content Include="Scripts\KeyPress.js" />
+    <Content Include="Scripts\menu.js" />
+    <Content Include="ViewDispute.aspx" />
+    <Content Include="XmlFiles\XMLVISAACQ.xml">
+      <SubType>Designer</SubType>
+    </Content>
+    <Content Include="XmlFiles\XMLVISAISSUER.xml">
+      <SubType>Designer</SubType>
+    </Content>
+    <Content Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <EmbeddedResource Include="Report\BRS_PAYSLIPNO_NOT.RPT">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>BRS_PAYSLIPNO_NOT.cs</LastGenOutput>
+    </EmbeddedResource>
+    <None Include="Report\DisputeTxnReport.rpt" />
+    <None Include="Style\menu.css.bak" />
+    <None Include="Web References\DirectPosting1\AUTHORIZEMJRNLBOOK_FSFS_RES.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\DirectPosting1\AUTHORIZEMJRNLBOOK_IOPK_RES.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\DirectPosting1\AUTHORIZEMJRNLTEMPLATE_FSFS_RES.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\DirectPosting1\AUTHORIZEMJRNLTEMPLATE_IOPK_RES.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\DirectPosting1\AUTHORIZESINGLEJRNL_FSFS_RES.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\DirectPosting1\AUTHORIZESINGLEJRNL_IOPK_RES.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\DirectPosting1\BATCHAUTHORIZE_FSFS_RES.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\DirectPosting1\BATCHAUTHORIZE_IOPK_RES.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\DirectPosting1\BATCHTOTDELETE_FSFS_RES.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\DirectPosting1\BATCHTOTDELETE_IOPK_RES.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\DirectPosting1\CLOSEMJRNLTEMPLATE_FSFS_RES.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\DirectPosting1\CLOSEMJRNLTEMPLATE_IOPK_RES.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\DirectPosting1\CREATEMJRNLBOOK_FSFS_RES.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\DirectPosting1\CREATEMJRNLBOOK_IOPK_RES.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\DirectPosting1\CREATEMJRNLTEMPLATE_FSFS_RES.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\DirectPosting1\CREATEMJRNLTEMPLATE_IOPK_RES.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\DirectPosting1\CREATESINGLEJRNL_FSFS_RES.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\DirectPosting1\CREATESINGLEJRNL_IOPK_RES.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\DirectPosting1\DELETEMJRNLBOOK_FSFS_RES.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\DirectPosting1\DELETEMJRNLBOOK_IOPK_RES.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\DirectPosting1\DELETEMJRNLTEMPLATE_FSFS_RES.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\DirectPosting1\DELETEMJRNLTEMPLATE_IOPK_RES.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\DirectPosting1\DELETESINGLEJRNL_FSFS_RES.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\DirectPosting1\DELETESINGLEJRNL_IOPK_RES.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\DirectPosting1\FCUBSDEService.wsdl" />
+    <None Include="Web References\DirectPosting1\FCUBSDEService.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Web References\DirectPosting1\MODIFYMJRNLBOOK_FSFS_RES.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\DirectPosting1\MODIFYMJRNLBOOK_IOPK_RES.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\DirectPosting1\MODIFYMJRNLTEMPLATE_FSFS_RES.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\DirectPosting1\MODIFYMJRNLTEMPLATE_IOPK_RES.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\DirectPosting1\MULTIAUTHORIZE_FSFS_RES.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\DirectPosting1\MULTIAUTHORIZE_IOPK_RES.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\DirectPosting1\MULTIDELETE_FSFS_RES.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\DirectPosting1\MULTIDELETE_IOPK_RES.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\DirectPosting1\MULTINEW_FSFS_RES.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\DirectPosting1\MULTINEW_IOPK_RES.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\DirectPosting1\QUERYMJRNLBOOK_IOFS_RES.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\DirectPosting1\QUERYMJRNLTEMPLATE_IOFS_RES.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\DirectPosting1\QUERYSINGLEJRNL_IOFS_RES.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\DirectPosting1\Reference.map">
+      <Generator>MSDiscoCodeGenerator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <None Include="Web References\DirectPosting1\REVERSECOMMONREVERSAL_FSFS_RES.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\DirectPosting1\REVERSECOMMONREVERSAL_IOPK_RES.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\DirectPosting1\SINGLEAUTHORIZE_FSFS_RES.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\DirectPosting1\SINGLEAUTHORIZE_IOPK_RES.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\DirectPosting1\SINGLEDELETE_FSFS_RES.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\DirectPosting1\SINGLEDELETE_IOPK_RES.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\DirectPosting1\SINGLENEW_FSFS_RES.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\DirectPosting1\SINGLENEW_IOPK_RES.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\wsFuncWebReference\Reference.map">
+      <Generator>MSDiscoCodeGenerator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <None Include="Web References\wsFuncWebReference\wsFunc.disco" />
+    <Content Include="Web.config">
+      <SubType>Designer</SubType>
+    </Content>
+    <Content Include="Web.Debug.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </Content>
+    <Content Include="Web.Release.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </Content>
+    <Content Include="AddProfile.aspx" />
+    <Content Include="AddUser.aspx" />
+    <Content Include="ComplaintStatus.aspx" />
+    <Content Include="Config_Database.aspx" />
+    <Content Include="Config_Entity.aspx" />
+    <Content Include="Config_File.aspx" />
+    <Content Include="Config_FileFieldMap.aspx" />
+    <Content Include="DayEndProcess.aspx" />
+    <Content Include="FinacleIDUpdate.aspx" />
+    <Content Include="GeneralConfig.aspx" />
+    <Content Include="Config_NetworkAccount.aspx" />
+    <Content Include="KeyFieldConfiguration.aspx" />
+    <Content Include="Config_Entity_Map.aspx" />
+    <Content Include="Config_MerchantCategory.aspx" />
+    <Content Include="Config_Merchant.aspx" />
+    <Content Include="MerchantWiseSettlementProcess.aspx" />
+    <Content Include="OutFileGeneration.aspx" />
+    <Content Include="Purging.aspx" />
+    <Content Include="ResponseCodes.aspx" />
+    <Content Include="Rollback.aspx" />
+    <Content Include="XmlFiles\XMLMsgConfigFile.xml">
+      <SubType>Designer</SubType>
+    </Content>
+    <Content Include="XmlFiles\XMLRecon.xml">
+      <SubType>Designer</SubType>
+    </Content>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AppLog.cs" />
+    <Compile Include="App_Class\API_Upload.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="App_Class\AppLog.cs" />
+    <Compile Include="App_Class\BankConfiguration_New.cs" />
+    <Compile Include="App_Class\FileConverter.cs" />
+    <Compile Include="BankMailConfiguration.aspx.cs">
+      <DependentUpon>BankMailConfiguration.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="BankMailConfiguration.aspx.designer.cs">
+      <DependentUpon>BankMailConfiguration.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="BankReportStatus.aspx.cs">
+      <DependentUpon>BankReportStatus.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="BankReportStatus.aspx.designer.cs">
+      <DependentUpon>BankReportStatus.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="BRS_Tally.aspx.cs">
+      <DependentUpon>BRS_Tally.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="BRS_Tally.aspx.designer.cs">
+      <DependentUpon>BRS_Tally.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="BR_Branch_Configuration.aspx.cs">
+      <DependentUpon>BR_Branch_Configuration.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="BR_Branch_Configuration.aspx.designer.cs">
+      <DependentUpon>BR_Branch_Configuration.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CBSPostingMaker.aspx.cs">
+      <DependentUpon>CBSPostingMaker.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CBSPostingMaker.aspx.designer.cs">
+      <DependentUpon>CBSPostingMaker.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Config_AsbaInsurance.aspx.cs">
+      <DependentUpon>Config_AsbaInsurance.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Config_AsbaInsurance.aspx.designer.cs">
+      <DependentUpon>Config_AsbaInsurance.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Config_BackDate.aspx.cs">
+      <DependentUpon>Config_BackDate.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Config_BackDate.aspx.designer.cs">
+      <DependentUpon>Config_BackDate.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Config_BankMailReport.aspx.cs">
+      <DependentUpon>Config_BankMailReport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Config_BankMailReport.aspx.designer.cs">
+      <DependentUpon>Config_BankMailReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Config_FilenameBrowse.aspx.cs">
+      <DependentUpon>Config_FilenameBrowse.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Config_FilenameBrowse.aspx.designer.cs">
+      <DependentUpon>Config_FilenameBrowse.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Config_Gl_Add.aspx.cs">
+      <DependentUpon>Config_Gl_Add.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Config_Gl_Add.aspx.designer.cs">
+      <DependentUpon>Config_Gl_Add.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Config_Hardware.aspx.cs">
+      <DependentUpon>Config_Hardware.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Config_Hardware.aspx.designer.cs">
+      <DependentUpon>Config_Hardware.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Config_Device_Source_Map.aspx.cs">
+      <DependentUpon>Config_Device_Source_Map.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Config_Device_Source_Map.aspx.designer.cs">
+      <DependentUpon>Config_Device_Source_Map.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Config_MATM_Account.aspx.cs">
+      <DependentUpon>Config_MATM_Account.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Config_MATM_Account.aspx.designer.cs">
+      <DependentUpon>Config_MATM_Account.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Config_RMU.aspx.cs">
+      <DependentUpon>Config_RMU.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Config_RMU.aspx.designer.cs">
+      <DependentUpon>Config_RMU.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Config_UPI_Lite_Tally.aspx.cs">
+      <DependentUpon>Config_UPI_Lite_Tally.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Config_UPI_Lite_Tally.aspx.designer.cs">
+      <DependentUpon>Config_UPI_Lite_Tally.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DB_Window.aspx.cs">
+      <DependentUpon>DB_Window.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DB_Window.aspx.designer.cs">
+      <DependentUpon>DB_Window.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Encollect_Movement.aspx.cs">
+      <DependentUpon>Encollect_Movement.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Encollect_Movement.aspx.designer.cs">
+      <DependentUpon>Encollect_Movement.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Error.aspx.cs">
+      <DependentUpon>Error.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Error.aspx.designer.cs">
+      <DependentUpon>Error.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="FIleWatcherCheck.aspx.cs">
+      <DependentUpon>FIleWatcherCheck.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="FIleWatcherCheck.aspx.designer.cs">
+      <DependentUpon>FIleWatcherCheck.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="GL_Tally_Manual_Recon.aspx.cs">
+      <DependentUpon>GL_Tally_Manual_Recon.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="GL_Tally_Manual_Recon.aspx.designer.cs">
+      <DependentUpon>GL_Tally_Manual_Recon.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="LiabilityCBSposting.aspx.cs">
+      <DependentUpon>LiabilityCBSposting.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="LiabilityCBSposting.aspx.designer.cs">
+      <DependentUpon>LiabilityCBSposting.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="LiabilityManRollback.aspx.cs">
+      <DependentUpon>LiabilityManRollback.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="LiabilityManRollback.aspx.designer.cs">
+      <DependentUpon>LiabilityManRollback.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="LiabilityManulRecon.aspx.cs">
+      <DependentUpon>LiabilityManulRecon.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="LiabilityManulRecon.aspx.designer.cs">
+      <DependentUpon>LiabilityManulRecon.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="LiabilityTransactionSearch.aspx.cs">
+      <DependentUpon>LiabilityTransactionSearch.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="LiabilityTransactionSearch.aspx.designer.cs">
+      <DependentUpon>LiabilityTransactionSearch.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Liability_Manual_Upload.aspx.cs">
+      <DependentUpon>Liability_Manual_Upload.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Liability_Manual_Upload.aspx.designer.cs">
+      <DependentUpon>Liability_Manual_Upload.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="LookUP_MicroATM.aspx.cs">
+      <DependentUpon>LookUP_MicroATM.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="LookUP_MicroATM.aspx.designer.cs">
+      <DependentUpon>LookUP_MicroATM.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Mf_Collections.aspx.cs">
+      <DependentUpon>Mf_Collections.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Mf_Collections.aspx.designer.cs">
+      <DependentUpon>Mf_Collections.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="NotFound.aspx.cs">
+      <DependentUpon>NotFound.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="NotFound.aspx.designer.cs">
+      <DependentUpon>NotFound.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Download.aspx.cs">
+      <DependentUpon>Download.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Download.aspx.designer.cs">
+      <DependentUpon>Download.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="EOM.aspx.cs">
+      <DependentUpon>EOM.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="EOM.aspx.designer.cs">
+      <DependentUpon>EOM.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="File_Reupload.aspx.cs">
+      <DependentUpon>File_Reupload.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="File_Reupload.aspx.designer.cs">
+      <DependentUpon>File_Reupload.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ManageMenu.aspx.cs">
+      <DependentUpon>ManageMenu.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ManageMenu.aspx.designer.cs">
+      <DependentUpon>ManageMenu.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Ajax.aspx.cs">
+      <DependentUpon>Ajax.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Ajax.aspx.designer.cs">
+      <DependentUpon>Ajax.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="App_Class\AsymmetricAlgo.cs" />
+    <Compile Include="App_Class\BatchManagement.cs" />
+    <Compile Include="App_Class\Configuration.cs" />
+    <Compile Include="App_Class\DisputeManagement.cs" />
+    <Compile Include="App_Class\HomeCls.cs" />
+    <Compile Include="App_Class\ISO8583.cs" />
+    <Compile Include="App_Class\RandomGenerator.cs" />
+    <Compile Include="App_Class\ReconDAL.cs" />
+    <Compile Include="App_Class\Reports.cs" />
+    <Compile Include="App_Class\SettlementSystem.cs" />
+    <Compile Include="App_Class\TaskOperations.cs" />
+    <Compile Include="App_Class\Users.cs" />
+    <Compile Include="ATMEJRenaming.aspx.cs">
+      <DependentUpon>ATMEJRenaming.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ATMEJRenaming.aspx.designer.cs">
+      <DependentUpon>ATMEJRenaming.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ATMTicketDetails.aspx.cs">
+      <DependentUpon>ATMTicketDetails.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ATMTicketDetails.aspx.designer.cs">
+      <DependentUpon>ATMTicketDetails.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="AuthDeAuthDispute.aspx.cs">
+      <DependentUpon>AuthDeAuthDispute.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="AuthDeAuthDispute.aspx.designer.cs">
+      <DependentUpon>AuthDeAuthDispute.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="BRManual.aspx.cs">
+      <DependentUpon>BRManual.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="BRManual.aspx.designer.cs">
+      <DependentUpon>BRManual.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="BR_Manual_Upload.aspx.cs">
+      <DependentUpon>BR_Manual_Upload.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="BR_Manual_Upload.aspx.designer.cs">
+      <DependentUpon>BR_Manual_Upload.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="BR_Rollback_File.aspx.cs">
+      <DependentUpon>BR_Rollback_File.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="BR_Rollback_File.aspx.designer.cs">
+      <DependentUpon>BR_Rollback_File.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="BR_Rollback_txn.aspx.cs">
+      <DependentUpon>BR_Rollback_txn.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="BR_Rollback_txn.aspx.designer.cs">
+      <DependentUpon>BR_Rollback_txn.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="BR_Search.aspx.cs">
+      <DependentUpon>BR_Search.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="BR_Search.aspx.designer.cs">
+      <DependentUpon>BR_Search.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CashRptView.aspx.cs">
+      <DependentUpon>CashRptView.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CashRptView.aspx.designer.cs">
+      <DependentUpon>CashRptView.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CashTallyingProcess.aspx.cs">
+      <DependentUpon>CashTallyingProcess.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CashTallyingProcess.aspx.designer.cs">
+      <DependentUpon>CashTallyingProcess.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CBSDirectPosting.aspx.cs">
+      <DependentUpon>CBSDirectPosting.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CBSDirectPosting.aspx.designer.cs">
+      <DependentUpon>CBSDirectPosting.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CBSDirectPosting1.aspx.cs">
+      <DependentUpon>CBSDirectPosting1.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CBSDirectPosting1.aspx.designer.cs">
+      <DependentUpon>CBSDirectPosting1.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CleanFiles.aspx.cs">
+      <DependentUpon>CleanFiles.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CleanFiles.aspx.designer.cs">
+      <DependentUpon>CleanFiles.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CommissionFee.aspx.cs">
+      <DependentUpon>CommissionFee.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CommissionFee.aspx.designer.cs">
+      <DependentUpon>CommissionFee.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ComplaintRegister.aspx.cs">
+      <DependentUpon>ComplaintRegister.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ComplaintRegister.aspx.designer.cs">
+      <DependentUpon>ComplaintRegister.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Config_Adjustmentype.aspx.cs">
+      <DependentUpon>Config_Adjustmentype.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Config_Adjustmentype.aspx.designer.cs">
+      <DependentUpon>Config_Adjustmentype.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Config_Agent.aspx.cs">
+      <DependentUpon>Config_Agent.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Config_Agent.aspx.designer.cs">
+      <DependentUpon>Config_Agent.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Config_ATMErrorCode.aspx.cs">
+      <DependentUpon>Config_ATMErrorCode.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Config_ATMErrorCode.aspx.designer.cs">
+      <DependentUpon>Config_ATMErrorCode.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Config_Bin.aspx.cs">
+      <DependentUpon>Config_Bin.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Config_Bin.aspx.designer.cs">
+      <DependentUpon>Config_Bin.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Config_Branch.aspx.cs">
+      <DependentUpon>Config_Branch.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Config_Branch.aspx.designer.cs">
+      <DependentUpon>Config_Branch.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Config_cardtype.aspx.cs">
+      <DependentUpon>Config_cardtype.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Config_cardtype.aspx.designer.cs">
+      <DependentUpon>Config_cardtype.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Config_CounterInfo.aspx.cs">
+      <DependentUpon>Config_CounterInfo.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Config_CounterInfo.aspx.designer.cs">
+      <DependentUpon>Config_CounterInfo.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Config_Counterinformation.aspx.cs">
+      <DependentUpon>Config_Counterinformation.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Config_Counterinformation.aspx.designer.cs">
+      <DependentUpon>Config_Counterinformation.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Config_Country.aspx.cs">
+      <DependentUpon>Config_Country.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Config_Country.aspx.designer.cs">
+      <DependentUpon>Config_Country.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Config_Currency.aspx.cs">
+      <DependentUpon>Config_Currency.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Config_Currency.aspx.designer.cs">
+      <DependentUpon>Config_Currency.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Config_Devicetype.aspx.cs">
+      <DependentUpon>Config_Devicetype.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Config_Devicetype.aspx.designer.cs">
+      <DependentUpon>Config_Devicetype.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Config_DomesticFee.aspx.cs">
+      <DependentUpon>Config_DomesticFee.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Config_DomesticFee.aspx.designer.cs">
+      <DependentUpon>Config_DomesticFee.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Config_Encrypt.aspx.cs">
+      <DependentUpon>Config_Encrypt.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Config_Encrypt.aspx.designer.cs">
+      <DependentUpon>Config_Encrypt.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Config_Exception.aspx.cs">
+      <DependentUpon>Config_Exception.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Config_Exception.aspx.designer.cs">
+      <DependentUpon>Config_Exception.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Config_Financial.aspx.cs">
+      <DependentUpon>Config_Financial.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Config_Financial.aspx.designer.cs">
+      <DependentUpon>Config_Financial.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Config_GL_Account.aspx.cs">
+      <DependentUpon>Config_GL_Account.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Config_GL_Account.aspx.designer.cs">
+      <DependentUpon>Config_GL_Account.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Config_GL_Posting.aspx.cs">
+      <DependentUpon>Config_GL_Posting.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Config_GL_Posting.aspx.designer.cs">
+      <DependentUpon>Config_GL_Posting.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Config_Group.aspx.cs">
+      <DependentUpon>Config_Group.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Config_Group.aspx.designer.cs">
+      <DependentUpon>Config_Group.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Config_InternationalFee.aspx.cs">
+      <DependentUpon>Config_InternationalFee.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Config_InternationalFee.aspx.designer.cs">
+      <DependentUpon>Config_InternationalFee.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Config_ManualReconFilter.aspx.cs">
+      <DependentUpon>Config_ManualReconFilter.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Config_ManualReconFilter.aspx.designer.cs">
+      <DependentUpon>Config_ManualReconFilter.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Config_ManualRecon_Txntype.aspx.cs">
+      <DependentUpon>Config_ManualRecon_Txntype.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Config_ManualRecon_Txntype.aspx.designer.cs">
+      <DependentUpon>Config_ManualRecon_Txntype.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Config_MemBank.aspx.cs">
+      <DependentUpon>Config_MemBank.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Config_MemBank.aspx.designer.cs">
+      <DependentUpon>Config_MemBank.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Config_MerchantFee.aspx.cs">
+      <DependentUpon>Config_MerchantFee.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Config_MerchantFee.aspx.designer.cs">
+      <DependentUpon>Config_MerchantFee.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Config_Merchant_Det_Info.aspx.cs">
+      <DependentUpon>Config_Merchant_Det_Info.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Config_Merchant_Det_Info.aspx.designer.cs">
+      <DependentUpon>Config_Merchant_Det_Info.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Config_Module.aspx.cs">
+      <DependentUpon>Config_Module.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Config_Module.aspx.designer.cs">
+      <DependentUpon>Config_Module.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Config_NostroAcct.aspx.cs">
+      <DependentUpon>Config_NostroAcct.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Config_NostroAcct.aspx.designer.cs">
+      <DependentUpon>Config_NostroAcct.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Config_OutFileDetail.aspx.cs">
+      <DependentUpon>Config_OutFileDetail.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Config_OutFileDetail.aspx.designer.cs">
+      <DependentUpon>Config_OutFileDetail.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Config_OutFileStructure.aspx.cs">
+      <DependentUpon>Config_OutFileStructure.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Config_OutFileStructure.aspx.designer.cs">
+      <DependentUpon>Config_OutFileStructure.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Config_OutFileType.aspx.cs">
+      <DependentUpon>Config_OutFileType.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Config_OutFileType.aspx.designer.cs">
+      <DependentUpon>Config_OutFileType.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Config_Outsource.aspx.cs">
+      <DependentUpon>Config_Outsource.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Config_Outsource.aspx.designer.cs">
+      <DependentUpon>Config_Outsource.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Config_PCI.aspx.cs">
+      <DependentUpon>Config_PCI.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Config_PCI.aspx.designer.cs">
+      <DependentUpon>Config_PCI.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Config_processcode.aspx.cs">
+      <DependentUpon>Config_processcode.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Config_processcode.aspx.designer.cs">
+      <DependentUpon>Config_processcode.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Config_Purge.aspx.cs">
+      <DependentUpon>Config_Purge.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Config_Purge.aspx.designer.cs">
+      <DependentUpon>Config_Purge.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Config_ReasonCode.aspx.cs">
+      <DependentUpon>Config_ReasonCode.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Config_ReasonCode.aspx.designer.cs">
+      <DependentUpon>Config_ReasonCode.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Config_Recon.aspx.cs">
+      <DependentUpon>Config_Recon.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Config_Recon.aspx.designer.cs">
+      <DependentUpon>Config_Recon.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Config_Region.aspx.cs">
+      <DependentUpon>Config_Region.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Config_Region.aspx.designer.cs">
+      <DependentUpon>Config_Region.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Config_Report.aspx.cs">
+      <DependentUpon>Config_Report.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Config_Report.aspx.designer.cs">
+      <DependentUpon>Config_Report.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Config_SettlementAccount.aspx.cs">
+      <DependentUpon>Config_SettlementAccount.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Config_SettlementAccount.aspx.designer.cs">
+      <DependentUpon>Config_SettlementAccount.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Config_SFTP.aspx.cs">
+      <DependentUpon>Config_SFTP.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Config_SFTP.aspx.designer.cs">
+      <DependentUpon>Config_SFTP.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Config_SQLFunction.aspx.cs">
+      <DependentUpon>Config_SQLFunction.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Config_SQLFunction.aspx.designer.cs">
+      <DependentUpon>Config_SQLFunction.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Config_Terminal.aspx.cs">
+      <DependentUpon>Config_Terminal.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Config_Terminal.aspx.designer.cs">
+      <DependentUpon>Config_Terminal.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Config_terminaltype.aspx.cs">
+      <DependentUpon>Config_terminaltype.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Config_terminaltype.aspx.designer.cs">
+      <DependentUpon>Config_terminaltype.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Config_TranID.aspx.cs">
+      <DependentUpon>Config_TranID.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Config_TranID.aspx.designer.cs">
+      <DependentUpon>Config_TranID.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Config_Mail.aspx.cs">
+      <DependentUpon>Config_Mail.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Config_Mail.aspx.designer.cs">
+      <DependentUpon>Config_Mail.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Config_Transactiontype.aspx.cs">
+      <DependentUpon>Config_Transactiontype.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Config_Transactiontype.aspx.designer.cs">
+      <DependentUpon>Config_Transactiontype.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="BRManualEntry.aspx.cs">
+      <DependentUpon>BRManualEntry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="BRManualEntry.aspx.designer.cs">
+      <DependentUpon>BRManualEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="BRManualEntryTXN.aspx.cs">
+      <DependentUpon>BRManualEntryTXN.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="BRManualEntryTXN.aspx.designer.cs">
+      <DependentUpon>BRManualEntryTXN.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Recon_API_Fileinfo.aspx.cs">
+      <DependentUpon>Recon_API_Fileinfo.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Recon_API_Fileinfo.aspx.designer.cs">
+      <DependentUpon>Recon_API_Fileinfo.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Recon_check.aspx.cs">
+      <DependentUpon>Recon_check.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Recon_check.aspx.designer.cs">
+      <DependentUpon>Recon_check.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Report\BRS_FINALSMRY_RPT.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>BRS_FINALSMRY_RPT.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\BR_SUMMARY_RPT.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>BR_SUMMARY_RPT.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\BRS_PAYSLIPNO_NOT.cs">
+      <DependentUpon>BRS_PAYSLIPNO_NOT.RPT</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Report\BRS_TXN_SPLIT.cs">
+      <DependentUpon>BRS_TXN_SPLIT.RPT</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="RollbackEntity.aspx.cs">
+      <DependentUpon>RollbackEntity.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="RollbackEntity.aspx.designer.cs">
+      <DependentUpon>RollbackEntity.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="RoutineWork.aspx.cs">
+      <DependentUpon>RoutineWork.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="RoutineWork.aspx.designer.cs">
+      <DependentUpon>RoutineWork.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SendMailBank.aspx.cs">
+      <DependentUpon>SendMailBank.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SendMailBank.aspx.designer.cs">
+      <DependentUpon>SendMailBank.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SessionExpired.aspx.cs">
+      <DependentUpon>SessionExpired.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SessionExpired.aspx.designer.cs">
+      <DependentUpon>SessionExpired.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CurrencyRateEntry.aspx.cs">
+      <DependentUpon>CurrencyRateEntry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CurrencyRateEntry.aspx.designer.cs">
+      <DependentUpon>CurrencyRateEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Default.aspx.cs">
+      <DependentUpon>Default.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Default.aspx.designer.cs">
+      <DependentUpon>Default.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DeleteAuthDeAuthDispute.aspx.cs">
+      <DependentUpon>DeleteAuthDeAuthDispute.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DeleteAuthDeAuthDispute.aspx.designer.cs">
+      <DependentUpon>DeleteAuthDeAuthDispute.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DeleteDispute.aspx.cs">
+      <DependentUpon>DeleteDispute.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DeleteDispute.aspx.designer.cs">
+      <DependentUpon>DeleteDispute.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DirectPostingChecker.aspx.cs">
+      <DependentUpon>DirectPostingChecker.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DirectPostingChecker.aspx.designer.cs">
+      <DependentUpon>DirectPostingChecker.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DisputeAutorize.aspx.cs">
+      <DependentUpon>DisputeAutorize.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DisputeAutorize.aspx.designer.cs">
+      <DependentUpon>DisputeAutorize.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DisputeManagement.aspx.cs">
+      <DependentUpon>DisputeManagement.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DisputeManagement.aspx.designer.cs">
+      <DependentUpon>DisputeManagement.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DisputeRegistration.aspx.cs">
+      <DependentUpon>DisputeRegistration.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DisputeRegistration.aspx.designer.cs">
+      <DependentUpon>DisputeRegistration.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DisputeRegistrationStatus.aspx.cs">
+      <DependentUpon>DisputeRegistrationStatus.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DisputeRegistrationStatus.aspx.designer.cs">
+      <DependentUpon>DisputeRegistrationStatus.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DisputeStatusManagement.aspx.cs">
+      <DependentUpon>DisputeStatusManagement.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DisputeStatusManagement.aspx.designer.cs">
+      <DependentUpon>DisputeStatusManagement.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DisputeTxnInquery.aspx.cs">
+      <DependentUpon>DisputeTxnInquery.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DisputeTxnInquery.aspx.designer.cs">
+      <DependentUpon>DisputeTxnInquery.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DsputeTransactionEnquiry.aspx.cs">
+      <DependentUpon>DsputeTransactionEnquiry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DsputeTransactionEnquiry.aspx.designer.cs">
+      <DependentUpon>DsputeTransactionEnquiry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="EditComplaint.aspx.cs">
+      <DependentUpon>EditComplaint.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="EditComplaint.aspx.designer.cs">
+      <DependentUpon>EditComplaint.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="EditDispute.aspx.cs">
+      <DependentUpon>EditDispute.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="EditDispute.aspx.designer.cs">
+      <DependentUpon>EditDispute.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="EJLogView.aspx.cs">
+      <DependentUpon>EJLogView.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="EJLogView.aspx.designer.cs">
+      <DependentUpon>EJLogView.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ExtractANDUpload.aspx.cs">
+      <DependentUpon>ExtractANDUpload.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ExtractANDUpload.aspx.designer.cs">
+      <DependentUpon>ExtractANDUpload.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="FCRView.aspx.cs">
+      <DependentUpon>FCRView.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="FCRView.aspx.designer.cs">
+      <DependentUpon>FCRView.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="FileName.aspx.cs">
+      <DependentUpon>FileName.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="FileName.aspx.designer.cs">
+      <DependentUpon>FileName.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ForgetPwd.aspx.cs">
+      <DependentUpon>ForgetPwd.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ForgetPwd.aspx.designer.cs">
+      <DependentUpon>ForgetPwd.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Global.asax.cs">
+      <DependentUpon>Global.asax</DependentUpon>
+    </Compile>
+    <Compile Include="HostPosting.aspx.cs">
+      <DependentUpon>HostPosting.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="HostPosting.aspx.designer.cs">
+      <DependentUpon>HostPosting.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="NetworkSettlementEntryDetails.aspx.cs">
+      <DependentUpon>NetworkSettlementEntryDetails.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="NetworkSettlementEntryDetails.aspx.designer.cs">
+      <DependentUpon>NetworkSettlementEntryDetails.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="NetworkSettlementEntryENS.aspx.cs">
+      <DependentUpon>NetworkSettlementEntryENS.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="NetworkSettlementEntryENS.aspx.designer.cs">
+      <DependentUpon>NetworkSettlementEntryENS.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="NetworkSettlentry.aspx.cs">
+      <DependentUpon>NetworkSettlentry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="NetworkSettlentry.aspx.designer.cs">
+      <DependentUpon>NetworkSettlentry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="NetworkwiseDailySettlementStatementProcess.aspx.cs">
+      <DependentUpon>NetworkwiseDailySettlementStatementProcess.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="NetworkwiseDailySettlementStatementProcess.aspx.designer.cs">
+      <DependentUpon>NetworkwiseDailySettlementStatementProcess.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="NostroExchangerate.aspx.cs">
+      <DependentUpon>NostroExchangerate.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="NostroExchangerate.aspx.designer.cs">
+      <DependentUpon>NostroExchangerate.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="NostroHistoryTxn.aspx.cs">
+      <DependentUpon>NostroHistoryTxn.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="NostroHistoryTxn.aspx.designer.cs">
+      <DependentUpon>NostroHistoryTxn.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="NostroManualApproveTXN.aspx.cs">
+      <DependentUpon>NostroManualApproveTXN.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="NostroManualApproveTXN.aspx.designer.cs">
+      <DependentUpon>NostroManualApproveTXN.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="NostroManualEditTXN.aspx.cs">
+      <DependentUpon>NostroManualEditTXN.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="NostroManualEditTXN.aspx.designer.cs">
+      <DependentUpon>NostroManualEditTXN.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="NostroManualEntry.aspx.cs">
+      <DependentUpon>NostroManualEntry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="NostroManualEntry.aspx.designer.cs">
+      <DependentUpon>NostroManualEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="NostroManualEntryTXN.aspx.cs">
+      <DependentUpon>NostroManualEntryTXN.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="NostroManualEntryTXN.aspx.designer.cs">
+      <DependentUpon>NostroManualEntryTXN.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="NostroMatchedRollback.aspx.cs">
+      <DependentUpon>NostroMatchedRollback.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="NostroMatchedRollback.aspx.designer.cs">
+      <DependentUpon>NostroMatchedRollback.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="NostroMatchedTxn.aspx.cs">
+      <DependentUpon>NostroMatchedTxn.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="NostroMatchedTxn.aspx.designer.cs">
+      <DependentUpon>NostroMatchedTxn.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="NostroPendingEditTxn.aspx.cs">
+      <DependentUpon>NostroPendingEditTxn.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="NostroPendingEditTxn.aspx.designer.cs">
+      <DependentUpon>NostroPendingEditTxn.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="NostroTxnEnquiry.aspx.cs">
+      <DependentUpon>NostroTxnEnquiry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="NostroTxnEnquiry.aspx.designer.cs">
+      <DependentUpon>NostroTxnEnquiry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Posting.aspx.cs">
+      <DependentUpon>Posting.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Posting.aspx.designer.cs">
+      <DependentUpon>Posting.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Posting_Checker.aspx.cs">
+      <DependentUpon>Posting_Checker.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Posting_Checker.aspx.designer.cs">
+      <DependentUpon>Posting_Checker.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="MasterPage.Master.cs">
+      <DependentUpon>MasterPage.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="MasterPage.Master.designer.cs">
+      <DependentUpon>MasterPage.Master</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+      <DependentUpon>Settings.settings</DependentUpon>
+    </Compile>
+    <Compile Include="Recon.aspx.cs">
+      <DependentUpon>Recon.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Recon.aspx.designer.cs">
+      <DependentUpon>Recon.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="AddProfile.aspx.cs">
+      <DependentUpon>AddProfile.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="AddProfile.aspx.designer.cs">
+      <DependentUpon>AddProfile.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="AddUser.aspx.cs">
+      <DependentUpon>AddUser.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="AddUser.aspx.designer.cs">
+      <DependentUpon>AddUser.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ComplaintStatus.aspx.cs">
+      <DependentUpon>ComplaintStatus.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ComplaintStatus.aspx.designer.cs">
+      <DependentUpon>ComplaintStatus.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Config_Database.aspx.cs">
+      <DependentUpon>Config_Database.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Config_Database.aspx.designer.cs">
+      <DependentUpon>Config_Database.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Config_Entity.aspx.cs">
+      <DependentUpon>Config_Entity.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Config_Entity.aspx.designer.cs">
+      <DependentUpon>Config_Entity.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Config_File.aspx.cs">
+      <DependentUpon>Config_File.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Config_File.aspx.designer.cs">
+      <DependentUpon>Config_File.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Config_FileFieldMap.aspx.cs">
+      <DependentUpon>Config_FileFieldMap.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Config_FileFieldMap.aspx.designer.cs">
+      <DependentUpon>Config_FileFieldMap.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DayEndProcess.aspx.cs">
+      <DependentUpon>DayEndProcess.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DayEndProcess.aspx.designer.cs">
+      <DependentUpon>DayEndProcess.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="FinacleIDUpdate.aspx.cs">
+      <DependentUpon>FinacleIDUpdate.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="FinacleIDUpdate.aspx.designer.cs">
+      <DependentUpon>FinacleIDUpdate.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="GeneralConfig.aspx.cs">
+      <DependentUpon>GeneralConfig.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="GeneralConfig.aspx.designer.cs">
+      <DependentUpon>GeneralConfig.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Config_NetworkAccount.aspx.cs">
+      <DependentUpon>Config_NetworkAccount.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Config_NetworkAccount.aspx.designer.cs">
+      <DependentUpon>Config_NetworkAccount.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="KeyFieldConfiguration.aspx.cs">
+      <DependentUpon>KeyFieldConfiguration.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="KeyFieldConfiguration.aspx.designer.cs">
+      <DependentUpon>KeyFieldConfiguration.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Config_Entity_Map.aspx.cs">
+      <DependentUpon>Config_Entity_Map.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Config_Entity_Map.aspx.designer.cs">
+      <DependentUpon>Config_Entity_Map.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Config_MerchantCategory.aspx.cs">
+      <DependentUpon>Config_MerchantCategory.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Config_MerchantCategory.aspx.designer.cs">
+      <DependentUpon>Config_MerchantCategory.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Config_Merchant.aspx.cs">
+      <DependentUpon>Config_Merchant.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Config_Merchant.aspx.designer.cs">
+      <DependentUpon>Config_Merchant.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="MerchantWiseSettlementProcess.aspx.cs">
+      <DependentUpon>MerchantWiseSettlementProcess.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="MerchantWiseSettlementProcess.aspx.designer.cs">
+      <DependentUpon>MerchantWiseSettlementProcess.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="OutFileGeneration.aspx.cs">
+      <DependentUpon>OutFileGeneration.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="OutFileGeneration.aspx.designer.cs">
+      <DependentUpon>OutFileGeneration.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Purging.aspx.cs">
+      <DependentUpon>Purging.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Purging.aspx.designer.cs">
+      <DependentUpon>Purging.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ReconcileBtn.aspx.cs">
+      <DependentUpon>ReconcileBtn.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ReconcileBtn.aspx.designer.cs">
+      <DependentUpon>ReconcileBtn.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="RejectionReport.aspx.cs">
+      <DependentUpon>RejectionReport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="RejectionReport.aspx.designer.cs">
+      <DependentUpon>RejectionReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ReportDataSet.cs">
+      <DependentUpon>ReportDataSet.xsd</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="ReportDataSet.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>ReportDataSet.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="ReportFields.aspx.cs">
+      <DependentUpon>ReportFields.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ReportFields.aspx.designer.cs">
+      <DependentUpon>ReportFields.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Report\ActivityMgtREPORT.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>ActivityMgtREPORT.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\ADVICE1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>ADVICE.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\AMEXATMTicket.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>AMEXATMTicket.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\AMEXOUNSPOS.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>AMEXOUNSPOS.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\ATMCASHBALANCING.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>ATMCASHBALANCING.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\ATMInternationalReport.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>ATMInternationalReport.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\ATMMISSINGFILE.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>ATMMISSINGFILE.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\ATMOFFUSReport.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>ATMOFFUSReport.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\ATMONUSReport.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>ATMONUSReport.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\ATMRemoteOnusTicket.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>ATMRemoteOnusTicket.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\ATMReplenishmentRpt.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>ATMReplenishmentRpt.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\BILLPAY1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>BILLPAY.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\BRENCUNMATCHED.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>BRENCUNMATCHED.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\BRESTNMATCHED.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>BRESTNMATCHED.RPT</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\BRGLMATCHED.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>BRGLMATCHED.RPT</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\BRGLSTUNMATCHED.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>BRGLSTUNMATCHED.RPT</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\BRGLUNMATCHED.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>BRGLUNMATCHED.RPT</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\BRMATCHED1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>BRMATCHED.RPT</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\CashTallyingRpt.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CashTallyingRpt.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\CBEDailyPosting.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CBEDailyPosting.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\Chart.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Chart.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\CHEQUE1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CHEQUE.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\CMIXRpt.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CMIXRpt.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\ConsolidatedRpt.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>ConsolidatedRpt.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\CardHoldReport.cs">
+      <DependentUpon>CardHoldReport.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Report\CRMDISPUTE.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CRMDISPUTE.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\DisputeTxnReport.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\ENSSettlement1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>ENSSettlement.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\ENSSUMMARY.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>ENSSUMMARY.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\Gizepay.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Gizepay.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\ManagementReport.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>ManagementReport.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\MERCHANTPAYMENT.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>MERCHANTPAYMENT.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\NBEMGTREPORT.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>NBEMGTREPORT.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\NBEReport.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>NBEReport.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\NostroACCSummary.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>NostroACCSummary.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\NOSTRODrawing.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>NOSTRODrawing.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\NotFoundTransaction.cs">
+      <DependentUpon>NotFoundTransaction.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Report\OutGoingSettlement.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>OutGoingSettlement.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\POSSTATEMENTRETENTION.cs">
+      <DependentUpon>POSSTATEMENTRETENTION.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Report\CUPATMTicket.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CUPATMTicket.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\DulicateExceptionRpt.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DulicateExceptionRpt.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\FourWayReconcileReport.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>FourWayReconcileReport.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\FourWayUnReconcileReport.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>FourWayUnReconcileReport.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\InternatioalATMTicket.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>InternatioalATMTicket.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\LoadTimingWiseTxnRpt.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>LoadTimingWiseTxnRpt.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\ManualReconcileReport.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>ManualReconcileReport.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\MasterATMTicket.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>MasterATMTicket.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\MerchantRetantion.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>MerchantRetantion.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\MerchantSettlementReport.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>MerchantSettlementReport.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\POSSTATEMENT.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>POSSTATEMENT.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\PREPAIDSTATEMNT.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\RTGS.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>RTGS.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\SettlementReport.cs">
+      <DependentUpon>SettlementReport.rpt</DependentUpon>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+      <AutoGen>True</AutoGen>
+    </Compile>
+    <Compile Include="Report\SummaryCountRpt.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>SummaryCountRpt.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\SummaryofInternationalPOS.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>SummaryofInternationalPOS.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\SummaryRpt.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>SummaryRpt.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\TELEBIRRVSHOST.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>TELEBIRRVSHOST.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\ThreeWayReconcileReport.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>ThreeWayReconcileReport.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\ThreeWayUnReconcileRpt.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>ThreeWayUnReconcileRpt.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\TOPUP1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>TOPUP.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\TwoWayReconcileReport.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>TwoWayReconcileReport.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\TwoWayUnReconcileRpt.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>TwoWayUnReconcileRpt.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\TxnSummaryCount.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>TxnSummaryCount.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\TxnSummaryReport.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>TxnSummaryReport.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\UPICRDR.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>UPICRDR.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\UPI_SUMMARY_REPORT.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>UPI_SUMMARY_REPORT.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\VISAATMTicket.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>VISAATMTicket.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\VISAOUNSPOS.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>VISAOUNSPOS.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\VISASettlement.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>VISASettlement.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="ResponseCodes.aspx.cs">
+      <DependentUpon>ResponseCodes.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ResponseCodes.aspx.designer.cs">
+      <DependentUpon>ResponseCodes.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Rollback.aspx.cs">
+      <DependentUpon>Rollback.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Rollback.aspx.designer.cs">
+      <DependentUpon>Rollback.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="RollbackReconcilied.aspx.cs">
+      <DependentUpon>RollbackReconcilied.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="RollbackReconcilied.aspx.designer.cs">
+      <DependentUpon>RollbackReconcilied.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="RptViewer.aspx.cs">
+      <DependentUpon>RptViewer.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="RptViewer.aspx.designer.cs">
+      <DependentUpon>RptViewer.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SettlementCheckOptionProcess.aspx.cs">
+      <DependentUpon>SettlementCheckOptionProcess.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SettlementCheckOptionProcess.aspx.designer.cs">
+      <DependentUpon>SettlementCheckOptionProcess.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SettlementDetails.aspx.cs">
+      <DependentUpon>SettlementDetails.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SettlementDetails.aspx.designer.cs">
+      <DependentUpon>SettlementDetails.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SettlementEntryProcess.aspx.cs">
+      <DependentUpon>SettlementEntryProcess.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SettlementEntryProcess.aspx.designer.cs">
+      <DependentUpon>SettlementEntryProcess.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SettlementProcess.aspx.cs">
+      <DependentUpon>SettlementProcess.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SettlementProcess.aspx.designer.cs">
+      <DependentUpon>SettlementProcess.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SettlementStatementProcess.aspx.cs">
+      <DependentUpon>SettlementStatementProcess.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SettlementStatementProcess.aspx.designer.cs">
+      <DependentUpon>SettlementStatementProcess.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SettlementUploadProcess.aspx.cs">
+      <DependentUpon>SettlementUploadProcess.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SettlementUploadProcess.aspx.designer.cs">
+      <DependentUpon>SettlementUploadProcess.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SWIFT\MESSAGE\ApplicationHeader.cs" />
+    <Compile Include="SWIFT\MESSAGE\BasicHeader.cs" />
+    <Compile Include="SWIFT\MESSAGE\SwiftMessage.cs" />
+    <Compile Include="SWIFT\MESSAGE\Trailer.cs" />
+    <Compile Include="SWIFT\MESSAGE\UserHeader.cs" />
+    <Compile Include="SWIFT\MTParser.cs" />
+    <Compile Include="SWIFT\MT\Tags\ITag.cs" />
+    <Compile Include="SWIFT\MT\Tags\PatternAmountTypeCurrencyValue.cs" />
+    <Compile Include="SWIFT\MT\Tags\PatternCodeWithNarrative.cs" />
+    <Compile Include="SWIFT\MT\Tags\PatternCurrencyAmount.cs" />
+    <Compile Include="SWIFT\MT\Tags\PatternDCDateCurrencyAmount.cs" />
+    <Compile Include="SWIFT\MT\Tags\PatternDoubleSlashSeperator.cs" />
+    <Compile Include="SWIFT\MT\Tags\PatternDoubleSlashTypeQuantity.cs" />
+    <Compile Include="SWIFT\MT\Tags\PatternGetAllLines.cs" />
+    <Compile Include="SWIFT\MT\Tags\PatternGetReference.cs" />
+    <Compile Include="SWIFT\MT\Tags\PatternInfoToAccOwner.cs" />
+    <Compile Include="SWIFT\MT\Tags\PatternNNNValue.cs" />
+    <Compile Include="SWIFT\MT\Tags\PatternOptionalCode.cs" />
+    <Compile Include="SWIFT\MT\Tags\PatternOptionalCodeWithOptionalNarrative.cs" />
+    <Compile Include="SWIFT\MT\Tags\PatternOptionalSingleSlashSeperator.cs" />
+    <Compile Include="SWIFT\MT\Tags\PatternOptionalSubFunction.cs" />
+    <Compile Include="SWIFT\MT\Tags\PatternPrecedingSlash.cs" />
+    <Compile Include="SWIFT\MT\Tags\PatternQualifierSlashCurrencyAmount.cs" />
+    <Compile Include="SWIFT\MT\Tags\PatternSequenceSeperator.cs" />
+    <Compile Include="SWIFT\MT\Tags\PatternSignCurrencyAmount.cs" />
+    <Compile Include="SWIFT\MT\Tags\PatternSingleSlashSeperator.cs" />
+    <Compile Include="SWIFT\MT\Tags\PatternSlashConditionalLines.cs" />
+    <Compile Include="SWIFT\MT\Tags\PatternStatementLine.cs" />
+    <Compile Include="SWIFT\MT\Tags\PatternYYMMDDCurrencyAmount.cs" />
+    <Compile Include="SWIFT\MT\Tags\Tag.cs" />
+    <Compile Include="SWIFT\MT\Tags\Tag35B.cs" />
+    <Compile Include="SWIFT\MT\Tags\TagFactory.cs" />
+    <Compile Include="SWIFT\MT\Tags\TagFormatter.cs" />
+    <Compile Include="SWIFT\StringExtensions.cs" />
+    <Compile Include="SystemAdminAuth.aspx.cs">
+      <DependentUpon>SystemAdminAuth.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SystemAdminAuth.aspx.designer.cs">
+      <DependentUpon>SystemAdminAuth.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Task_ManualReconcile.aspx.cs">
+      <DependentUpon>Task_ManualReconcile.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Task_ManualReconcile.aspx.designer.cs">
+      <DependentUpon>Task_ManualReconcile.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Task_Reconcile.aspx.cs">
+      <DependentUpon>Task_Reconcile.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Task_Reconcile.aspx.designer.cs">
+      <DependentUpon>Task_Reconcile.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Transaction_Encollect_Edit.aspx.cs">
+      <DependentUpon>Transaction_Encollect_Edit.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Transaction_Encollect_Edit.aspx.designer.cs">
+      <DependentUpon>Transaction_Encollect_Edit.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Transaction_Inquiry.aspx.cs">
+      <DependentUpon>Transaction_Inquiry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Transaction_Inquiry.aspx.designer.cs">
+      <DependentUpon>Transaction_Inquiry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Txn_Split.aspx.cs">
+      <DependentUpon>Txn_Split.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Txn_Split.aspx.designer.cs">
+      <DependentUpon>Txn_Split.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\ReconSearch\ReconSearch.ascx.cs">
+      <DependentUpon>ReconSearch.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UserControls\ReconSearch\ReconSearch.ascx.designer.cs">
+      <DependentUpon>ReconSearch.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\ReconSearch\ReconSearchAjax.aspx.cs">
+      <DependentUpon>ReconSearchAjax.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UserControls\ReconSearch\ReconSearchAjax.aspx.designer.cs">
+      <DependentUpon>ReconSearchAjax.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Config_Account.aspx.cs">
+      <DependentUpon>Config_Account.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Config_Account.aspx.designer.cs">
+      <DependentUpon>Config_Account.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ForecastingProcess.aspx.cs">
+      <DependentUpon>ForecastingProcess.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ForecastingProcess.aspx.designer.cs">
+      <DependentUpon>ForecastingProcess.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ViewDispute.aspx.cs">
+      <DependentUpon>ViewDispute.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ViewDispute.aspx.designer.cs">
+      <DependentUpon>ViewDispute.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Web References\DirectPosting1\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.map</DependentUpon>
+    </Compile>
+    <Compile Include="Web References\wsFuncWebReference\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.map</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="App_Data\" />
+    <Folder Include="Files\BulkUpload\" />
+    <Folder Include="Files\CashUpload\" />
+    <Folder Include="Files\DisputeProofs\" />
+    <Folder Include="Files\DisputFileUpload\Files\" />
+    <Folder Include="Files\DisputFileUpload\ProcessedFiles\" />
+    <Folder Include="Files\DisputFileUpload\RejectedFiles\" />
+    <Folder Include="Files\Extraction\Files\" />
+    <Folder Include="Files\Extraction\ProcessedFiles\" />
+    <Folder Include="Files\Extraction\RejectedFiles\" />
+    <Folder Include="Files\OutputFile\" />
+    <Folder Include="Files\Purging\" />
+    <Folder Include="Files\SettlementFileUpload\Files\" />
+    <Folder Include="Files\SettlementFileUpload\ProcessedFiles\" />
+    <Folder Include="Files\SettlementFileUpload\RejectedFiles\" />
+    <Folder Include="Files\TTUM\" />
+    <Folder Include="Files\Upload\" />
+    <Folder Include="Log\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="MasterPage.Master" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="License.lic" />
+    <None Include="ReportDataSet.xsc">
+      <DependentUpon>ReportDataSet.xsd</DependentUpon>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="ReportDataSet.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>ReportDataSet.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="ReportDataSet.xss">
+      <DependentUpon>ReportDataSet.xsd</DependentUpon>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Web References\wsFuncWebReference\wsFunc.wsdl" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\ActivityMgtREPORT.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>ActivityMgtREPORT.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\ADVICE.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>ADVICE1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\AMEXATMTicket.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>AMEXATMTicket.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\AMEXOUNSPOS.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>AMEXOUNSPOS.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\ATMCASHBALANCING.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>ATMCASHBALANCING.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\ATMInternationalReport.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>ATMInternationalReport.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\ATMMISSINGFILE.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>ATMMISSINGFILE.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\ATMOFFUSReport.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>ATMOFFUSReport.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\ATMONUSReport.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>ATMONUSReport.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\ATMRemoteOnusTicket.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>ATMRemoteOnusTicket.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\ATMReplenishmentRpt.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>ATMReplenishmentRpt.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\AuditTrail.rdlc" />
+    <EmbeddedResource Include="Report\BILLPAY.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>BILLPAY1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\BRENCUNMATCHED.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>BRENCUNMATCHED.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\BRESTNMATCHED.RPT">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>BRESTNMATCHED.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\BRGLMATCHED.RPT">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>BRGLMATCHED.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\BRGLSTUNMATCHED.RPT">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>BRGLSTUNMATCHED.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\BRGLUNMATCHED.RPT">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>BRGLUNMATCHED.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\BRMATCHED.RPT">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>BRMATCHED1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\BRS_FINALSMRY_RPT.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>BRS_FINALSMRY_RPT.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\BR_SUMMARY_RPT.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>BR_SUMMARY_RPT.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\CashTallyingRpt.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CashTallyingRpt.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\CBEDailyPosting.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CBEDailyPosting.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\Chart.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Chart.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\CHEQUE.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CHEQUE1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\CMIXRpt.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CMIXRpt.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\ComplaintRegisterReport.rdlc" />
+    <EmbeddedResource Include="Report\ConsolidatedRpt.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>ConsolidatedRpt.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\CardHoldReport.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CardHoldReport.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\BRS_TXN_SPLIT.RPT">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>BRS_TXN_SPLIT.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\CRMDISPUTE.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CRMDISPUTE.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\ENSACCOUNT.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>ENSACCOUNT1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\ENSSettlement.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>ENSSettlement1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\ENSSUMMARY.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>ENSSUMMARY.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\Gizepay.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Gizepay.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\ManagementReport.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>ManagementReport.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\MERCHANTPAYMENT.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>MERCHANTPAYMENT.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\NBEMGTREPORT.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>NBEMGTREPORT.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\NBEReport.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>NBEReport.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\NostroACCSummary.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>NostroACCSummary.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\NOSTRODrawing.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>NOSTRODrawing.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\NotFoundTransaction.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>NotFoundTransaction.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\OutGoingSettlement.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>OutGoingSettlement.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\POSSTATEMENTRETENTION.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>POSSTATEMENTRETENTION.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\CUPATMTicket.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CUPATMTicket.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\DashBoardReports.rdlc" />
+    <EmbeddedResource Include="Report\DashBoardRpt.rdlc" />
+    <EmbeddedResource Include="Report\DisputeReport.rdlc" />
+    <EmbeddedResource Include="Report\DulicateExceptionRpt.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>DulicateExceptionRpt.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\ExtractInfo.rdlc" />
+    <EmbeddedResource Include="Report\FourWayReconcileReport.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>FourWayReconcileReport.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\FourWaySummaryRpt.rdlc" />
+    <EmbeddedResource Include="Report\FourWayUnReconcileReport.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>FourWayUnReconcileReport.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\InternatioalATMTicket.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>InternatioalATMTicket.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\InterswitchATM.rdlc" />
+    <EmbeddedResource Include="Report\LoadTimingWiseTxnRpt.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>LoadTimingWiseTxnRpt.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\ManualReconcileReport.rdlc" />
+    <EmbeddedResource Include="Report\ManualReconcileReport.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>ManualReconcileReport.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\MasterATMTicket.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>MasterATMTicket.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\MerchantRetantion.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>MerchantRetantion.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\MerchantSettlementReport.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>MerchantSettlementReport.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\MISRpt.rdlc" />
+    <EmbeddedResource Include="Report\POSSTATEMENT.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>POSSTATEMENT.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\RTGS.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>RTGS.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\SettlementReport.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>SettlementReport.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\SummaryCountRpt.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>SummaryCountRpt.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\SummaryofInternationalPOS.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>SummaryofInternationalPOS.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\SummaryRpt.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>SummaryRpt.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\SWITCHATMSUMMARY.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>SWITCHATMSUMMARY1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\TELEBIRRVSHOST.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>TELEBIRRVSHOST.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\ThreeWayReconcileReport.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>ThreeWayReconcileReport.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\ThreeWayUnReconcileRpt.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>ThreeWayUnReconcileRpt.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\TOPUP.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>TOPUP1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\TOPUPSUMMARYREPORT.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>TOPUPSUMMARYREPORT1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\TwoWayReconcileReport.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>TwoWayReconcileReport.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\TwoWayUnReconcileRpt.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>TwoWayUnReconcileRpt.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\TxnSummaryCount.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>TxnSummaryCount.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\TxnSummaryReport.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>TxnSummaryReport.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\UPICRDR.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>UPICRDR.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\UPI_SUMMARY_REPORT.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>UPI_SUMMARY_REPORT.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\UploadInfo.rdlc" />
+    <EmbeddedResource Include="Report\UserActivty.rdlc" />
+    <EmbeddedResource Include="Report\UserList.rdlc" />
+    <EmbeddedResource Include="Report\UserSession.rdlc" />
+    <EmbeddedResource Include="Report\VISAATMTicket.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>VISAATMTicket.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\VISAOUNSPOS.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>VISAOUNSPOS.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\VISASettlement.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>VISASettlement.cs</LastGenOutput>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{C0C07587-41A7-46C8-8FBD-3F9C8EBE2DDC}" />
+  </ItemGroup>
+  <ItemGroup>
+    <WebReferences Include="Web References\" />
+  </ItemGroup>
+  <ItemGroup>
+    <WebReferenceUrl Include="http://10.100.5.126:7003/FCUBSDEService/FCUBSDEService%3fwsdl">
+      <UrlBehavior>Dynamic</UrlBehavior>
+      <RelPath>Web References\DirectPosting1\</RelPath>
+      <UpdateFromURL>http://10.100.5.126:7003/FCUBSDEService/FCUBSDEService%3fwsdl</UpdateFromURL>
+      <ServiceLocationURL>
+      </ServiceLocationURL>
+      <CachedDynamicPropName>
+      </CachedDynamicPropName>
+      <CachedAppSettingsObjectName>Settings</CachedAppSettingsObjectName>
+      <CachedSettingsPropName>StarRECON_DirectPosting1_FCUBSDEService</CachedSettingsPropName>
+    </WebReferenceUrl>
+    <WebReferenceUrl Include="http://140.0.0.5/wsFunc/wsFunc.asmx">
+      <UrlBehavior>Dynamic</UrlBehavior>
+      <RelPath>Web References\wsFuncWebReference\</RelPath>
+      <UpdateFromURL>http://140.0.0.5/wsFunc/wsFunc.asmx</UpdateFromURL>
+      <ServiceLocationURL>
+      </ServiceLocationURL>
+      <CachedDynamicPropName>
+      </CachedDynamicPropName>
+      <CachedAppSettingsObjectName>Settings</CachedAppSettingsObjectName>
+      <CachedSettingsPropName>StarRECON_wsFuncWebReference_wsFunc</CachedSettingsPropName>
+    </WebReferenceUrl>
+  </ItemGroup>
+  <ItemGroup>
+    <COMReference Include="stdole">
+      <Guid>{00020430-0000-0000-C000-000000000046}</Guid>
+      <VersionMajor>2</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Service References\" />
+  </ItemGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" />
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>False</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>56380</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>http://localhost/StarRecon123</IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

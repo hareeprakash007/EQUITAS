@@ -1,0 +1,873 @@
+<?xml version="1.0" encoding="utf-8"?>
+<definitions xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:tns="http://types.ws.gw.fcubs.ofss.com" name="FCUBSDEService" targetNamespace="http://types.ws.gw.fcubs.ofss.com" xmlns="http://schemas.xmlsoap.org/wsdl/">
+  <types>
+    <xsd:schema>
+      <xsd:import schemaLocation="http://10.100.5.126:7003/FCUBSDEService/FCUBSDEService?xsd=1" namespace="http://fcubs.ofss.com/service/FCUBSDEService" />
+    </xsd:schema>
+  </types>
+  <message name="AuthorizeSingleJrnlFS">
+    <part xmlns:ns1="http://fcubs.ofss.com/service/FCUBSDEService" name="RequestMsg" element="ns1:AUTHORIZESINGLEJRNL_FSFS_REQ" />
+  </message>
+  <message name="AuthorizeSingleJrnlFSResponse">
+    <part xmlns:ns2="http://fcubs.ofss.com/service/FCUBSDEService" name="ResponseMsg" element="ns2:AUTHORIZESINGLEJRNL_FSFS_RES" />
+  </message>
+  <message name="AuthorizeSingleJrnlIO">
+    <part xmlns:ns3="http://fcubs.ofss.com/service/FCUBSDEService" name="RequestMsg" element="ns3:AUTHORIZESINGLEJRNL_IOPK_REQ" />
+  </message>
+  <message name="AuthorizeSingleJrnlIOResponse">
+    <part xmlns:ns4="http://fcubs.ofss.com/service/FCUBSDEService" name="ResponseMsg" element="ns4:AUTHORIZESINGLEJRNL_IOPK_RES" />
+  </message>
+  <message name="BatchAuthorizeFS">
+    <part xmlns:ns5="http://fcubs.ofss.com/service/FCUBSDEService" name="RequestMsg" element="ns5:BATCHAUTHORIZE_FSFS_REQ" />
+  </message>
+  <message name="BatchAuthorizeFSResponse">
+    <part xmlns:ns6="http://fcubs.ofss.com/service/FCUBSDEService" name="ResponseMsg" element="ns6:BATCHAUTHORIZE_FSFS_RES" />
+  </message>
+  <message name="BatchAuthorizeIO">
+    <part xmlns:ns7="http://fcubs.ofss.com/service/FCUBSDEService" name="RequestMsg" element="ns7:BATCHAUTHORIZE_IOPK_REQ" />
+  </message>
+  <message name="BatchAuthorizeIOResponse">
+    <part xmlns:ns8="http://fcubs.ofss.com/service/FCUBSDEService" name="ResponseMsg" element="ns8:BATCHAUTHORIZE_IOPK_RES" />
+  </message>
+  <message name="BatchTotDeleteFS">
+    <part xmlns:ns9="http://fcubs.ofss.com/service/FCUBSDEService" name="RequestMsg" element="ns9:BATCHTOTDELETE_FSFS_REQ" />
+  </message>
+  <message name="BatchTotDeleteFSResponse">
+    <part xmlns:ns10="http://fcubs.ofss.com/service/FCUBSDEService" name="ResponseMsg" element="ns10:BATCHTOTDELETE_FSFS_RES" />
+  </message>
+  <message name="BatchTotDeleteIO">
+    <part xmlns:ns11="http://fcubs.ofss.com/service/FCUBSDEService" name="RequestMsg" element="ns11:BATCHTOTDELETE_IOPK_REQ" />
+  </message>
+  <message name="BatchTotDeleteIOResponse">
+    <part xmlns:ns12="http://fcubs.ofss.com/service/FCUBSDEService" name="ResponseMsg" element="ns12:BATCHTOTDELETE_IOPK_RES" />
+  </message>
+  <message name="CloseMjrnlTemplateFS">
+    <part xmlns:ns13="http://fcubs.ofss.com/service/FCUBSDEService" name="RequestMsg" element="ns13:CLOSEMJRNLTEMPLATE_FSFS_REQ" />
+  </message>
+  <message name="CloseMjrnlTemplateFSResponse">
+    <part xmlns:ns14="http://fcubs.ofss.com/service/FCUBSDEService" name="ResponseMsg" element="ns14:CLOSEMJRNLTEMPLATE_FSFS_RES" />
+  </message>
+  <message name="CloseMjrnlTemplateIO">
+    <part xmlns:ns15="http://fcubs.ofss.com/service/FCUBSDEService" name="RequestMsg" element="ns15:CLOSEMJRNLTEMPLATE_IOPK_REQ" />
+  </message>
+  <message name="CloseMjrnlTemplateIOResponse">
+    <part xmlns:ns16="http://fcubs.ofss.com/service/FCUBSDEService" name="ResponseMsg" element="ns16:CLOSEMJRNLTEMPLATE_IOPK_RES" />
+  </message>
+  <message name="MultiDeleteIO">
+    <part xmlns:ns17="http://fcubs.ofss.com/service/FCUBSDEService" name="RequestMsg" element="ns17:MULTIDELETE_IOPK_REQ" />
+  </message>
+  <message name="MultiDeleteIOResponse">
+    <part xmlns:ns18="http://fcubs.ofss.com/service/FCUBSDEService" name="ResponseMsg" element="ns18:MULTIDELETE_IOPK_RES" />
+  </message>
+  <message name="AuthorizeMjrnlTemplateFS">
+    <part xmlns:ns19="http://fcubs.ofss.com/service/FCUBSDEService" name="RequestMsg" element="ns19:AUTHORIZEMJRNLTEMPLATE_FSFS_REQ" />
+  </message>
+  <message name="AuthorizeMjrnlTemplateFSResponse">
+    <part xmlns:ns20="http://fcubs.ofss.com/service/FCUBSDEService" name="ResponseMsg" element="ns20:AUTHORIZEMJRNLTEMPLATE_FSFS_RES" />
+  </message>
+  <message name="MultiDeleteFS">
+    <part xmlns:ns21="http://fcubs.ofss.com/service/FCUBSDEService" name="RequestMsg" element="ns21:MULTIDELETE_FSFS_REQ" />
+  </message>
+  <message name="MultiDeleteFSResponse">
+    <part xmlns:ns22="http://fcubs.ofss.com/service/FCUBSDEService" name="ResponseMsg" element="ns22:MULTIDELETE_FSFS_RES" />
+  </message>
+  <message name="DeleteMjrnlbookIO">
+    <part xmlns:ns23="http://fcubs.ofss.com/service/FCUBSDEService" name="RequestMsg" element="ns23:DELETEMJRNLBOOK_IOPK_REQ" />
+  </message>
+  <message name="DeleteMjrnlbookIOResponse">
+    <part xmlns:ns24="http://fcubs.ofss.com/service/FCUBSDEService" name="ResponseMsg" element="ns24:DELETEMJRNLBOOK_IOPK_RES" />
+  </message>
+  <message name="DeleteSingleJrnlFS">
+    <part xmlns:ns25="http://fcubs.ofss.com/service/FCUBSDEService" name="RequestMsg" element="ns25:DELETESINGLEJRNL_FSFS_REQ" />
+  </message>
+  <message name="DeleteSingleJrnlFSResponse">
+    <part xmlns:ns26="http://fcubs.ofss.com/service/FCUBSDEService" name="ResponseMsg" element="ns26:DELETESINGLEJRNL_FSFS_RES" />
+  </message>
+  <message name="AuthorizeMjrnlTemplateIO">
+    <part xmlns:ns27="http://fcubs.ofss.com/service/FCUBSDEService" name="RequestMsg" element="ns27:AUTHORIZEMJRNLTEMPLATE_IOPK_REQ" />
+  </message>
+  <message name="AuthorizeMjrnlTemplateIOResponse">
+    <part xmlns:ns28="http://fcubs.ofss.com/service/FCUBSDEService" name="ResponseMsg" element="ns28:AUTHORIZEMJRNLTEMPLATE_IOPK_RES" />
+  </message>
+  <message name="AuthorizeMjrnlbookFS">
+    <part xmlns:ns29="http://fcubs.ofss.com/service/FCUBSDEService" name="RequestMsg" element="ns29:AUTHORIZEMJRNLBOOK_FSFS_REQ" />
+  </message>
+  <message name="AuthorizeMjrnlbookFSResponse">
+    <part xmlns:ns30="http://fcubs.ofss.com/service/FCUBSDEService" name="ResponseMsg" element="ns30:AUTHORIZEMJRNLBOOK_FSFS_RES" />
+  </message>
+  <message name="AuthorizeMjrnlbookIO">
+    <part xmlns:ns31="http://fcubs.ofss.com/service/FCUBSDEService" name="RequestMsg" element="ns31:AUTHORIZEMJRNLBOOK_IOPK_REQ" />
+  </message>
+  <message name="AuthorizeMjrnlbookIOResponse">
+    <part xmlns:ns32="http://fcubs.ofss.com/service/FCUBSDEService" name="ResponseMsg" element="ns32:AUTHORIZEMJRNLBOOK_IOPK_RES" />
+  </message>
+  <message name="MultiNewFS">
+    <part xmlns:ns33="http://fcubs.ofss.com/service/FCUBSDEService" name="RequestMsg" element="ns33:MULTINEW_FSFS_REQ" />
+  </message>
+  <message name="MultiNewFSResponse">
+    <part xmlns:ns34="http://fcubs.ofss.com/service/FCUBSDEService" name="ResponseMsg" element="ns34:MULTINEW_FSFS_RES" />
+  </message>
+  <message name="CreateMjrnlTemplateFS">
+    <part xmlns:ns35="http://fcubs.ofss.com/service/FCUBSDEService" name="RequestMsg" element="ns35:CREATEMJRNLTEMPLATE_FSFS_REQ" />
+  </message>
+  <message name="CreateMjrnlTemplateFSResponse">
+    <part xmlns:ns36="http://fcubs.ofss.com/service/FCUBSDEService" name="ResponseMsg" element="ns36:CREATEMJRNLTEMPLATE_FSFS_RES" />
+  </message>
+  <message name="CreateMjrnlTemplateIO">
+    <part xmlns:ns37="http://fcubs.ofss.com/service/FCUBSDEService" name="RequestMsg" element="ns37:CREATEMJRNLTEMPLATE_IOPK_REQ" />
+  </message>
+  <message name="CreateMjrnlTemplateIOResponse">
+    <part xmlns:ns38="http://fcubs.ofss.com/service/FCUBSDEService" name="ResponseMsg" element="ns38:CREATEMJRNLTEMPLATE_IOPK_RES" />
+  </message>
+  <message name="CreateMjrnlbookFS">
+    <part xmlns:ns39="http://fcubs.ofss.com/service/FCUBSDEService" name="RequestMsg" element="ns39:CREATEMJRNLBOOK_FSFS_REQ" />
+  </message>
+  <message name="CreateMjrnlbookFSResponse">
+    <part xmlns:ns40="http://fcubs.ofss.com/service/FCUBSDEService" name="ResponseMsg" element="ns40:CREATEMJRNLBOOK_FSFS_RES" />
+  </message>
+  <message name="CreateMjrnlbookIO">
+    <part xmlns:ns41="http://fcubs.ofss.com/service/FCUBSDEService" name="RequestMsg" element="ns41:CREATEMJRNLBOOK_IOPK_REQ" />
+  </message>
+  <message name="CreateMjrnlbookIOResponse">
+    <part xmlns:ns42="http://fcubs.ofss.com/service/FCUBSDEService" name="ResponseMsg" element="ns42:CREATEMJRNLBOOK_IOPK_RES" />
+  </message>
+  <message name="CreateSingleJrnlFS">
+    <part xmlns:ns43="http://fcubs.ofss.com/service/FCUBSDEService" name="RequestMsg" element="ns43:CREATESINGLEJRNL_FSFS_REQ" />
+  </message>
+  <message name="CreateSingleJrnlFSResponse">
+    <part xmlns:ns44="http://fcubs.ofss.com/service/FCUBSDEService" name="ResponseMsg" element="ns44:CREATESINGLEJRNL_FSFS_RES" />
+  </message>
+  <message name="CreateSingleJrnlIO">
+    <part xmlns:ns45="http://fcubs.ofss.com/service/FCUBSDEService" name="RequestMsg" element="ns45:CREATESINGLEJRNL_IOPK_REQ" />
+  </message>
+  <message name="CreateSingleJrnlIOResponse">
+    <part xmlns:ns46="http://fcubs.ofss.com/service/FCUBSDEService" name="ResponseMsg" element="ns46:CREATESINGLEJRNL_IOPK_RES" />
+  </message>
+  <message name="DeleteMjrnlTemplateFS">
+    <part xmlns:ns47="http://fcubs.ofss.com/service/FCUBSDEService" name="RequestMsg" element="ns47:DELETEMJRNLTEMPLATE_FSFS_REQ" />
+  </message>
+  <message name="DeleteMjrnlTemplateFSResponse">
+    <part xmlns:ns48="http://fcubs.ofss.com/service/FCUBSDEService" name="ResponseMsg" element="ns48:DELETEMJRNLTEMPLATE_FSFS_RES" />
+  </message>
+  <message name="DeleteMjrnlTemplateIO">
+    <part xmlns:ns49="http://fcubs.ofss.com/service/FCUBSDEService" name="RequestMsg" element="ns49:DELETEMJRNLTEMPLATE_IOPK_REQ" />
+  </message>
+  <message name="DeleteMjrnlTemplateIOResponse">
+    <part xmlns:ns50="http://fcubs.ofss.com/service/FCUBSDEService" name="ResponseMsg" element="ns50:DELETEMJRNLTEMPLATE_IOPK_RES" />
+  </message>
+  <message name="DeleteMjrnlbookFS">
+    <part xmlns:ns51="http://fcubs.ofss.com/service/FCUBSDEService" name="RequestMsg" element="ns51:DELETEMJRNLBOOK_FSFS_REQ" />
+  </message>
+  <message name="DeleteMjrnlbookFSResponse">
+    <part xmlns:ns52="http://fcubs.ofss.com/service/FCUBSDEService" name="ResponseMsg" element="ns52:DELETEMJRNLBOOK_FSFS_RES" />
+  </message>
+  <message name="DeleteSingleJrnlIO">
+    <part xmlns:ns53="http://fcubs.ofss.com/service/FCUBSDEService" name="RequestMsg" element="ns53:DELETESINGLEJRNL_IOPK_REQ" />
+  </message>
+  <message name="DeleteSingleJrnlIOResponse">
+    <part xmlns:ns54="http://fcubs.ofss.com/service/FCUBSDEService" name="ResponseMsg" element="ns54:DELETESINGLEJRNL_IOPK_RES" />
+  </message>
+  <message name="ModifyMjrnlTemplateFS">
+    <part xmlns:ns55="http://fcubs.ofss.com/service/FCUBSDEService" name="RequestMsg" element="ns55:MODIFYMJRNLTEMPLATE_FSFS_REQ" />
+  </message>
+  <message name="ModifyMjrnlTemplateFSResponse">
+    <part xmlns:ns56="http://fcubs.ofss.com/service/FCUBSDEService" name="ResponseMsg" element="ns56:MODIFYMJRNLTEMPLATE_FSFS_RES" />
+  </message>
+  <message name="ModifyMjrnlTemplateIO">
+    <part xmlns:ns57="http://fcubs.ofss.com/service/FCUBSDEService" name="RequestMsg" element="ns57:MODIFYMJRNLTEMPLATE_IOPK_REQ" />
+  </message>
+  <message name="ModifyMjrnlTemplateIOResponse">
+    <part xmlns:ns58="http://fcubs.ofss.com/service/FCUBSDEService" name="ResponseMsg" element="ns58:MODIFYMJRNLTEMPLATE_IOPK_RES" />
+  </message>
+  <message name="ModifyMjrnlbookFS">
+    <part xmlns:ns59="http://fcubs.ofss.com/service/FCUBSDEService" name="RequestMsg" element="ns59:MODIFYMJRNLBOOK_FSFS_REQ" />
+  </message>
+  <message name="ModifyMjrnlbookFSResponse">
+    <part xmlns:ns60="http://fcubs.ofss.com/service/FCUBSDEService" name="ResponseMsg" element="ns60:MODIFYMJRNLBOOK_FSFS_RES" />
+  </message>
+  <message name="ModifyMjrnlbookIO">
+    <part xmlns:ns61="http://fcubs.ofss.com/service/FCUBSDEService" name="RequestMsg" element="ns61:MODIFYMJRNLBOOK_IOPK_REQ" />
+  </message>
+  <message name="ModifyMjrnlbookIOResponse">
+    <part xmlns:ns62="http://fcubs.ofss.com/service/FCUBSDEService" name="ResponseMsg" element="ns62:MODIFYMJRNLBOOK_IOPK_RES" />
+  </message>
+  <message name="MultiAuthorizeFS">
+    <part xmlns:ns63="http://fcubs.ofss.com/service/FCUBSDEService" name="RequestMsg" element="ns63:MULTIAUTHORIZE_FSFS_REQ" />
+  </message>
+  <message name="MultiAuthorizeFSResponse">
+    <part xmlns:ns64="http://fcubs.ofss.com/service/FCUBSDEService" name="ResponseMsg" element="ns64:MULTIAUTHORIZE_FSFS_RES" />
+  </message>
+  <message name="MultiAuthorizeIO">
+    <part xmlns:ns65="http://fcubs.ofss.com/service/FCUBSDEService" name="RequestMsg" element="ns65:MULTIAUTHORIZE_IOPK_REQ" />
+  </message>
+  <message name="MultiAuthorizeIOResponse">
+    <part xmlns:ns66="http://fcubs.ofss.com/service/FCUBSDEService" name="ResponseMsg" element="ns66:MULTIAUTHORIZE_IOPK_RES" />
+  </message>
+  <message name="MultiNewIO">
+    <part xmlns:ns67="http://fcubs.ofss.com/service/FCUBSDEService" name="RequestMsg" element="ns67:MULTINEW_IOPK_REQ" />
+  </message>
+  <message name="MultiNewIOResponse">
+    <part xmlns:ns68="http://fcubs.ofss.com/service/FCUBSDEService" name="ResponseMsg" element="ns68:MULTINEW_IOPK_RES" />
+  </message>
+  <message name="QueryMjrnlTemplateIO">
+    <part xmlns:ns69="http://fcubs.ofss.com/service/FCUBSDEService" name="RequestMsg" element="ns69:QUERYMJRNLTEMPLATE_IOFS_REQ" />
+  </message>
+  <message name="QueryMjrnlTemplateIOResponse">
+    <part xmlns:ns70="http://fcubs.ofss.com/service/FCUBSDEService" name="ResponseMsg" element="ns70:QUERYMJRNLTEMPLATE_IOFS_RES" />
+  </message>
+  <message name="QueryMjrnlbookIO">
+    <part xmlns:ns71="http://fcubs.ofss.com/service/FCUBSDEService" name="RequestMsg" element="ns71:QUERYMJRNLBOOK_IOFS_REQ" />
+  </message>
+  <message name="QueryMjrnlbookIOResponse">
+    <part xmlns:ns72="http://fcubs.ofss.com/service/FCUBSDEService" name="ResponseMsg" element="ns72:QUERYMJRNLBOOK_IOFS_RES" />
+  </message>
+  <message name="QuerySingleJrnlIO">
+    <part xmlns:ns73="http://fcubs.ofss.com/service/FCUBSDEService" name="RequestMsg" element="ns73:QUERYSINGLEJRNL_IOFS_REQ" />
+  </message>
+  <message name="QuerySingleJrnlIOResponse">
+    <part xmlns:ns74="http://fcubs.ofss.com/service/FCUBSDEService" name="ResponseMsg" element="ns74:QUERYSINGLEJRNL_IOFS_RES" />
+  </message>
+  <message name="ReverseCommonReversalFS">
+    <part xmlns:ns75="http://fcubs.ofss.com/service/FCUBSDEService" name="RequestMsg" element="ns75:REVERSECOMMONREVERSAL_FSFS_REQ" />
+  </message>
+  <message name="ReverseCommonReversalFSResponse">
+    <part xmlns:ns76="http://fcubs.ofss.com/service/FCUBSDEService" name="ResponseMsg" element="ns76:REVERSECOMMONREVERSAL_FSFS_RES" />
+  </message>
+  <message name="ReverseCommonReversalIO">
+    <part xmlns:ns77="http://fcubs.ofss.com/service/FCUBSDEService" name="RequestMsg" element="ns77:REVERSECOMMONREVERSAL_IOPK_REQ" />
+  </message>
+  <message name="ReverseCommonReversalIOResponse">
+    <part xmlns:ns78="http://fcubs.ofss.com/service/FCUBSDEService" name="ResponseMsg" element="ns78:REVERSECOMMONREVERSAL_IOPK_RES" />
+  </message>
+  <message name="SingleAuthorizeFS">
+    <part xmlns:ns79="http://fcubs.ofss.com/service/FCUBSDEService" name="RequestMsg" element="ns79:SINGLEAUTHORIZE_FSFS_REQ" />
+  </message>
+  <message name="SingleAuthorizeFSResponse">
+    <part xmlns:ns80="http://fcubs.ofss.com/service/FCUBSDEService" name="ResponseMsg" element="ns80:SINGLEAUTHORIZE_FSFS_RES" />
+  </message>
+  <message name="SingleAuthorizeIO">
+    <part xmlns:ns81="http://fcubs.ofss.com/service/FCUBSDEService" name="RequestMsg" element="ns81:SINGLEAUTHORIZE_IOPK_REQ" />
+  </message>
+  <message name="SingleAuthorizeIOResponse">
+    <part xmlns:ns82="http://fcubs.ofss.com/service/FCUBSDEService" name="ResponseMsg" element="ns82:SINGLEAUTHORIZE_IOPK_RES" />
+  </message>
+  <message name="SingleDeleteFS">
+    <part xmlns:ns83="http://fcubs.ofss.com/service/FCUBSDEService" name="RequestMsg" element="ns83:SINGLEDELETE_FSFS_REQ" />
+  </message>
+  <message name="SingleDeleteFSResponse">
+    <part xmlns:ns84="http://fcubs.ofss.com/service/FCUBSDEService" name="ResponseMsg" element="ns84:SINGLEDELETE_FSFS_RES" />
+  </message>
+  <message name="SingleDeleteIO">
+    <part xmlns:ns85="http://fcubs.ofss.com/service/FCUBSDEService" name="RequestMsg" element="ns85:SINGLEDELETE_IOPK_REQ" />
+  </message>
+  <message name="SingleDeleteIOResponse">
+    <part xmlns:ns86="http://fcubs.ofss.com/service/FCUBSDEService" name="ResponseMsg" element="ns86:SINGLEDELETE_IOPK_RES" />
+  </message>
+  <message name="SingleNewFS">
+    <part xmlns:ns87="http://fcubs.ofss.com/service/FCUBSDEService" name="RequestMsg" element="ns87:SINGLENEW_FSFS_REQ" />
+  </message>
+  <message name="SingleNewFSResponse">
+    <part xmlns:ns88="http://fcubs.ofss.com/service/FCUBSDEService" name="ResponseMsg" element="ns88:SINGLENEW_FSFS_RES" />
+  </message>
+  <message name="SingleNewIO">
+    <part xmlns:ns89="http://fcubs.ofss.com/service/FCUBSDEService" name="RequestMsg" element="ns89:SINGLENEW_IOPK_REQ" />
+  </message>
+  <message name="SingleNewIOResponse">
+    <part xmlns:ns90="http://fcubs.ofss.com/service/FCUBSDEService" name="ResponseMsg" element="ns90:SINGLENEW_IOPK_RES" />
+  </message>
+  <portType name="FCUBSDEServiceSEI">
+    <operation name="AuthorizeSingleJrnlFS">
+      <input message="tns:AuthorizeSingleJrnlFS" />
+      <output message="tns:AuthorizeSingleJrnlFSResponse" />
+    </operation>
+    <operation name="AuthorizeSingleJrnlIO">
+      <input message="tns:AuthorizeSingleJrnlIO" />
+      <output message="tns:AuthorizeSingleJrnlIOResponse" />
+    </operation>
+    <operation name="BatchAuthorizeFS">
+      <input message="tns:BatchAuthorizeFS" />
+      <output message="tns:BatchAuthorizeFSResponse" />
+    </operation>
+    <operation name="BatchAuthorizeIO">
+      <input message="tns:BatchAuthorizeIO" />
+      <output message="tns:BatchAuthorizeIOResponse" />
+    </operation>
+    <operation name="BatchTotDeleteFS">
+      <input message="tns:BatchTotDeleteFS" />
+      <output message="tns:BatchTotDeleteFSResponse" />
+    </operation>
+    <operation name="BatchTotDeleteIO">
+      <input message="tns:BatchTotDeleteIO" />
+      <output message="tns:BatchTotDeleteIOResponse" />
+    </operation>
+    <operation name="CloseMjrnlTemplateFS">
+      <input message="tns:CloseMjrnlTemplateFS" />
+      <output message="tns:CloseMjrnlTemplateFSResponse" />
+    </operation>
+    <operation name="CloseMjrnlTemplateIO">
+      <input message="tns:CloseMjrnlTemplateIO" />
+      <output message="tns:CloseMjrnlTemplateIOResponse" />
+    </operation>
+    <operation name="MultiDeleteIO">
+      <input message="tns:MultiDeleteIO" />
+      <output message="tns:MultiDeleteIOResponse" />
+    </operation>
+    <operation name="AuthorizeMjrnlTemplateFS">
+      <input message="tns:AuthorizeMjrnlTemplateFS" />
+      <output message="tns:AuthorizeMjrnlTemplateFSResponse" />
+    </operation>
+    <operation name="MultiDeleteFS">
+      <input message="tns:MultiDeleteFS" />
+      <output message="tns:MultiDeleteFSResponse" />
+    </operation>
+    <operation name="DeleteMjrnlbookIO">
+      <input message="tns:DeleteMjrnlbookIO" />
+      <output message="tns:DeleteMjrnlbookIOResponse" />
+    </operation>
+    <operation name="DeleteSingleJrnlFS">
+      <input message="tns:DeleteSingleJrnlFS" />
+      <output message="tns:DeleteSingleJrnlFSResponse" />
+    </operation>
+    <operation name="AuthorizeMjrnlTemplateIO">
+      <input message="tns:AuthorizeMjrnlTemplateIO" />
+      <output message="tns:AuthorizeMjrnlTemplateIOResponse" />
+    </operation>
+    <operation name="AuthorizeMjrnlbookFS">
+      <input message="tns:AuthorizeMjrnlbookFS" />
+      <output message="tns:AuthorizeMjrnlbookFSResponse" />
+    </operation>
+    <operation name="AuthorizeMjrnlbookIO">
+      <input message="tns:AuthorizeMjrnlbookIO" />
+      <output message="tns:AuthorizeMjrnlbookIOResponse" />
+    </operation>
+    <operation name="MultiNewFS">
+      <input message="tns:MultiNewFS" />
+      <output message="tns:MultiNewFSResponse" />
+    </operation>
+    <operation name="CreateMjrnlTemplateFS">
+      <input message="tns:CreateMjrnlTemplateFS" />
+      <output message="tns:CreateMjrnlTemplateFSResponse" />
+    </operation>
+    <operation name="CreateMjrnlTemplateIO">
+      <input message="tns:CreateMjrnlTemplateIO" />
+      <output message="tns:CreateMjrnlTemplateIOResponse" />
+    </operation>
+    <operation name="CreateMjrnlbookFS">
+      <input message="tns:CreateMjrnlbookFS" />
+      <output message="tns:CreateMjrnlbookFSResponse" />
+    </operation>
+    <operation name="CreateMjrnlbookIO">
+      <input message="tns:CreateMjrnlbookIO" />
+      <output message="tns:CreateMjrnlbookIOResponse" />
+    </operation>
+    <operation name="CreateSingleJrnlFS">
+      <input message="tns:CreateSingleJrnlFS" />
+      <output message="tns:CreateSingleJrnlFSResponse" />
+    </operation>
+    <operation name="CreateSingleJrnlIO">
+      <input message="tns:CreateSingleJrnlIO" />
+      <output message="tns:CreateSingleJrnlIOResponse" />
+    </operation>
+    <operation name="DeleteMjrnlTemplateFS">
+      <input message="tns:DeleteMjrnlTemplateFS" />
+      <output message="tns:DeleteMjrnlTemplateFSResponse" />
+    </operation>
+    <operation name="DeleteMjrnlTemplateIO">
+      <input message="tns:DeleteMjrnlTemplateIO" />
+      <output message="tns:DeleteMjrnlTemplateIOResponse" />
+    </operation>
+    <operation name="DeleteMjrnlbookFS">
+      <input message="tns:DeleteMjrnlbookFS" />
+      <output message="tns:DeleteMjrnlbookFSResponse" />
+    </operation>
+    <operation name="DeleteSingleJrnlIO">
+      <input message="tns:DeleteSingleJrnlIO" />
+      <output message="tns:DeleteSingleJrnlIOResponse" />
+    </operation>
+    <operation name="ModifyMjrnlTemplateFS">
+      <input message="tns:ModifyMjrnlTemplateFS" />
+      <output message="tns:ModifyMjrnlTemplateFSResponse" />
+    </operation>
+    <operation name="ModifyMjrnlTemplateIO">
+      <input message="tns:ModifyMjrnlTemplateIO" />
+      <output message="tns:ModifyMjrnlTemplateIOResponse" />
+    </operation>
+    <operation name="ModifyMjrnlbookFS">
+      <input message="tns:ModifyMjrnlbookFS" />
+      <output message="tns:ModifyMjrnlbookFSResponse" />
+    </operation>
+    <operation name="ModifyMjrnlbookIO">
+      <input message="tns:ModifyMjrnlbookIO" />
+      <output message="tns:ModifyMjrnlbookIOResponse" />
+    </operation>
+    <operation name="MultiAuthorizeFS">
+      <input message="tns:MultiAuthorizeFS" />
+      <output message="tns:MultiAuthorizeFSResponse" />
+    </operation>
+    <operation name="MultiAuthorizeIO">
+      <input message="tns:MultiAuthorizeIO" />
+      <output message="tns:MultiAuthorizeIOResponse" />
+    </operation>
+    <operation name="MultiNewIO">
+      <input message="tns:MultiNewIO" />
+      <output message="tns:MultiNewIOResponse" />
+    </operation>
+    <operation name="QueryMjrnlTemplateIO">
+      <input message="tns:QueryMjrnlTemplateIO" />
+      <output message="tns:QueryMjrnlTemplateIOResponse" />
+    </operation>
+    <operation name="QueryMjrnlbookIO">
+      <input message="tns:QueryMjrnlbookIO" />
+      <output message="tns:QueryMjrnlbookIOResponse" />
+    </operation>
+    <operation name="QuerySingleJrnlIO">
+      <input message="tns:QuerySingleJrnlIO" />
+      <output message="tns:QuerySingleJrnlIOResponse" />
+    </operation>
+    <operation name="ReverseCommonReversalFS">
+      <input message="tns:ReverseCommonReversalFS" />
+      <output message="tns:ReverseCommonReversalFSResponse" />
+    </operation>
+    <operation name="ReverseCommonReversalIO">
+      <input message="tns:ReverseCommonReversalIO" />
+      <output message="tns:ReverseCommonReversalIOResponse" />
+    </operation>
+    <operation name="SingleAuthorizeFS">
+      <input message="tns:SingleAuthorizeFS" />
+      <output message="tns:SingleAuthorizeFSResponse" />
+    </operation>
+    <operation name="SingleAuthorizeIO">
+      <input message="tns:SingleAuthorizeIO" />
+      <output message="tns:SingleAuthorizeIOResponse" />
+    </operation>
+    <operation name="SingleDeleteFS">
+      <input message="tns:SingleDeleteFS" />
+      <output message="tns:SingleDeleteFSResponse" />
+    </operation>
+    <operation name="SingleDeleteIO">
+      <input message="tns:SingleDeleteIO" />
+      <output message="tns:SingleDeleteIOResponse" />
+    </operation>
+    <operation name="SingleNewFS">
+      <input message="tns:SingleNewFS" />
+      <output message="tns:SingleNewFSResponse" />
+    </operation>
+    <operation name="SingleNewIO">
+      <input message="tns:SingleNewIO" />
+      <output message="tns:SingleNewIOResponse" />
+    </operation>
+  </portType>
+  <binding name="FCUBSDEServiceSEIBinding" type="tns:FCUBSDEServiceSEI">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <operation name="AuthorizeSingleJrnlFS">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+    </operation>
+    <operation name="AuthorizeSingleJrnlIO">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+    </operation>
+    <operation name="BatchAuthorizeFS">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+    </operation>
+    <operation name="BatchAuthorizeIO">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+    </operation>
+    <operation name="BatchTotDeleteFS">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+    </operation>
+    <operation name="BatchTotDeleteIO">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+    </operation>
+    <operation name="CloseMjrnlTemplateFS">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+    </operation>
+    <operation name="CloseMjrnlTemplateIO">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+    </operation>
+    <operation name="MultiDeleteIO">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+    </operation>
+    <operation name="AuthorizeMjrnlTemplateFS">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+    </operation>
+    <operation name="MultiDeleteFS">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+    </operation>
+    <operation name="DeleteMjrnlbookIO">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+    </operation>
+    <operation name="DeleteSingleJrnlFS">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+    </operation>
+    <operation name="AuthorizeMjrnlTemplateIO">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+    </operation>
+    <operation name="AuthorizeMjrnlbookFS">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+    </operation>
+    <operation name="AuthorizeMjrnlbookIO">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+    </operation>
+    <operation name="MultiNewFS">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+    </operation>
+    <operation name="CreateMjrnlTemplateFS">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+    </operation>
+    <operation name="CreateMjrnlTemplateIO">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+    </operation>
+    <operation name="CreateMjrnlbookFS">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+    </operation>
+    <operation name="CreateMjrnlbookIO">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+    </operation>
+    <operation name="CreateSingleJrnlFS">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+    </operation>
+    <operation name="CreateSingleJrnlIO">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+    </operation>
+    <operation name="DeleteMjrnlTemplateFS">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+    </operation>
+    <operation name="DeleteMjrnlTemplateIO">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+    </operation>
+    <operation name="DeleteMjrnlbookFS">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+    </operation>
+    <operation name="DeleteSingleJrnlIO">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+    </operation>
+    <operation name="ModifyMjrnlTemplateFS">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+    </operation>
+    <operation name="ModifyMjrnlTemplateIO">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+    </operation>
+    <operation name="ModifyMjrnlbookFS">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+    </operation>
+    <operation name="ModifyMjrnlbookIO">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+    </operation>
+    <operation name="MultiAuthorizeFS">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+    </operation>
+    <operation name="MultiAuthorizeIO">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+    </operation>
+    <operation name="MultiNewIO">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+    </operation>
+    <operation name="QueryMjrnlTemplateIO">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+    </operation>
+    <operation name="QueryMjrnlbookIO">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+    </operation>
+    <operation name="QuerySingleJrnlIO">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+    </operation>
+    <operation name="ReverseCommonReversalFS">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+    </operation>
+    <operation name="ReverseCommonReversalIO">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+    </operation>
+    <operation name="SingleAuthorizeFS">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+    </operation>
+    <operation name="SingleAuthorizeIO">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+    </operation>
+    <operation name="SingleDeleteFS">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+    </operation>
+    <operation name="SingleDeleteIO">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+    </operation>
+    <operation name="SingleNewFS">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+    </operation>
+    <operation name="SingleNewIO">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+    </operation>
+  </binding>
+  <service name="FCUBSDEService">
+    <port name="FCUBSDEServiceSEI" binding="tns:FCUBSDEServiceSEIBinding">
+      <soap:address location="http://10.100.5.126:7003/FCUBSDEService/FCUBSDEService" />
+    </port>
+  </service>
+</definitions>
