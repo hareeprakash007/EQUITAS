@@ -36536,6 +36536,25 @@ namespace Recon_Configuration
 
         }
 
+        public void Write(string messgeText, string filePath)
+        {
+
+            using (StreamWriter w = File.AppendText(filePath))
+            {
+                try
+                {
+                    w.WriteLine("{0} {1} : {2} ", DateTime.Now.ToLongTimeString(), DateTime.Now.ToLongDateString(), messgeText);
+                    w.Flush();
+                    w.Close();
+                }
+                catch (Exception ex)
+                {
+                    ex.ToString();
+                }
+
+            }
+        }
+
     }
 
     public class RECON_CBS_POSTING_API : ActivityLog
@@ -36567,7 +36586,7 @@ namespace Recon_Configuration
                 return ex.Message.ToString();
             }
         }
-        public string GridCBSPostingAuthorizeAdd(string txnUniID, string valueDate, string debitCredit, string txnDate, string product, string refNum, string amountSource, string acNum1, string acNum2, string status, string Type)
+        public string GridCBSPostingAuthorizeAdd(string txnUniID, string valueDate, string debitCredit, string txnDate, string product, string refNum, string amountSource, string acNum1, string acNum2, string txnStatus, string remarks, string status, string Type)
         {
             string Qry = string.Empty;
             OracleDAL DAL = new OracleDAL(HttpContext.Current.Session);
@@ -36576,7 +36595,7 @@ namespace Recon_Configuration
                 string Msg = string.Empty;
                 if (Type == "Insert")
                 {
-                    Query = "INSERT INTO RECON_CBS_POSTING_AUTHORIZE (TXN_UNIQUE_ID,VALUEDATE,DEBITCREDIT,TXN_DATE,PRODUCT, REFNUM, AMOUNT_SOURCE, AC_NUM1, AC_NUM2, STATUS, FIN_ID)VALUES('" + txnUniID + "','" + valueDate + "','" + debitCredit + "','" + txnDate + "','" + product + "','" + refNum + "','" + amountSource + "','" + acNum1 + "' ,'" + acNum2 + "','" + status + "', 'F2')";
+                    Query = "INSERT INTO RECON_CBS_POSTING_AUTHORIZE (TXN_UNIQUE_ID,VALUEDATE,DEBITCREDIT,TXN_DATE,PRODUCT, REFNUM, AMOUNT_SOURCE, AC_NUM1, AC_NUM2, STATUS, FIN_ID, TXN_STATUS, REMARKS)VALUES('" + txnUniID + "','" + valueDate + "','" + debitCredit + "','" + txnDate + "','" + product + "','" + refNum + "','" + amountSource + "','" + acNum1 + "' ,'" + acNum2 + "','" + status + "', 'F2','" + txnStatus + "','" + remarks + "')";
                     DAL.ExecuteDML(Query, CommandType.Text);
                     Msg = "CBS POSTING INSERTED AND TO BE AUTHORIZE...!";
 
@@ -36848,6 +36867,128 @@ namespace Recon_Configuration
 
         }
 
+
+        public DataTable gridPopulateFileGenMaker(GridView grv, string Finid, string AcqIss_Flag, string ValDate, string Txndate, string Refnum, string AccountNo, string ProductType, string DebitGL, string IFSC_Code, string CreditGL)
+        {
+            DataTable dt = new DataTable();
+            try
+            {
+                //DateTime date = DateTime.ParseExact(Txndate, "dd-MMM-yy", CultureInfo.InvariantCulture);
+                //string formattedDate = date.ToString("yyyyMMdd");
+                HttpContext.Current.Session["AcqIss_Flag"] = AcqIss_Flag;
+                HttpContext.Current.Session["ValueDate"] = ValDate;
+                HttpContext.Current.Session["Txndate"] = Txndate;
+                HttpContext.Current.Session["Refnum"] = Refnum;
+                HttpContext.Current.Session["AccountNo"] = AccountNo;
+                HttpContext.Current.Session["ProductType"] = ProductType;
+                HttpContext.Current.Session["DebitGL"] = DebitGL;
+                HttpContext.Current.Session["CreditGL"] = CreditGL;
+                HttpContext.Current.Session["IFSC_Code"] = IFSC_Code;
+                string msg = "";
+                //DataTable dt = new DataTable();
+                if (HttpContext.Current.Session["General_DB"].ToString() == "1")
+                {
+                    Write("Financial_Id" + Finid);
+                    OracleDAL DAL = new OracleDAL(HttpContext.Current.Session);
+                    OracleParameter[] param = new OracleParameter[11];
+                    param[0] = new OracleParameter("Financial_Id", Finid);
+                    param[1] = new OracleParameter("AcqIss_Flag", AcqIss_Flag);
+                    param[2] = new OracleParameter("ValueDate", ValDate);
+                    param[3] = new OracleParameter("Txndate", Txndate);
+                    param[4] = new OracleParameter("Refnum", Refnum);
+                    param[5] = new OracleParameter("Account_No", AccountNo);
+                    param[6] = new OracleParameter("Product_Type", ProductType);
+                    param[7] = new OracleParameter("DebitGL", DebitGL);
+                    param[8] = new OracleParameter("IFSC_Code", IFSC_Code);
+                    param[9] = new OracleParameter("CreditGL", CreditGL);
+                    param[10] = new OracleParameter("SearchResult", OracleType.Cursor, 7000);
+                    param[10].Size = 255;
+                    param[10].Direction = ParameterDirection.Output;
+                    DAL.ReturnDataTable("Proc_Liability_FileGeneration_Search_Maker", CommandType.StoredProcedure, dt, param);
+                    if (dt.Rows.Count > 0)
+                    {
+                        HttpContext.Current.Session["dt"] = dt;
+                        grv.DataSource = dt;
+                        grv.DataBind();
+                    }
+                    else
+                    {
+                        HttpContext.Current.Session["dt"] = dt;
+                        grv.DataSource = dt;
+                        grv.DataBind();
+                    }
+
+
+                }
+                else
+                {
+
+                }
+
+            }
+
+
+            catch (Exception ex)
+            {
+                ex.Message.ToString();
+            }
+            return dt;
+
+        }
+
+        public void datatableUpdate(DataTable dtExcel, string filename)
+        {
+
+            try
+            {
+                if (HttpContext.Current.Session["General_DB"].ToString().Trim() == "1")
+                {
+                    foreach (DataRow row in dtExcel.Rows)
+                    {
+                        string txnID = row["TXN_UNI_ID"].ToString().Trim(); // Get TXN_UNIQUE_ID
+                        string status = row["STATUS"].ToString().Trim(); // Get Status from Excel
+                        string Remarks = row["REMARKS"].ToString().Trim();
+
+                        // Ensure both values are available before updating
+                        if (!string.IsNullOrEmpty(txnID) && !string.IsNullOrEmpty(status))
+                        {
+                            OracleDAL DAL = new OracleDAL(HttpContext.Current.Session);
+                            string Query;
+                            Query = "UPDATE RECON_ATM_DATA_F2 SET RESERVE_19='" + status + "',RESERVE_20='" + Remarks + "' WHERE TXN_UNIQUE_ID='" + txnID + "'";
+                            DAL.ExecuteDML(Query, CommandType.Text);
+                        }
+                    }
+
+                }
+
+            }
+
+            catch (Exception ex)
+            {
+
+                Write("Exception in TEMP_MANUAL_UPLOAD : " + ex.Message.ToString());
+
+            }
+        }
+
+        public void Write(string messgeText, string filePath)
+        {
+
+            using (StreamWriter w = File.AppendText(filePath))
+            {
+                try
+                {
+                    w.WriteLine("{0} {1} : {2} ", DateTime.Now.ToLongTimeString(), DateTime.Now.ToLongDateString(), messgeText);
+                    w.Flush();
+                    w.Close();
+                }
+                catch (Exception ex)
+                {
+                    ex.ToString();
+                }
+
+            }
+        }
     }
 
 
