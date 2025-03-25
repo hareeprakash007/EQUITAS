@@ -36699,39 +36699,33 @@ namespace Recon_Configuration
         }
 
 
-        public DataTable AuthorizedTxns(GridView grv, string Finid_Chec, string AcqIss_Flag_Chec, string Txndate_Chec, string Refnum_Chec, string AccountNo_Chec, string ProductType_Chec, string DebitGL_Chec, string IFSC_Code_Chec, string CreditGL_Chec)
+        public DataTable AuthorizedTxns(GridView grv, string Finid_Chec, string AcqIss_Flag_Chec, string Txndate_Chec, string AccountNo_Chec, string ProductType_Chec, string EntryType2)
         {
             DataTable dt = new DataTable();
             try
             {
 
-                HttpContext.Current.Session["AcqIss_Flag_Chec"] = AcqIss_Flag_Chec;
-                HttpContext.Current.Session["Txndate_Chec"] = Txndate_Chec;
-                HttpContext.Current.Session["Refnum_Chec"] = Refnum_Chec;
-                HttpContext.Current.Session["AccountNo_Chec"] = AccountNo_Chec;
-                HttpContext.Current.Session["ProductType_Chec"] = ProductType_Chec;
-                HttpContext.Current.Session["DebitGL_Chec"] = DebitGL_Chec;
-                HttpContext.Current.Session["CreditGL_Chec"] = CreditGL_Chec;
-                HttpContext.Current.Session["IFSC_Code_Chec"] = IFSC_Code_Chec;
+                HttpContext.Current.Session["AcqIss_Flag_Chec1"] = AcqIss_Flag_Chec;
+                HttpContext.Current.Session["Txndate_Chec1"] = Txndate_Chec;
+                HttpContext.Current.Session["AccountNo_Chec1"] = AccountNo_Chec;
+                HttpContext.Current.Session["ProductType_Chec1"] = ProductType_Chec;
+                HttpContext.Current.Session["EntryType2_Chec1"] = EntryType2;
                 string msg = "";
                 //DataTable dt = new DataTable();
                 if (HttpContext.Current.Session["General_DB"].ToString() == "1")
                 {
                     Write("Financial_Id" + Finid_Chec);
                     OracleDAL DAL = new OracleDAL(HttpContext.Current.Session);
-                    OracleParameter[] param = new OracleParameter[10];
+                    OracleParameter[] param = new OracleParameter[7];
                     param[0] = new OracleParameter("Financial_Id", Finid_Chec);
                     param[1] = new OracleParameter("AcqIss_Flag", AcqIss_Flag_Chec);
                     param[2] = new OracleParameter("Txndate", Txndate_Chec);
-                    param[3] = new OracleParameter("Refnum", Refnum_Chec);
-                    param[4] = new OracleParameter("Account_No", AccountNo_Chec);
-                    param[5] = new OracleParameter("Product_Type", ProductType_Chec);
-                    param[6] = new OracleParameter("DebitGL", DebitGL_Chec);
-                    param[7] = new OracleParameter("IFSC_Code", IFSC_Code_Chec);
-                    param[8] = new OracleParameter("CreditGL", CreditGL_Chec);
-                    param[9] = new OracleParameter("SearchResult", OracleType.Cursor, 7000);
-                    param[9].Size = 255;
-                    param[9].Direction = ParameterDirection.Output;
+                    param[3] = new OracleParameter("Account_No", AccountNo_Chec);
+                    param[4] = new OracleParameter("Product_Type", ProductType_Chec);
+                    param[5] = new OracleParameter("Entry_Type", EntryType2);
+                    param[6] = new OracleParameter("SearchResult", OracleType.Cursor, 7000);
+                    param[6].Size = 255;
+                    param[6].Direction = ParameterDirection.Output;
                     DAL.ReturnDataTable("Proc_Liability_FileGeneration_Search_Checker_Authorized", CommandType.StoredProcedure, dt, param);
                     if (dt.Rows.Count > 0)
                     {
@@ -36767,15 +36761,58 @@ namespace Recon_Configuration
                 OracleDAL DAL = new OracleDAL(HttpContext.Current.Session);
                 DataTable dt = new DataTable();
                 if (HttpContext.Current.Session["PFinId"].ToString() == "")
-                    Query = "SELECT GL_ACC,REMARKS FROM RECON_CONFIG_BRS_ACCOUNT WHERE RECON_TYPE='" + ProductType + "'";
+                    Query = "SELECT GL_ACC FROM RECON_CONFIG_BRS_ACCOUNT WHERE RECON_TYPE='" + ProductType + "'";
                 else
-                    Query = "SELECT GL_ACC,REMARKS FROM RECON_CONFIG_BRS_ACCOUNT WHERE RECON_TYPE='" + ProductType + "'";
+                    Query = "SELECT GL_ACC FROM RECON_CONFIG_BRS_ACCOUNT WHERE RECON_TYPE='" + ProductType + "'";
                 DAL.ReturnDataTable(Query, CommandType.Text, dt);
                 ddl.DataSource = dt;
                 ddl.DataTextField = "GL_ACC";
                 ddl.DataValueField = "GL_ACC";
                 ddl.DataBind();
+                ddl.Items.Insert(0, new ListItem("--Select--", ""));
+                BindTooltip(ddl, PageName);
+            }
+            else if (HttpContext.Current.Session["General_DB"].ToString() == "2")
+            {
+                Write(PageName + ":- BindEntity() in Dropdownlist Start...");
+                ddl.Items.Clear();
+                SqlDAL DAL = new SqlDAL(HttpContext.Current.Session);
+                DataTable dt = new DataTable();
+                if (HttpContext.Current.Session["PFinId"].ToString() == "")
+
+                    Query = "SELECT GL_ACC,REMARKS FROM RECON_CONFIG_BRS_ACCOUNT WHERE RECON_TYPE='" + ProductType + "'";
+                else
+                    Query = "SELECT GL_ACC,REMARKS FROM RECON_CONFIG_BRS_ACCOUNT WHERE RECON_TYPE='" + ProductType + "'";
+                Write(PageName + "Calling BindCycle():Query[" + Query + "]");
+                DAL.ReturnDataTable(Query, CommandType.Text, dt);
+                ddl.DataSource = dt;
+                ddl.DataTextField = "REMARKS";
+                ddl.DataValueField = "GL_ACC";
+                ddl.DataBind();
                 ddl.Items.Insert(0, new ListItem("--Select--", "0"));
+                BindTooltip(ddl, PageName);
+                Write(PageName + ":- BindDebitGL() in Dropdownlist Completed...");
+            }
+        }
+
+        public void BindCreditGL(DropDownList ddl, string FinID, string PageName, string ProductType)
+        {
+            string Query = "";
+            if (HttpContext.Current.Session["General_DB"].ToString() == "1")
+            {
+                ddl.Items.Clear();
+                OracleDAL DAL = new OracleDAL(HttpContext.Current.Session);
+                DataTable dt = new DataTable();
+                if (HttpContext.Current.Session["PFinId"].ToString() == "")
+                    Query = "SELECT GL_ACC FROM RECON_CONFIG_BRS_ACCOUNT WHERE RECON_TYPE='" + ProductType + "'";
+                else
+                    Query = "SELECT GL_ACC FROM RECON_CONFIG_BRS_ACCOUNT WHERE RECON_TYPE='" + ProductType + "'";
+                DAL.ReturnDataTable(Query, CommandType.Text, dt);
+                ddl.DataSource = dt;
+                ddl.DataTextField = "GL_ACC";
+                ddl.DataValueField = "GL_ACC";
+                ddl.DataBind();
+                ddl.Items.Insert(0, new ListItem("--Select--", ""));
                 BindTooltip(ddl, PageName);
             }
             else if (HttpContext.Current.Session["General_DB"].ToString() == "2")
@@ -36935,7 +36972,239 @@ namespace Recon_Configuration
             return dt;
 
         }
+        private static object GetValueOrDefault(object value, string defaultValue = "NULL")
+        {
+            return value == DBNull.Value ? defaultValue : value;
+        }
+        public DataTable gridPopulateFileGenMakerNew(GridView grv, string Finid, string AcqIss_Flag, string ValDate, string Txndate, string Refnum, string AccountNo, string ProductType, string DebitGL, string IFSC_Code, string Type, string CreditGL, string TransactionStatus)
+        {
+            DataTable dt = new DataTable();
+            try
+            {
+                //DateTime date = DateTime.ParseExact(Txndate, "dd-MMM-yy", CultureInfo.InvariantCulture);
+                //string formattedDate = date.ToString("yyyyMMdd");
+                HttpContext.Current.Session["AcqIss_Flag"] = AcqIss_Flag;
+                HttpContext.Current.Session["ValueDate"] = ValDate;
+                HttpContext.Current.Session["Txndate"] = Txndate;
+                HttpContext.Current.Session["Refnum"] = Refnum;
+                HttpContext.Current.Session["AccountNo"] = AccountNo;
+                HttpContext.Current.Session["ProductType"] = ProductType;
+                HttpContext.Current.Session["Type"] = Type;
+                HttpContext.Current.Session["DebitGL"] = DebitGL;
+                HttpContext.Current.Session["CreditGL"] = CreditGL;
+                HttpContext.Current.Session["IFSC_Code"] = IFSC_Code;
+                HttpContext.Current.Session["Transaction_Status"] = TransactionStatus;
+                string msg = "";
+                //DataTable dt = new DataTable();
+                if (HttpContext.Current.Session["General_DB"].ToString() == "1")
+                {
+                    Write("Financial_Id" + Finid);
+                    OracleDAL DAL = new OracleDAL(HttpContext.Current.Session);
+                    OracleParameter[] param = new OracleParameter[3];
+                    param[0] = new OracleParameter("P_SettlementDate", Txndate);
+                    param[1] = new OracleParameter("P_TYPE", Type);
+                    //param[2] = new OracleParameter("P_TransactionStatus", TransactionStatus);
+                    //param[3] = new OracleParameter("P_ProductType", ProductType);
+                    param[2] = new OracleParameter("P_DETAILSOUT", OracleType.Cursor, 7000);
+                    param[2].Size = 255;
+                    param[2].Direction = ParameterDirection.Output;
+                    //param[0] = new OracleParameter("Financial_Id", Finid);
+                    //param[1] = new OracleParameter("AcqIss_Flag", AcqIss_Flag);
+                    //param[2] = new OracleParameter("ValueDate", ValDate);
+                    //param[3] = new OracleParameter("Txndate", Txndate);
+                    //param[4] = new OracleParameter("Refnum", Refnum);
+                    //param[5] = new OracleParameter("Account_No", AccountNo);
+                    //param[6] = new OracleParameter("Product_Type", ProductType);
+                    //param[7] = new OracleParameter("DebitGL", DebitGL);
+                    //param[8] = new OracleParameter("IFSC_Code", IFSC_Code);
+                    //param[9] = new OracleParameter("CreditGL", CreditGL);
+                    //param[10] = new OracleParameter("SearchResult", OracleType.Cursor, 7000);
+                    //param[10].Size = 255;
+                    //param[10].Direction = ParameterDirection.Output;
+                    DAL.ReturnDataTable("proc_rpt_cbs_posting_transactions", CommandType.StoredProcedure, dt, param);
 
+                    if (dt.Rows.Count > 0)
+                    {
+                        HttpContext.Current.Session["dt"] = dt;
+                        grv.DataSource = dt;
+                        grv.DataBind();
+                    }
+                    else
+                    {
+                        HttpContext.Current.Session["dt"] = dt;
+                        grv.DataSource = dt;
+                        grv.DataBind();
+                    }
+
+
+                }
+                else
+                {
+
+                }
+
+            }
+
+
+            catch (Exception ex)
+            {
+                ex.Message.ToString();
+            }
+            return dt;
+
+        }
+
+        public DataTable gridPopulateTxnStatus(GridView grv, string Finid, string AcqIss_Flag, string ValDate, string Txndate, string Refnum, string AccountNo, string ProductType, string DebitGL, string IFSC_Code, string Type, string CreditGL, string TransactionStatus)
+        {
+            DataTable dt = new DataTable();
+            try
+            {
+
+                string msg = "";
+                if (HttpContext.Current.Session["General_DB"].ToString() == "1")
+                {
+                    Write("Financial_Id" + Finid);
+                    OracleDAL DAL = new OracleDAL(HttpContext.Current.Session);
+                    OracleParameter[] param = new OracleParameter[8];
+                    param[0] = new OracleParameter("Financial_Id", Finid);
+                    param[1] = new OracleParameter("AcqIss_Flag", AcqIss_Flag);
+                    param[2] = new OracleParameter("Txndate", Txndate);
+                    param[3] = new OracleParameter("Account_No", AccountNo);
+                    param[4] = new OracleParameter("Product_Type", ProductType);
+                    param[5] = new OracleParameter("Entry_Type", Type);
+                    param[6] = new OracleParameter("Transaction_Status", TransactionStatus);
+                    param[7] = new OracleParameter("SearchResult", OracleType.Cursor, 7000);
+                    param[7].Size = 255;
+                    param[7].Direction = ParameterDirection.Output;
+                    DAL.ReturnDataTable("Proc_Liability_FileGeneration_Search_Checker_Authorized", CommandType.StoredProcedure, dt, param);
+                    if (dt.Rows.Count > 0)
+                    {
+                        HttpContext.Current.Session["dt"] = dt;
+                        grv.DataSource = dt;
+                        grv.DataBind();
+                    }
+                    else
+                    {
+                        HttpContext.Current.Session["dt"] = dt;
+                        grv.DataSource = dt;
+                        grv.DataBind();
+                    }
+
+
+                }
+                else
+                {
+
+                }
+
+            }
+
+
+            catch (Exception ex)
+            {
+                ex.Message.ToString();
+            }
+            return dt;
+
+        }
+
+
+        public string GridCBSPostingAuthorizeAdd_New(string Product, string TxnUniqueID, string TxnDesc, string TxnIdentifier, string AccNO, string TxnStatus, string Acc_Iss, string Deb_Cre, string TxnDate, string SettledDate, string TxnAmount, string SfmsBNO, string Debit_GL, string Credit_GL, string Posting_Status, string Type, string Status, string Remarks, string TxnDetailsType, string ChckrRemarks, string CbsPostingUniqueID)
+        {
+            string Qry = string.Empty;
+            string Msg = string.Empty;
+            OracleDAL DAL = new OracleDAL(HttpContext.Current.Session);
+            try
+            {
+
+                if (Type == "Insert")
+                {
+                    Query = "INSERT INTO RECON_CBSPOSTING_AUTHORIZE (DEBIT_CREDIT, PRODUCT_NAME,TXN_UNIQUE_ID,TXN_DESC,TXN_IDENTIFIER,ACC_NO1,TXN_STATUS,ACC_ISS,TXN_DATE,SETTLED_DATE,TXN_AMOUNT,SFMS_BATCH_NO,DEBIT_GL,CREDIT_GL,POSTING_STATUS,FIN_ID,STATUS,REMARKS,TXN_DETAILS_TYPE,CBS_POSTING_TXN_UNIQUE_ID) VALUES ('" + Deb_Cre + "','" + Product + "', '" + TxnUniqueID + "','" + TxnDesc + "','" + TxnIdentifier + "','" + AccNO + "','" + TxnStatus + "','" + Acc_Iss + "','" + TxnDate + "','" + SettledDate + "' ,'" + TxnAmount + "','" + SfmsBNO + "','" + Debit_GL + "','" + Credit_GL + "','" + Posting_Status + "', 'F2','" + Status + "','" + Remarks + "','" + TxnDetailsType + "','" + CbsPostingUniqueID + "')";
+                    DAL.ExecuteDML(Query, CommandType.Text);
+                    Msg = "CBS POSTING INSERTED AND TO BE AUTHORIZE...!";
+                    string UpdateQry = "update RECON_NEFTSUM_PENDING_F2 set CURRENCY_CODE_2 = '1' where DEVICE_TYPE='" + Product + "' AND TXN_UNIQUE_ID = '" + TxnUniqueID + "'";
+                    DAL.ExecuteDML(UpdateQry, CommandType.Text);
+                    string UpdQry = "update RECON_NEFTSUM_MATCHED_F2 set CURRENCY_CODE_2 = '1' where DEVICE_TYPE='" + Product + "' AND TXN_UNIQUE_ID = '" + TxnUniqueID + "'";
+                    DAL.ExecuteDML(UpdQry, CommandType.Text);
+                    //string UpdateQuery = "update RECON_MEMBER_PENDING_F2 set CURRENCY_CODE_2 = '1' where DEVICE_TYPE='" + Product + "' AND TXN_UNIQUE_ID = '" + TxnUniqueID + "'";
+                    //DAL.ExecuteDML(UpdateQuery, CommandType.Text);
+                    //string UpdateQuery2 = "update RECON_ATM_PENDING_F2 set CURRENCY_CODE_2 = '1' where DEVICE_TYPE='" + Product + "' AND  TXN_UNIQUE_ID = '" + TxnUniqueID + "'";
+                    //DAL.ExecuteDML(UpdateQuery2, CommandType.Text);
+
+                    if (TxnDesc == "EOD" || TxnDesc == "SOD")
+                    {
+                        string UpdateQuery3 = "update RECON_NEFTRBI_MATCHED_F2 set INSOP_REVERSAL_CODE = '1' where DEVICE_TYPE='" + Product + "' AND TXN_UNIQUE_ID = '" + TxnUniqueID + "'";
+                        DAL.ExecuteDML(UpdateQuery3, CommandType.Text);
+                        string UpdateQuery4 = "update RECON_NEFTRBI_PENDING_F2 set INSOP_REVERSAL_CODE = '1' where DEVICE_TYPE='" + Product + "' AND TXN_UNIQUE_ID = '" + TxnUniqueID + "'";
+                        DAL.ExecuteDML(UpdateQuery4, CommandType.Text);
+                    }
+                }
+                else if (Type == "Update")
+                {
+                    Query = "UPDATE  RECON_CBSPOSTING_AUTHORIZE SET POSTING_STATUS = '" + Posting_Status + "'  WHERE PRODUCT_NAME = '" + Product + "' AND TXN_UNIQUE_ID = '" + TxnUniqueID + "'";
+                    DAL.ExecuteDML(Query, CommandType.Text);
+                    Msg = "CBS POSTING TXN AUTHORIZED...!";
+                }
+                else if (Type == "Delete")
+                {
+                    if (TxnDesc == "CA DIFF")
+                    {
+                        Query = "DELETE FROM RECON_CBSPOSTING_AUTHORIZE WHERE TXN_UNIQUE_ID = '" + TxnUniqueID + "'";
+                    }
+                    else
+                    {
+                        Query = "DELETE FROM RECON_CBSPOSTING_AUTHORIZE WHERE TXN_UNIQUE_ID = '" + TxnUniqueID + "'";
+                        DAL.ExecuteDML(Query, CommandType.Text);
+                        Msg = "CBS POSTING DE AUTHORIZED SUCCESSFULLY...!";
+                        string UpdateQry = "update RECON_NEFTSUM_PENDING_F2 set CURRENCY_CODE_2 = '' where DEVICE_TYPE='" + Product + "' AND TXN_UNIQUE_ID = '" + TxnUniqueID + "'";
+                        DAL.ExecuteDML(UpdateQry, CommandType.Text);
+                        string UpdQry = "update RECON_NEFTSUM_MATCHED_F2 set CURRENCY_CODE_2 = '' where DEVICE_TYPE='" + Product + "' AND TXN_UNIQUE_ID = '" + TxnUniqueID + "'";
+                        DAL.ExecuteDML(UpdQry, CommandType.Text);
+                        //string UpdateQuery = "update RECON_MEMBER_PENDING_F2 set CURRENCY_CODE_2 = '' where DEVICE_TYPE='" + Product + "' AND TXN_UNIQUE_ID = '" + TxnUniqueID + "'";
+                        //DAL.ExecuteDML(UpdateQuery, CommandType.Text);
+                        //string UpdateQuery2 = "update RECON_ATM_PENDING_F2 set CURRENCY_CODE_2 = '' where DEVICE_TYPE='" + Product + "' AND TXN_UNIQUE_ID = '" + TxnUniqueID + "'";
+                        //DAL.ExecuteDML(UpdateQuery2, CommandType.Text);
+                        //string UpdateQuery5 = "update RECON_MEMBER_DATA_F2 set RESERVE_16 = '" + ChckrRemarks + "' where TXN_UNIQUE_ID = '" + TxnUniqueID + "'";
+                        //DAL.ExecuteDML(UpdateQuery2, CommandType.Text);
+                        //string UpdateQuery6 = "update RECON_ATM_DATA_F2 set RESERVE_16 = '" + ChckrRemarks + "' where TXN_UNIQUE_ID = '" + TxnUniqueID + "'";
+                        //DAL.ExecuteDML(UpdateQuery2, CommandType.Text);
+                        //Query = "UPDATE RECON_ATM_DATA_F2 SET RESERVE_19='' WHERE TXN_UNIQUE_ID='" + TxnUniqueID + "'";
+                        //DAL.ExecuteDML(Query, CommandType.Text);
+                        //Query = "UPDATE RECON_MEMBER_DATA_F2 SET RESERVE_19='' WHERE TXN_UNIQUE_ID='" + TxnUniqueID + "'";
+                        //DAL.ExecuteDML(Query, CommandType.Text);
+                        //Query = "UPDATE RECON_NEFTRBI_DATA_F2 SET RESERVE_19='' WHERE TXN_UNIQUE_ID='" + TxnUniqueID + "'";
+                        //DAL.ExecuteDML(Query, CommandType.Text);
+                        if (TxnDesc == "EOD" || TxnDesc == "SOD")
+                        {
+                            string UpdateQuery3 = "update RECON_NEFTRBI_MATCHED_F2 set INSOP_REVERSAL_CODE = '' where DEVICE_TYPE='" + Product + "' AND TXN_UNIQUE_ID = '" + TxnUniqueID + "'";
+                            DAL.ExecuteDML(UpdateQuery3, CommandType.Text);
+                            string UpdateQuery4 = "update RECON_NEFTRBI_PENDING_F2 set INSOP_REVERSAL_CODE = '' where DEVICE_TYPE='" + Product + "' AND TXN_UNIQUE_ID = '" + TxnUniqueID + "'";
+                            DAL.ExecuteDML(UpdateQuery4, CommandType.Text);
+
+                            //string UpdateQuery7 = "update RECON_NEFTRBI_DATA_F2 set RESERVE_16 = '" + ChckrRemarks + "' where TXN_UNIQUE_ID = '" + TxnUniqueID + "'";
+                            //DAL.ExecuteDML(UpdateQuery7, CommandType.Text);
+
+                        }
+                        Msg = "CBS POSTING TXN DE_AUTHORIZED...!";
+                    }
+
+                }
+            }
+            catch (Exception ex)
+            {
+                DAL.RollbackTransaction();
+                return ex.Message.ToString();
+            }
+            return Msg;
+        }
+        public void InsertBatchNumberGefu(string BatchNumber, string TxnUniqueID)
+        {
+            string Qry = string.Empty;
+            string Msg = string.Empty;
+            OracleDAL DAL = new OracleDAL(HttpContext.Current.Session);
+            Qry = "UPDATE  RECON_CBSPOSTING_AUTHORIZE SET GEFU_BATCH_ID = '" + BatchNumber + "'  WHERE TXN_UNIQUE_ID = '" + TxnUniqueID + "'";
+            DAL.ExecuteDML(Qry, CommandType.Text);
+        }
         public void datatableUpdate(DataTable dtExcel, string filename)
         {
 
@@ -36949,12 +37218,18 @@ namespace Recon_Configuration
                         string status = row["STATUS"].ToString().Trim(); // Get Status from Excel
                         string Remarks = row["REMARKS"].ToString().Trim();
 
-                        // Ensure both values are available before updating
+                        // Ensure both values are available before updating   RECON_NEFTRBI_DATA_F2
                         if (!string.IsNullOrEmpty(txnID) && !string.IsNullOrEmpty(status))
                         {
                             OracleDAL DAL = new OracleDAL(HttpContext.Current.Session);
                             string Query;
                             Query = "UPDATE RECON_ATM_DATA_F2 SET RESERVE_19='" + status + "',RESERVE_20='" + Remarks + "' WHERE TXN_UNIQUE_ID='" + txnID + "'";
+                            DAL.ExecuteDML(Query, CommandType.Text);
+                            Query = "UPDATE RECON_MEMBER_DATA_F2 SET RESERVE_15='" + status + "',RESERVE_20='" + Remarks + "' WHERE TXN_UNIQUE_ID='" + txnID + "'";
+                            DAL.ExecuteDML(Query, CommandType.Text);
+                            Query = "UPDATE RECON_NEFTRBI_DATA_F2 SET RESERVE_19='" + status + "',RESERVE_20='" + Remarks + "' WHERE TXN_UNIQUE_ID='" + txnID + "'";
+                            DAL.ExecuteDML(Query, CommandType.Text);
+                            Query = "UPDATE RECON_NEFTSUM_DATA_F2 SET RESERVE_19='" + status + "',RESERVE_20='" + Remarks + "' WHERE TXN_UNIQUE_ID='" + txnID + "'";
                             DAL.ExecuteDML(Query, CommandType.Text);
                         }
                     }
@@ -36988,6 +37263,103 @@ namespace Recon_Configuration
                 }
 
             }
+        }
+
+        public DataTable ToBeAuthorizedTxn(GridView grv, string Finid, string Txndate, string AccountNo, string ProductType, string AcqIs, string EntryType)
+        {
+            DataTable dt = new DataTable();
+            try
+            {
+                HttpContext.Current.Session["AcqIss_Flag_Chec"] = AcqIs;
+                HttpContext.Current.Session["Txndate_Chec"] = Txndate;
+                HttpContext.Current.Session["AccountNo_Chec"] = AccountNo;
+                HttpContext.Current.Session["ProductType_Chec"] = ProductType;
+                HttpContext.Current.Session["EntryType_Chec"] = ProductType;
+                string msg = "";
+                //DataTable dt = new DataTable();
+                if (HttpContext.Current.Session["General_DB"].ToString() == "1")
+                {
+                    Write("Financial_Id" + Finid);
+                    OracleDAL DAL = new OracleDAL(HttpContext.Current.Session);
+                    OracleParameter[] param = new OracleParameter[7];
+                    param[0] = new OracleParameter("Financial_Id", Finid);
+                    param[1] = new OracleParameter("AcqIss_Flag", AcqIs);
+                    param[2] = new OracleParameter("Txndate", Txndate);
+                    param[3] = new OracleParameter("Account_No", AccountNo);
+                    param[4] = new OracleParameter("Product_Type", ProductType);
+                    param[5] = new OracleParameter("Entry_Type", EntryType);
+                    param[6] = new OracleParameter("SearchResult", OracleType.Cursor, 7000);
+                    param[6].Size = 255;
+                    param[6].Direction = ParameterDirection.Output;
+                    DAL.ReturnDataTable("Proc_Liability_FileGeneration_Search_Checker", CommandType.StoredProcedure, dt, param);
+                    if (dt.Rows.Count > 0)
+                    {
+                        HttpContext.Current.Session["dt"] = dt;
+                        grv.DataSource = dt;
+                        grv.DataBind();
+                    }
+                    else
+                    {
+                        HttpContext.Current.Session["dt"] = dt;
+                        grv.DataSource = dt;
+                        grv.DataBind();
+                    }
+
+
+                }
+            }
+            catch (Exception ex)
+            {
+                ex.Message.ToString();
+            }
+            return dt;
+        }
+        public void StoreTokenValues(string accessToken, string scope, string tokenType, string expiresIn, string productType, string UserID)
+        {
+            string Qry = string.Empty;
+            string Msg = string.Empty;
+            DataTable dt = new DataTable();
+            DateTime currentTime = DateTime.UtcNow;
+            DateTime expirationTime = currentTime.AddMilliseconds(Convert.ToInt32(expiresIn));
+            OracleDAL DAL = new OracleDAL(HttpContext.Current.Session);
+            try
+            {
+                Qry = "SELECT * FROM RECON_CBSPOSTING_TOKEN_DETAILS";
+                DAL.ReturnDataTable(Query, CommandType.Text, dt);
+                if (dt.Rows.Count > 0)
+                {
+                    Qry = "UPDATE  RECON_CBSPOSTING_TOKEN_DETAILS SET Access_Token = '" + accessToken + "' AND ExpiryDate='" + expirationTime + "'  WHERE Product_type = '" + productType + "'";
+                    DAL.ExecuteDML(Query, CommandType.Text);
+                }
+                else
+                {
+                    Qry = "INSERT INTO RECON_CBSPOSTING_TOKEN_DETAILS (Access_Token,Scope,TokenType,ExpiryDate,Product_type,User_ID,CREATED_DATE) VALUES ('" + accessToken + "','" + scope + "', '" + tokenType + "','" + expirationTime + "','" + productType + "','" + UserID + "','" + currentTime + "')";
+                    DAL.ExecuteDML(Query, CommandType.Text);
+                }
+            }
+            catch (Exception ex)
+            {
+                DAL.RollbackTransaction();
+
+            }
+        }
+        public DataTable GetTokenValues()
+        {
+            DataTable dt = new DataTable();
+            string Qry = string.Empty;
+            OracleDAL DAL = new OracleDAL(HttpContext.Current.Session);
+            try
+            {
+                Qry = "SELECT Access_Token,ExpiryDate FROM RECON_CBSPOSTING_TOKEN_DETAILS";
+                DAL.ReturnDataTable(Query, CommandType.Text, dt);
+            }
+            catch (Exception ex)
+            {
+                DAL.RollbackTransaction();
+
+            }
+
+            return dt;
         }
     }
 
@@ -37041,6 +37413,24 @@ namespace Recon_Configuration
         }
 
 
+    }
+
+
+    public class APITransactionDetails
+    {
+        public string Product { get; set; }
+        public string TxnUniqueID { get; set; }
+        public string TxnDesc { get; set; }
+        public string TxnIdentifier { get; set; }
+        public string AccNO { get; set; }
+        public string Acc_Iss { get; set; }
+        public string Deb_Cre { get; set; }
+        public string TxnDate { get; set; }
+        public string SettledDate { get; set; }
+        public string TxnAmount { get; set; }
+        public string Debit_GL { get; set; }
+        public string Credit_GL { get; set; }
+        public string ChckrRemarks { get; set; }
     }
 
 }

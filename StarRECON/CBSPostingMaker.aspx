@@ -17,7 +17,7 @@
         }
         .left-container
         {
-            width: 21%;
+            width: 20%;
             background-color: #E1F5FC;
             overflow-y: auto;
         }
@@ -69,6 +69,10 @@
                 width: 100%; /* Buttons will take full width on smaller screens */
             }
         }
+        .add-gap
+        {
+            margin-top: 20px; /* Adjust as needed */
+        }
     </style>
     <script type="text/javascript" language="javascript">
         function pageLoad() {
@@ -94,6 +98,51 @@
         }
     </script>
     <script type="text/javascript" language="javascript">
+        function SelectAll1(headerCheckbox) {
+            var gridView = document.getElementById('<%= GridSearch.ClientID %>');
+            var rows = gridView.getElementsByTagName('tr');
+
+            for (var i = 1; i < rows.length; i++) { // Start from 1 to skip the header row
+                var row = rows[i];
+                var checkboxes = row.getElementsByTagName('input');
+
+                // Check if the row is visible and contains the specific checkboxes
+                if (row.style.display !== "none") {
+                    for (var j = 0; j < checkboxes.length; j++) {
+                        if (checkboxes[j].type === 'checkbox' && checkboxes[j].id.indexOf('chkRow1') !== -1) {
+                            checkboxes[j].checked = headerCheckbox.checked;
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <script type="text/javascript" language="javascript">
+        function filterGrid() {
+            var searchText = document.getElementById('<%= txtSearch.ClientID %>').value.toLowerCase();
+            var gridView = document.getElementById('<%= GridSearch.ClientID %>');
+            var rows = gridView.getElementsByTagName('tr');
+
+            for (var i = 1; i < rows.length; i++) { // Start from 1 to skip the header row
+                var row = rows[i];
+                var match = false;
+
+                // Check all cells in the row
+                var cells = row.getElementsByTagName('td');
+                for (var j = 0; j < cells.length; j++) {
+                    var cellText = cells[j].innerText || cells[j].textContent;
+                    if (cellText.toLowerCase().indexOf(searchText) !== -1) {
+                        match = true;
+                        break;
+                    }
+                }
+
+                // Show or hide the row based on whether it matches
+                row.style.display = match ? "" : "none";
+            }
+        }
+    </script>
+    <%--<script type="text/javascript" language="javascript">
         function SelectAll1(headerCheckbox) {
             var gridView = document.getElementById('<%= GridSearch.ClientID %>');
             var checkboxes = gridView.getElementsByTagName('input');
@@ -124,7 +173,7 @@
                 }
             });
         }
-    </script>
+    </script>--%>
     <script type="text/javascript">
         function validateFileUpload() {
             var fileInput = document.getElementById('<%= fuExcelUpload.ClientID %>');
@@ -137,10 +186,9 @@
     </script>
     <div class="main-container">
         <!-- Left Sidebar -->
-
         <div class="left-container">
             <!-- Your left side content goes here -->
-            <table class="ContainerWrapper" cellpadding="2" cellspacing="0" width="100%">
+            <table class="ContainerWrapper" cellpadding="1" cellspacing="0" width="50%">
                 <tr class="ContainerHeader">
                     <td align="center">
                         Filter Condition
@@ -177,18 +225,21 @@
                                                 </td>
                                             </tr>
                                             <tr style="height: 10%; width: 100%; width: 100%;">
-                                                <td align="center">
+                                                <td align="center" valign="top" style="text">
                                                     <table>
-                                                        <tr id="Tr2" runat="server">
+                                                        <tr>
                                                             <td style="font-size: 12px;">
-                                                                Debit GL
+                                                                Transaction Status
                                                             </td>
                                                         </tr>
                                                         <tr>
                                                             <td>
-                                                                <asp:DropDownList ID="ddlDebitGL" runat="server" CssClass="ddlDropDown" ToolTip="Debit GL"
-                                                                    AutoPostBack="true">
-                                                                    <asp:ListItem Value="--Select--" Text="--Select--"> </asp:ListItem>
+                                                                <%--//OnSelectedIndexChanged="ddlProductName_SelectedIndexChanged" --%>
+                                                                <asp:DropDownList ID="ddlTransactionStatus" runat="server" AutoPostBack="true" CssClass="ddlDropDown"
+                                                                    ToolTip="ENTRY TYPE" OnSelectedIndexChanged="ddlTransactionStatus_SelectedIndexChanged">
+                                                                    <asp:ListItem Value="" Text="--Select--"> </asp:ListItem>
+                                                                    <asp:ListItem Value="TO Be Authorize" Text="TO Be Authorize"></asp:ListItem>
+                                                                    <asp:ListItem Value="Authorized" Text="Authorized"></asp:ListItem>
                                                                 </asp:DropDownList>
                                                             </td>
                                                         </tr>
@@ -234,7 +285,7 @@
                                                     <table>
                                                         <tr>
                                                             <td style="font-size: 12px;">
-                                                                Entry Type
+                                                                Transaction Type
                                                             </td>
                                                         </tr>
                                                         <tr>
@@ -242,7 +293,7 @@
                                                                 <%--//OnSelectedIndexChanged="ddlProductName_SelectedIndexChanged" --%>
                                                                 <asp:DropDownList ID="ddlEntryType" runat="server" AutoPostBack="true" CssClass="ddlDropDown"
                                                                     ToolTip="ENTRY TYPE">
-                                                                    <asp:ListItem Value="--Select--" Text="--Select--"> </asp:ListItem>
+                                                                    <asp:ListItem Value="" Text="--Select--"> </asp:ListItem>
                                                                     <asp:ListItem Value="NORMAL" Text="NORMAL"></asp:ListItem>
                                                                     <asp:ListItem Value="MNSB" Text="MNSB"></asp:ListItem>
                                                                 </asp:DropDownList>
@@ -365,11 +416,14 @@
         </div>
         <!-- Right Content Area -->
         <div class="right-container">
+          
             <table class="ContainerWrapper" cellpadding="2" cellspacing="0" width="100%">
+               
                 <tbody>
                     <tr class="ContainerHeader">
                         <td align="center">
-                            Transaction Details
+                            <asp:Label ID="lblMsg" Visible="false" runat="server" Text="alert" CssClass="lbl"
+                                Font-Bold="True" Font-Size="13pt" ForeColor="Green"></asp:Label>
                         </td>
                     </tr>
                     <!-- Search Section -->
@@ -388,10 +442,10 @@
                             <table class="Container" cellpadding="0" cellspacing="4" width="100%" height="100%">
                                 <tr>
                                     <td align="center" valign="top">
-                                        <div id="divTxnRootGrid" style="overflow: auto; width: 100%; height: 400px; text-align: left;">
+                                        <div id="divTxnRootGrid" style="overflow: auto; width: 1100px; height: 350px; text-align: left;">
                                             <asp:GridView ID="GridSearch" runat="server" AutoGenerateColumns="false" CssClass="mGrid"
                                                 CellPadding="4" ShowHeaderWhenEmpty="true" GridLines="Vertical" AllowPaging="false"
-                                                Width="100%" Visible="true" EmptyDataText="No records Found">
+                                                Width="100%" Visible="true" OnRowDataBound="GridSearch_RowDataBound" EmptyDataText="No records Found">
                                                 <HeaderStyle Wrap="false" />
                                                 <Columns>
                                                     <asp:TemplateField ItemStyle-Width="10px" HeaderStyle-Width="10px">
@@ -408,49 +462,86 @@
                                                             <asp:Label ID="lblTxnUniqueID" runat="server" Text='<%# Eval("TXN_UNIQUE_ID") %>' />
                                                         </ItemTemplate>
                                                     </asp:TemplateField>
-                                                    <asp:TemplateField HeaderText="VALUE DATE">
+                                                    <asp:TemplateField HeaderText="CBS_POSTING_TXN_UNIQUE_ID">
                                                         <ItemTemplate>
-                                                            <asp:Label ID="lblValueDate" runat="server" Text='<%# Eval("VALUEDATE", "{0:dd-MMM-yy}") %>' />
+                                                            <asp:Label ID="lblCbsPostingUniqueID" runat="server" Text='<%# Eval("CBS_POSTING_TXN_UNIQUE_ID") %>' />
                                                         </ItemTemplate>
                                                     </asp:TemplateField>
-                                                    <asp:TemplateField HeaderText="CR/DR">
+                                                    <asp:TemplateField HeaderText="TXN_DESC">
                                                         <ItemTemplate>
-                                                            <asp:Label ID="lblDebitCredit" runat="server" Text='<%# Eval("DEBITCREDIT") %>' />
+                                                            <asp:Label ID="lblTxnDesc" runat="server" Text='<%# Eval("TXN_DESCRIPTION") %>' />
                                                         </ItemTemplate>
                                                     </asp:TemplateField>
-                                                    <asp:TemplateField HeaderText="TXN DATE">
+                                                    <asp:TemplateField HeaderText="TXN_IDENTIFIER">
                                                         <ItemTemplate>
-                                                            <asp:Label ID="lblTxnDate" runat="server" Text='<%# Eval("TXN_DATE", "{0:dd-MMM-yy}") %>' />
+                                                            <asp:Label ID="lblTxnIdentifier" runat="server" Text='<%# Eval("TXN_IDENTIFIER") %>' />
                                                         </ItemTemplate>
                                                     </asp:TemplateField>
-                                                    <asp:TemplateField HeaderText="PRODUCT">
+                                                    <asp:TemplateField HeaderText="ACC_NO">
                                                         <ItemTemplate>
-                                                            <asp:Label ID="lblProduct" runat="server" Text='<%# Eval("PRODUCT") %>' />
+                                                            <asp:Label ID="lblAccNO" runat="server" Text='<%# Eval("ACCOUNT_NO") %>' />
                                                         </ItemTemplate>
                                                     </asp:TemplateField>
-                                                    <asp:TemplateField HeaderText="UTR NUMBER">
+                                                    <asp:TemplateField HeaderText="TXN_STATUS">
                                                         <ItemTemplate>
-                                                            <asp:Label ID="lblRefNum" runat="server" Text='<%# Eval("REFNUM") %>' />
+                                                            <asp:Label ID="lblTxnStatus" runat="server" Text='<%# Eval("TRANSACTION_STATUS") %>' />
                                                         </ItemTemplate>
                                                     </asp:TemplateField>
-                                                    <asp:TemplateField HeaderText="AMOUNT">
+                                                    <asp:TemplateField HeaderText="ACC_ISS">
                                                         <ItemTemplate>
-                                                            <asp:Label ID="lblAmountSource" runat="server" Text='<%# Eval("AMOUNT_SOURCE") %>' />
+                                                            <asp:Label ID="lblAccIss" runat="server" Text='<%# Eval("ACQ_ISS_FLAG") %>' />
                                                         </ItemTemplate>
                                                     </asp:TemplateField>
-                                                    <asp:TemplateField HeaderText="AC NO 1">
+                                                    <asp:TemplateField HeaderText="DEBIT_GL">
                                                         <ItemTemplate>
-                                                            <asp:Label ID="lblAcNum1" runat="server" Text='<%# Eval("AC_NUM1") %>' />
+                                                            <asp:Label ID="lblDebitGL" runat="server" Visible="false" />
+                                                            <asp:DropDownList ID="ddlDebitGL" runat="server" Visible="false">
+                                                               
+                                                            </asp:DropDownList>
                                                         </ItemTemplate>
                                                     </asp:TemplateField>
-                                                    <asp:TemplateField HeaderText="AC NO 2">
+                                                    <asp:TemplateField HeaderText="CREDIT_GL">
                                                         <ItemTemplate>
-                                                            <asp:Label ID="lblAcNum2" runat="server" Text='<%# Eval("AC_NUM2") %>' />
+                                                            <asp:Label ID="lblCreditGL" runat="server" Visible="false" />
+                                                            <asp:DropDownList ID="ddlCreditGL" runat="server" Visible="false">
+                                                               
+                                                            </asp:DropDownList>
+                                                        </ItemTemplate>
+                                                    </asp:TemplateField>
+                                                   
+                                                    <asp:TemplateField HeaderText="DEB_CRE">
+                                                        <ItemTemplate>
+                                                            <asp:Label ID="lblDebCre" runat="server" Text='<%# Eval("Debit_Credit") %>' />
+                                                        </ItemTemplate>
+                                                    </asp:TemplateField>
+                                                    <asp:TemplateField HeaderText="TXN_DATE">
+                                                        <ItemTemplate>
+                                                            <asp:Label ID="lblTxnDate" runat="server" Text='<%# Eval("VALUE_DATE", "{0:dd-MMM-yy}") %>' />
+                                                        </ItemTemplate>
+                                                    </asp:TemplateField>
+                                                    <asp:TemplateField HeaderText="SETTLED_DATE">
+                                                        <ItemTemplate>
+                                                            <asp:Label ID="lblSettledDate" runat="server" Text='<%# Eval("TXN_SETTLED_DATE", "{0:dd-MMM-yy}") %>' />
+                                                        </ItemTemplate>
+                                                    </asp:TemplateField>
+                                                    <asp:TemplateField HeaderText="TXN_AMOUNT">
+                                                        <ItemTemplate>
+                                                            <asp:Label ID="lblTxnAmount" runat="server" Text='<%# Eval("TXN_AMOUNT") %>' />
+                                                        </ItemTemplate>
+                                                    </asp:TemplateField>
+                                                    <asp:TemplateField HeaderText="SFMS_BATCH_NO">
+                                                        <ItemTemplate>
+                                                            <asp:Label ID="lblSfmsBatchNO" runat="server" Text='<%# Eval("SFMS_BATCH_NO") %>' />
+                                                        </ItemTemplate>
+                                                    </asp:TemplateField>
+                                                    <asp:TemplateField HeaderText="CHECKER_REMARKS">
+                                                        <ItemTemplate>
+                                                            <asp:Label ID="lblCHECKER_REMARKS" runat="server" Text='<%# Eval("CHECKER_REMARKS") %>'></asp:Label>
                                                         </ItemTemplate>
                                                     </asp:TemplateField>
                                                     <asp:TemplateField HeaderText="STATUS">
                                                         <ItemTemplate>
-                                                            <asp:Label ID="lblStatus" runat="server" Text='<%# Eval("STATUS") %>'></asp:Label>
+                                                            <asp:Label ID="lblStatus_CODE" runat="server" Text='<%# Eval("STATUS_CODE") %>'></asp:Label>
                                                         </ItemTemplate>
                                                     </asp:TemplateField>
                                                     <asp:TemplateField HeaderText="REMARKS">
@@ -469,12 +560,16 @@
                             </table>
                         </td>
                     </tr>
+                  
                     <tr>
+                        <td>
+                            <br />
+                        </td>
+                    </tr>
+                    <tr class="add-gap">
                         <td class="button-container">
-                            <!-- First Button Row (in a single row layout) -->
                             <asp:Button ID="btnCbsPosting" runat="Server" Text="CBS Posting" CssClass="bluebtn135"
                                 OnClick="btnCbsPosting_Click" BackColor="Transparent" BorderStyle="None" BorderColor="Transparent" />
-                            <!-- Update Panel for File Upload -->
                             <asp:UpdatePanel ID="UpdatePanel3" runat="server" UpdateMode="Always">
                                 <ContentTemplate>
                                     <asp:FileUpload ID="fuExcelUpload" runat="server" Style="width: 180px; height: 25px;
@@ -488,7 +583,6 @@
                                     <asp:PostBackTrigger ControlID="btnUpload" />
                                 </Triggers>
                             </asp:UpdatePanel>
-                            <!-- Second Button Row -->
                             <asp:UpdatePanel ID="UpdatePanel2" runat="server" UpdateMode="Always">
                                 <ContentTemplate>
                                     <asp:Button ID="btnDwonload" runat="Server" Text="Download" CssClass="bluebtn135"
@@ -497,6 +591,16 @@
                                 </ContentTemplate>
                                 <Triggers>
                                     <asp:PostBackTrigger ControlID="btnDwonload" />
+                                </Triggers>
+                            </asp:UpdatePanel>
+                            <asp:UpdatePanel ID="UpdatePanel1" runat="server" UpdateMode="Always">
+                                <ContentTemplate>
+                                    <asp:Button ID="btnFileGen" runat="Server" Text="File Generation" CssClass="bluebtn135"
+                                        OnClick="BtnFileGenration_Click" Enabled="false" BackColor="Transparent" BorderStyle="None"
+                                        BorderColor="Transparent" />
+                                </ContentTemplate>
+                                <Triggers>
+                                    <asp:PostBackTrigger ControlID="btnFileGen" />
                                 </Triggers>
                             </asp:UpdatePanel>
                         </td>

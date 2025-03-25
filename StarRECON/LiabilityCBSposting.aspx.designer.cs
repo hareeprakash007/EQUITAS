@@ -76,24 +76,6 @@ namespace StarRECON {
         protected global::System.Web.UI.WebControls.DropDownList ddlProductName;
         
         /// <summary>
-        /// Tr2 control.
-        /// </summary>
-        /// <remarks>
-        /// Auto-generated field.
-        /// To modify move field declaration from designer file to code-behind file.
-        /// </remarks>
-        protected global::System.Web.UI.HtmlControls.HtmlTableRow Tr2;
-        
-        /// <summary>
-        /// ddlDebitGL control.
-        /// </summary>
-        /// <remarks>
-        /// Auto-generated field.
-        /// To modify move field declaration from designer file to code-behind file.
-        /// </remarks>
-        protected global::System.Web.UI.WebControls.DropDownList ddlDebitGL;
-        
-        /// <summary>
         /// txtStartTxnDate control.
         /// </summary>
         /// <remarks>
@@ -110,6 +92,15 @@ namespace StarRECON {
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
         protected global::System.Web.UI.WebControls.TextBox txtTxnDate;
+        
+        /// <summary>
+        /// ddlEntryType control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.DropDownList ddlEntryType;
         
         /// <summary>
         /// lblsearchd control.
@@ -130,24 +121,6 @@ namespace StarRECON {
         protected global::System.Web.UI.WebControls.DropDownList ddlIssAcq;
         
         /// <summary>
-        /// txtDeviceType control.
-        /// </summary>
-        /// <remarks>
-        /// Auto-generated field.
-        /// To modify move field declaration from designer file to code-behind file.
-        /// </remarks>
-        protected global::System.Web.UI.WebControls.TextBox txtDeviceType;
-        
-        /// <summary>
-        /// txtRefNUm control.
-        /// </summary>
-        /// <remarks>
-        /// Auto-generated field.
-        /// To modify move field declaration from designer file to code-behind file.
-        /// </remarks>
-        protected global::System.Web.UI.WebControls.TextBox txtRefNUm;
-        
-        /// <summary>
         /// txtAccNO control.
         /// </summary>
         /// <remarks>
@@ -155,15 +128,6 @@ namespace StarRECON {
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
         protected global::System.Web.UI.WebControls.TextBox txtAccNO;
-        
-        /// <summary>
-        /// TxtIfscCode control.
-        /// </summary>
-        /// <remarks>
-        /// Auto-generated field.
-        /// To modify move field declaration from designer file to code-behind file.
-        /// </remarks>
-        protected global::System.Web.UI.WebControls.TextBox TxtIfscCode;
         
         /// <summary>
         /// btnFilterSearch control.
@@ -454,24 +418,6 @@ namespace StarRECON {
         protected global::System.Web.UI.WebControls.DropDownList ddlProname2;
         
         /// <summary>
-        /// Tr1 control.
-        /// </summary>
-        /// <remarks>
-        /// Auto-generated field.
-        /// To modify move field declaration from designer file to code-behind file.
-        /// </remarks>
-        protected global::System.Web.UI.HtmlControls.HtmlTableRow Tr1;
-        
-        /// <summary>
-        /// ddlDebitGl2 control.
-        /// </summary>
-        /// <remarks>
-        /// Auto-generated field.
-        /// To modify move field declaration from designer file to code-behind file.
-        /// </remarks>
-        protected global::System.Web.UI.WebControls.DropDownList ddlDebitGl2;
-        
-        /// <summary>
         /// txtValudate2 control.
         /// </summary>
         /// <remarks>
@@ -488,6 +434,15 @@ namespace StarRECON {
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
         protected global::System.Web.UI.WebControls.TextBox txtTxnDate2;
+        
+        /// <summary>
+        /// ddlEntryType2 control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.DropDownList ddlEntryType2;
         
         /// <summary>
         /// Tr3 control.
@@ -508,24 +463,6 @@ namespace StarRECON {
         protected global::System.Web.UI.WebControls.DropDownList ddlAcIs2;
         
         /// <summary>
-        /// txtDevice2 control.
-        /// </summary>
-        /// <remarks>
-        /// Auto-generated field.
-        /// To modify move field declaration from designer file to code-behind file.
-        /// </remarks>
-        protected global::System.Web.UI.WebControls.TextBox txtDevice2;
-        
-        /// <summary>
-        /// txtRef2 control.
-        /// </summary>
-        /// <remarks>
-        /// Auto-generated field.
-        /// To modify move field declaration from designer file to code-behind file.
-        /// </remarks>
-        protected global::System.Web.UI.WebControls.TextBox txtRef2;
-        
-        /// <summary>
         /// txtAcNo2 control.
         /// </summary>
         /// <remarks>
@@ -533,15 +470,6 @@ namespace StarRECON {
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
         protected global::System.Web.UI.WebControls.TextBox txtAcNo2;
-        
-        /// <summary>
-        /// txtifsc2 control.
-        /// </summary>
-        /// <remarks>
-        /// Auto-generated field.
-        /// To modify move field declaration from designer file to code-behind file.
-        /// </remarks>
-        protected global::System.Web.UI.WebControls.TextBox txtifsc2;
         
         /// <summary>
         /// btnSearch_Checker control.
@@ -625,78 +553,6 @@ namespace StarRECON {
         protected global::System.Web.UI.HtmlControls.HtmlGenericControl Div2;
         
         /// <summary>
-        /// lblDebit_GL control.
-        /// </summary>
-        /// <remarks>
-        /// Auto-generated field.
-        /// To modify move field declaration from designer file to code-behind file.
-        /// </remarks>
-        protected global::System.Web.UI.WebControls.Label lblDebit_GL;
-        
-        /// <summary>
-        /// ddlDebitGL1 control.
-        /// </summary>
-        /// <remarks>
-        /// Auto-generated field.
-        /// To modify move field declaration from designer file to code-behind file.
-        /// </remarks>
-        protected global::System.Web.UI.WebControls.DropDownList ddlDebitGL1;
-        
-        /// <summary>
-        /// lblCreditGL control.
-        /// </summary>
-        /// <remarks>
-        /// Auto-generated field.
-        /// To modify move field declaration from designer file to code-behind file.
-        /// </remarks>
-        protected global::System.Web.UI.WebControls.Label lblCreditGL;
-        
-        /// <summary>
-        /// txtCreditGL control.
-        /// </summary>
-        /// <remarks>
-        /// Auto-generated field.
-        /// To modify move field declaration from designer file to code-behind file.
-        /// </remarks>
-        protected global::System.Web.UI.WebControls.TextBox txtCreditGL;
-        
-        /// <summary>
-        /// lblRemarks control.
-        /// </summary>
-        /// <remarks>
-        /// Auto-generated field.
-        /// To modify move field declaration from designer file to code-behind file.
-        /// </remarks>
-        protected global::System.Web.UI.WebControls.Label lblRemarks;
-        
-        /// <summary>
-        /// txtRemarks control.
-        /// </summary>
-        /// <remarks>
-        /// Auto-generated field.
-        /// To modify move field declaration from designer file to code-behind file.
-        /// </remarks>
-        protected global::System.Web.UI.WebControls.TextBox txtRemarks;
-        
-        /// <summary>
-        /// fileUpload control.
-        /// </summary>
-        /// <remarks>
-        /// Auto-generated field.
-        /// To modify move field declaration from designer file to code-behind file.
-        /// </remarks>
-        protected global::System.Web.UI.WebControls.FileUpload fileUpload;
-        
-        /// <summary>
-        /// btnFileupload control.
-        /// </summary>
-        /// <remarks>
-        /// Auto-generated field.
-        /// To modify move field declaration from designer file to code-behind file.
-        /// </remarks>
-        protected global::System.Web.UI.WebControls.Button btnFileupload;
-        
-        /// <summary>
         /// btnApiCall control.
         /// </summary>
         /// <remarks>
@@ -722,6 +578,15 @@ namespace StarRECON {
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
         protected global::System.Web.UI.WebControls.Button btnAPIINT;
+        
+        /// <summary>
+        /// UpdatePanel2 control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.UpdatePanel UpdatePanel2;
         
         /// <summary>
         /// btnFileGen control.
