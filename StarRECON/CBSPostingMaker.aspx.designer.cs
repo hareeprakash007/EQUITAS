@@ -31,22 +31,13 @@ namespace StarRECON {
         protected global::System.Web.UI.WebControls.DropDownList ddlProductName;
         
         /// <summary>
-        /// Tr2 control.
+        /// ddlTransactionStatus control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.HtmlControls.HtmlTableRow Tr2;
-        
-        /// <summary>
-        /// ddlDebitGL control.
-        /// </summary>
-        /// <remarks>
-        /// Auto-generated field.
-        /// To modify move field declaration from designer file to code-behind file.
-        /// </remarks>
-        protected global::System.Web.UI.WebControls.DropDownList ddlDebitGL;
+        protected global::System.Web.UI.WebControls.DropDownList ddlTransactionStatus;
         
         /// <summary>
         /// txtStartTxnDate control.
@@ -139,6 +130,15 @@ namespace StarRECON {
         protected global::System.Web.UI.WebControls.Button btnFilterSearch;
         
         /// <summary>
+        /// lblMsg control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.Label lblMsg;
+        
+        /// <summary>
         /// Lblsearch control.
         /// </summary>
         /// <remarks>
@@ -227,5 +227,23 @@ namespace StarRECON {
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
         protected global::System.Web.UI.WebControls.Button btnDwonload;
+        
+        /// <summary>
+        /// UpdatePanel1 control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.UpdatePanel UpdatePanel1;
+        
+        /// <summary>
+        /// btnFileGen control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.Button btnFileGen;
     }
 }

@@ -197,25 +197,6 @@
                                                                                                     </table>
                                                                                                 </td>
                                                                                             </tr>
-                                                                                            <tr style="height: 10%; width: 100%; width: 100%;">
-                                                                                                <td align="center">
-                                                                                                    <table>
-                                                                                                        <tr id="Tr2" runat="server">
-                                                                                                            <td style="font-size: 12px;">
-                                                                                                                Debit GL
-                                                                                                            </td>
-                                                                                                        </tr>
-                                                                                                        <tr>
-                                                                                                            <td>
-                                                                                                                <asp:DropDownList ID="ddlDebitGL" runat="server" CssClass="ddlDropDown" ToolTip="Debit GL"
-                                                                                                                    AutoPostBack="true">
-                                                                                                                    <asp:ListItem Value="--Select--" Text="--Select--"> </asp:ListItem>
-                                                                                                                </asp:DropDownList>
-                                                                                                            </td>
-                                                                                                        </tr>
-                                                                                                    </table>
-                                                                                                </td>
-                                                                                            </tr>
                                                                                             <tr style="height: 10%; width: 100%;">
                                                                                                 <td align="center" valign="top">
                                                                                                     <table>
@@ -250,6 +231,27 @@
                                                                                                     </table>
                                                                                                 </td>
                                                                                             </tr>
+                                                                                            <tr style="height: 10%; width: 100%;">
+                                                                                                <td align="center" valign="top">
+                                                                                                    <table>
+                                                                                                        <tr>
+                                                                                                            <td colspan="2" style="font-size: 12px;">
+                                                                                                                Transaction Type
+                                                                                                            </td>
+                                                                                                        </tr>
+                                                                                                        <tr>
+                                                                                                            <td>
+                                                                                                                <asp:DropDownList ID="ddlEntryType" runat="server" AutoPostBack="true" CssClass="ddlDropDown"
+                                                                                                                    ToolTip="ENTRY TYPE">
+                                                                                                                    <asp:ListItem Value="" Text="--Select--"> </asp:ListItem>
+                                                                                                                    <asp:ListItem Value="NORMAL" Text="NORMAL"></asp:ListItem>
+                                                                                                                    <asp:ListItem Value="MNSB" Text="MNSB"></asp:ListItem>
+                                                                                                                </asp:DropDownList>
+                                                                                                            </td>
+                                                                                                        </tr>
+                                                                                                    </table>
+                                                                                                </td>
+                                                                                            </tr>
                                                                                             <tr style="height: 10%; width: 100%; width: 100%;">
                                                                                                 <td align="center">
                                                                                                     <table>
@@ -262,44 +264,10 @@
                                                                                                             <td>
                                                                                                                 <asp:DropDownList ID="ddlIssAcq" runat="server" CssClass="ddlDropDown" ToolTip="Manual Recon Type"
                                                                                                                     AutoPostBack="true">
-                                                                                                                    <asp:ListItem Value="--Select--" Text="--Select--"> </asp:ListItem>
-                                                                                                                    <asp:ListItem Value="1" Text="A"></asp:ListItem>
-                                                                                                                    <asp:ListItem Value="2" Text="I"></asp:ListItem>
+                                                                                                                    <asp:ListItem Value="" Text="--Select--"> </asp:ListItem>
+                                                                                                                    <asp:ListItem Value="A" Text="A"></asp:ListItem>
+                                                                                                                    <asp:ListItem Value="I" Text="I"></asp:ListItem>
                                                                                                                 </asp:DropDownList>
-                                                                                                            </td>
-                                                                                                        </tr>
-                                                                                                    </table>
-                                                                                                </td>
-                                                                                            </tr>
-                                                                                            <tr style="height: 10%; width: 100%; width: 100%;">
-                                                                                                <td align="center">
-                                                                                                    <table>
-                                                                                                        <tr>
-                                                                                                            <td style="font-size: 12px;">
-                                                                                                                Device Type
-                                                                                                            </td>
-                                                                                                        </tr>
-                                                                                                        <tr>
-                                                                                                            <td>
-                                                                                                                <asp:TextBox ID="txtDeviceType" AutoCompleteType="Disabled" runat="server" Width="200px"
-                                                                                                                    CssClass="txtLargeTextBox" placeholder=""></asp:TextBox>
-                                                                                                            </td>
-                                                                                                        </tr>
-                                                                                                    </table>
-                                                                                                </td>
-                                                                                            </tr>
-                                                                                            <tr style="height: 10%; width: 100%; width: 100%;">
-                                                                                                <td align="center">
-                                                                                                    <table>
-                                                                                                        <tr>
-                                                                                                            <td style="font-size: 12px;">
-                                                                                                                Reference Number
-                                                                                                            </td>
-                                                                                                        </tr>
-                                                                                                        <tr>
-                                                                                                            <td>
-                                                                                                                <asp:TextBox ID="txtRefNUm" AutoCompleteType="Disabled" runat="server" Width="200px"
-                                                                                                                    CssClass="txtLargeTextBox" placeholder=""></asp:TextBox>
                                                                                                             </td>
                                                                                                         </tr>
                                                                                                     </table>
@@ -316,23 +284,6 @@
                                                                                                         <tr>
                                                                                                             <td>
                                                                                                                 <asp:TextBox ID="txtAccNO" AutoCompleteType="Disabled" runat="server" Width="200px"
-                                                                                                                    CssClass="txtLargeTextBox" placeholder=""></asp:TextBox>
-                                                                                                            </td>
-                                                                                                        </tr>
-                                                                                                    </table>
-                                                                                                </td>
-                                                                                            </tr>
-                                                                                            <tr style="height: 10%; width: 100%; width: 100%;">
-                                                                                                <td align="center">
-                                                                                                    <table>
-                                                                                                        <tr>
-                                                                                                            <td style="font-size: 12px;">
-                                                                                                                IFSC Code
-                                                                                                            </td>
-                                                                                                        </tr>
-                                                                                                        <tr>
-                                                                                                            <td>
-                                                                                                                <asp:TextBox ID="TxtIfscCode" AutoCompleteType="Disabled" runat="server" Width="200px"
                                                                                                                     CssClass="txtLargeTextBox" placeholder=""></asp:TextBox>
                                                                                                             </td>
                                                                                                         </tr>
@@ -477,49 +428,85 @@
                                                                                                             <asp:CheckBox ID="chkRow1" CssClass="chkItem" runat="server" />
                                                                                                         </ItemTemplate>
                                                                                                     </asp:TemplateField>
-                                                                                                    <asp:TemplateField HeaderText="TXN_UNIQUE_ID">
+                                                                                                    <asp:TemplateField HeaderText="TXN_UNI_ID">
                                                                                                         <ItemTemplate>
                                                                                                             <asp:Label ID="lblTxnUniqueID" runat="server" Text='<%# Eval("TXN_UNIQUE_ID") %>' />
                                                                                                         </ItemTemplate>
                                                                                                     </asp:TemplateField>
-                                                                                                    <asp:TemplateField HeaderText="VALUE DATE">
+                                                                                                    <asp:TemplateField HeaderText="TXN_DESC">
                                                                                                         <ItemTemplate>
-                                                                                                            <asp:Label ID="lblValueDate" runat="server" Text='<%# Eval("VALUEDATE", "{0:dd-MMM-yy}") %>' />
+                                                                                                            <asp:Label ID="lblTxnDesc" runat="server" Text='<%# Eval("TXN_DESC") %>' />
                                                                                                         </ItemTemplate>
                                                                                                     </asp:TemplateField>
-                                                                                                    <asp:TemplateField HeaderText="DEBIT CREDIT">
+                                                                                                    <asp:TemplateField HeaderText="TXN_IDENTIFIER">
                                                                                                         <ItemTemplate>
-                                                                                                            <asp:Label ID="lblDebitCredit" runat="server" Text='<%# Eval("DEBITCREDIT") %>' />
+                                                                                                            <asp:Label ID="lblTxnIdentifier" runat="server" Text='<%# Eval("TXN_IDENTIFIER") %>' />
                                                                                                         </ItemTemplate>
                                                                                                     </asp:TemplateField>
-                                                                                                    <asp:TemplateField HeaderText="TXN DATE">
+                                                                                                    <asp:TemplateField HeaderText="ACC_NO">
+                                                                                                        <ItemTemplate>
+                                                                                                            <asp:Label ID="lblAccNO" runat="server" Text='<%# Eval("ACC_NO1") %>' />
+                                                                                                        </ItemTemplate>
+                                                                                                    </asp:TemplateField>
+                                                                                                    <asp:TemplateField HeaderText="ACC_ISS">
+                                                                                                        <ItemTemplate>
+                                                                                                            <asp:Label ID="lblAccIss" runat="server" Text='<%# Eval("ACC_ISS") %>' />
+                                                                                                        </ItemTemplate>
+                                                                                                    </asp:TemplateField>
+                                                                                                    <asp:TemplateField HeaderText="TXN_DATE">
                                                                                                         <ItemTemplate>
                                                                                                             <asp:Label ID="lblTxnDate" runat="server" Text='<%# Eval("TXN_DATE", "{0:dd-MMM-yy}") %>' />
                                                                                                         </ItemTemplate>
                                                                                                     </asp:TemplateField>
-                                                                                                    <asp:TemplateField HeaderText="PRODUCT">
+                                                                                                    <asp:TemplateField HeaderText="SETTLED_DATE">
                                                                                                         <ItemTemplate>
-                                                                                                            <asp:Label ID="lblProduct" runat="server" Text='<%# Eval("PRODUCT") %>' />
+                                                                                                            <asp:Label ID="lblSettledDate" runat="server" Text='<%# Eval("SETTLED_DATE", "{0:dd-MMM-yy}") %>' />
                                                                                                         </ItemTemplate>
                                                                                                     </asp:TemplateField>
-                                                                                                    <asp:TemplateField HeaderText="UTR NUMBER">
+                                                                                                    <asp:TemplateField HeaderText="TXN_AMOUNT">
                                                                                                         <ItemTemplate>
-                                                                                                            <asp:Label ID="lblRefNum" runat="server" Text='<%# Eval("REFNUM") %>' />
+                                                                                                            <asp:Label ID="lblTxnAmount" runat="server" Text='<%# Eval("TXN_AMOUNT") %>' />
                                                                                                         </ItemTemplate>
                                                                                                     </asp:TemplateField>
-                                                                                                    <asp:TemplateField HeaderText="AMOUNT">
+                                                                                                    <asp:TemplateField HeaderText="DEBIT_GL">
                                                                                                         <ItemTemplate>
-                                                                                                            <asp:Label ID="lblAmountSource" runat="server" Text='<%# Eval("AMOUNT_SOURCE") %>' />
+                                                                                                            <asp:Label ID="lblDebitGL" runat="server" Text='<%# Eval("DEBIT_GL") %>' />
                                                                                                         </ItemTemplate>
                                                                                                     </asp:TemplateField>
-                                                                                                    <asp:TemplateField HeaderText="ACCOUNT NO 1">
+                                                                                                    <asp:TemplateField HeaderText="CREDIT_GL">
                                                                                                         <ItemTemplate>
-                                                                                                            <asp:Label ID="lblAcNum1" runat="server" Text='<%# Eval("AC_NUM1") %>' />
+                                                                                                            <asp:Label ID="lblCreditGL" runat="server" Text='<%# Eval("CREDIT_GL") %>' />
                                                                                                         </ItemTemplate>
                                                                                                     </asp:TemplateField>
-                                                                                                    <asp:TemplateField HeaderText="ACCOUNT NO 2">
+                                                                                                    <asp:TemplateField HeaderText="STATUS">
                                                                                                         <ItemTemplate>
-                                                                                                            <asp:Label ID="lblAcNum2" runat="server" Text='<%# Eval("AC_NUM2") %>' />
+                                                                                                            <asp:Label ID="lblStatus" runat="server" Text='<%# Eval("STATUS") %>' />
+                                                                                                        </ItemTemplate>
+                                                                                                    </asp:TemplateField>
+                                                                                                    <asp:TemplateField HeaderText="REMARKS">
+                                                                                                        <ItemTemplate>
+                                                                                                            <asp:Label ID="lblRemarks" runat="server" Text='<%# Eval("REMARKS") %>' />
+                                                                                                        </ItemTemplate>
+                                                                                                    </asp:TemplateField>
+                                                                                                    <asp:TemplateField HeaderText="Product_Name">
+                                                                                                        <ItemTemplate>
+                                                                                                            <asp:Label ID="lblProductName" runat="server" Text='<%# Eval("PRODUCT_NAME") %>' />
+                                                                                                        </ItemTemplate>
+                                                                                                    </asp:TemplateField>
+                                                                                                    <asp:TemplateField HeaderText="DEBIT_CREDIT">
+                                                                                                        <ItemTemplate>
+                                                                                                            <asp:Label ID="lblDebitCredit" runat="server" Text='<%# Eval("DEBIT_CREDIT") %>' />
+                                                                                                        </ItemTemplate>
+                                                                                                    </asp:TemplateField>
+                                                                                                    <asp:TemplateField HeaderText="SFMS_BATCH_NO">
+                                                                                                        <ItemTemplate>
+                                                                                                            <asp:Label ID="lblBatchNo" runat="server" Text='<%# Eval("SFMS_BATCH_NO") %>' />
+                                                                                                        </ItemTemplate>
+                                                                                                    </asp:TemplateField>
+                                                                                                    <asp:TemplateField HeaderText="CHECKER_REMARKS">
+                                                                                                        <ItemTemplate>
+                                                                                                            <asp:TextBox ID="txtChckRemarks" runat="server" Text='<%# Eval("CHECKER_REMARKS") %>'
+                                                                                                                CssClass="form-control"></asp:TextBox>
                                                                                                         </ItemTemplate>
                                                                                                     </asp:TemplateField>
                                                                                                 </Columns>
@@ -624,25 +611,6 @@
                                                                                                     </table>
                                                                                                 </td>
                                                                                             </tr>
-                                                                                            <tr style="height: 10%; width: 100%; width: 100%;">
-                                                                                                <td align="center">
-                                                                                                    <table>
-                                                                                                        <tr id="Tr1" runat="server">
-                                                                                                            <td style="font-size: 12px;">
-                                                                                                                Debit GL
-                                                                                                            </td>
-                                                                                                        </tr>
-                                                                                                        <tr>
-                                                                                                            <td>
-                                                                                                                <asp:DropDownList ID="ddlDebitGl2" runat="server" CssClass="ddlDropDown" ToolTip="Debit GL"
-                                                                                                                    AutoPostBack="true">
-                                                                                                                    <asp:ListItem Value="--Select--" Text="--Select--"> </asp:ListItem>
-                                                                                                                </asp:DropDownList>
-                                                                                                            </td>
-                                                                                                        </tr>
-                                                                                                    </table>
-                                                                                                </td>
-                                                                                            </tr>
                                                                                             <tr style="height: 10%; width: 100%;">
                                                                                                 <td align="center" valign="top">
                                                                                                     <table>
@@ -677,6 +645,27 @@
                                                                                                     </table>
                                                                                                 </td>
                                                                                             </tr>
+                                                                                            <tr style="height: 10%; width: 100%;">
+                                                                                                <td align="center" valign="top">
+                                                                                                    <table>
+                                                                                                        <tr>
+                                                                                                            <td colspan="2" style="font-size: 12px;">
+                                                                                                                Transaction Type
+                                                                                                            </td>
+                                                                                                        </tr>
+                                                                                                        <tr>
+                                                                                                            <td>
+                                                                                                                <asp:DropDownList ID="ddlEntryType2" runat="server" AutoPostBack="true" CssClass="ddlDropDown"
+                                                                                                                    ToolTip="ENTRY TYPE">
+                                                                                                                    <asp:ListItem Value="" Text="--Select--"> </asp:ListItem>
+                                                                                                                    <asp:ListItem Value="NORMAL" Text="NORMAL"></asp:ListItem>
+                                                                                                                    <asp:ListItem Value="MNSB" Text="MNSB"></asp:ListItem>
+                                                                                                                </asp:DropDownList>
+                                                                                                            </td>
+                                                                                                        </tr>
+                                                                                                    </table>
+                                                                                                </td>
+                                                                                            </tr>
                                                                                             <tr style="height: 10%; width: 100%; width: 100%;">
                                                                                                 <td align="center">
                                                                                                     <table>
@@ -689,44 +678,10 @@
                                                                                                             <td>
                                                                                                                 <asp:DropDownList ID="ddlAcIs2" runat="server" CssClass="ddlDropDown" ToolTip="Manual Recon Type"
                                                                                                                     AutoPostBack="true">
-                                                                                                                    <asp:ListItem Value="--Select--" Text="--Select--"> </asp:ListItem>
-                                                                                                                    <asp:ListItem Value="1" Text="A"></asp:ListItem>
-                                                                                                                    <asp:ListItem Value="2" Text="I"></asp:ListItem>
+                                                                                                                    <asp:ListItem Value="" Text="--Select--"> </asp:ListItem>
+                                                                                                                    <asp:ListItem Value="A" Text="A"></asp:ListItem>
+                                                                                                                    <asp:ListItem Value="I" Text="I"></asp:ListItem>
                                                                                                                 </asp:DropDownList>
-                                                                                                            </td>
-                                                                                                        </tr>
-                                                                                                    </table>
-                                                                                                </td>
-                                                                                            </tr>
-                                                                                            <tr style="height: 10%; width: 100%; width: 100%;">
-                                                                                                <td align="center">
-                                                                                                    <table>
-                                                                                                        <tr>
-                                                                                                            <td style="font-size: 12px;">
-                                                                                                                Device Type
-                                                                                                            </td>
-                                                                                                        </tr>
-                                                                                                        <tr>
-                                                                                                            <td>
-                                                                                                                <asp:TextBox ID="txtDevice2" AutoCompleteType="Disabled" runat="server" Width="200px"
-                                                                                                                    CssClass="txtLargeTextBox" placeholder=""></asp:TextBox>
-                                                                                                            </td>
-                                                                                                        </tr>
-                                                                                                    </table>
-                                                                                                </td>
-                                                                                            </tr>
-                                                                                            <tr style="height: 10%; width: 100%; width: 100%;">
-                                                                                                <td align="center">
-                                                                                                    <table>
-                                                                                                        <tr>
-                                                                                                            <td style="font-size: 12px;">
-                                                                                                                Reference Number
-                                                                                                            </td>
-                                                                                                        </tr>
-                                                                                                        <tr>
-                                                                                                            <td>
-                                                                                                                <asp:TextBox ID="txtRef2" AutoCompleteType="Disabled" runat="server" Width="200px"
-                                                                                                                    CssClass="txtLargeTextBox" placeholder=""></asp:TextBox>
                                                                                                             </td>
                                                                                                         </tr>
                                                                                                     </table>
@@ -743,23 +698,6 @@
                                                                                                         <tr>
                                                                                                             <td>
                                                                                                                 <asp:TextBox ID="txtAcNo2" AutoCompleteType="Disabled" runat="server" Width="200px"
-                                                                                                                    CssClass="txtLargeTextBox" placeholder=""></asp:TextBox>
-                                                                                                            </td>
-                                                                                                        </tr>
-                                                                                                    </table>
-                                                                                                </td>
-                                                                                            </tr>
-                                                                                            <tr style="height: 10%; width: 100%; width: 100%;">
-                                                                                                <td align="center">
-                                                                                                    <table>
-                                                                                                        <tr>
-                                                                                                            <td style="font-size: 12px;">
-                                                                                                                IFSC Code
-                                                                                                            </td>
-                                                                                                        </tr>
-                                                                                                        <tr>
-                                                                                                            <td>
-                                                                                                                <asp:TextBox ID="txtifsc2" AutoCompleteType="Disabled" runat="server" Width="200px"
                                                                                                                     CssClass="txtLargeTextBox" placeholder=""></asp:TextBox>
                                                                                                             </td>
                                                                                                         </tr>
@@ -904,49 +842,89 @@
                                                                                                         <asp:CheckBox ID="chkRow1" CssClass="chkItem" runat="server" />
                                                                                                     </ItemTemplate>
                                                                                                 </asp:TemplateField>
-                                                                                                <asp:TemplateField HeaderText="TXN_UNIQUE_ID">
+                                                                                                <asp:TemplateField HeaderText="TXN_UNI_ID">
                                                                                                     <ItemTemplate>
                                                                                                         <asp:Label ID="lblTxnUniqueID" runat="server" Text='<%# Eval("TXN_UNIQUE_ID") %>' />
                                                                                                     </ItemTemplate>
                                                                                                 </asp:TemplateField>
-                                                                                                <asp:TemplateField HeaderText="VALUE DATE">
+                                                                                                <asp:TemplateField HeaderText="TXN_DESC">
                                                                                                     <ItemTemplate>
-                                                                                                        <asp:Label ID="lblValueDate" runat="server" Text='<%# Eval("VALUEDATE", "{0:dd-MMM-yy}") %>' />
+                                                                                                        <asp:Label ID="lblTxnDesc" runat="server" Text='<%# Eval("TXN_DESCRIPTION") %>' />
                                                                                                     </ItemTemplate>
                                                                                                 </asp:TemplateField>
-                                                                                                <asp:TemplateField HeaderText="DEBIT CREDIT">
+                                                                                                <asp:TemplateField HeaderText="TXN_IDENTIFIER">
                                                                                                     <ItemTemplate>
-                                                                                                        <asp:Label ID="lblDebitCredit" runat="server" Text='<%# Eval("DEBITCREDIT") %>' />
+                                                                                                        <asp:Label ID="lblTxnIdentifier" runat="server" Text='<%# Eval("TXN_IDENTIFIER") %>' />
                                                                                                     </ItemTemplate>
                                                                                                 </asp:TemplateField>
-                                                                                                <asp:TemplateField HeaderText="TXN DATE">
+                                                                                                <asp:TemplateField HeaderText="ACC_NO">
                                                                                                     <ItemTemplate>
-                                                                                                        <asp:Label ID="lblTxnDate" runat="server" Text='<%# Eval("TXN_DATE", "{0:dd-MMM-yy}") %>' />
+                                                                                                        <asp:Label ID="lblAccNO" runat="server" Text='<%# Eval("ACCOUNT_NO") %>' />
                                                                                                     </ItemTemplate>
                                                                                                 </asp:TemplateField>
-                                                                                                <asp:TemplateField HeaderText="PRODUCT">
+                                                                                                <asp:TemplateField HeaderText="TRANSACTION_STATUS">
                                                                                                     <ItemTemplate>
-                                                                                                        <asp:Label ID="lblProduct" runat="server" Text='<%# Eval("PRODUCT") %>' />
+                                                                                                        <asp:Label ID="lblTRANSACTION_STATUS" runat="server" Text='<%# Eval("TRANSACTION_STATUS") %>' />
                                                                                                     </ItemTemplate>
                                                                                                 </asp:TemplateField>
-                                                                                                <asp:TemplateField HeaderText="UTR NUMBER">
+                                                                                                <asp:TemplateField HeaderText="ACC_ISS">
                                                                                                     <ItemTemplate>
-                                                                                                        <asp:Label ID="lblRefNum" runat="server" Text='<%# Eval("REFNUM") %>' />
+                                                                                                        <asp:Label ID="lblAccIss" runat="server" Text='<%# Eval("ACQ_ISS_FLAG") %>' />
                                                                                                     </ItemTemplate>
                                                                                                 </asp:TemplateField>
-                                                                                                <asp:TemplateField HeaderText="AMOUNT">
+                                                                                                <asp:TemplateField HeaderText="TXN_DATE">
                                                                                                     <ItemTemplate>
-                                                                                                        <asp:Label ID="lblAmountSource" runat="server" Text='<%# Eval("AMOUNT_SOURCE") %>' />
+                                                                                                        <asp:Label ID="lblTxnDate" runat="server" Text='<%# Eval("VALUE_DATE", "{0:dd-MMM-yy}") %>' />
                                                                                                     </ItemTemplate>
                                                                                                 </asp:TemplateField>
-                                                                                                <asp:TemplateField HeaderText="ACCOUNT NO 1">
+                                                                                                <asp:TemplateField HeaderText="SETTLED_DATE">
                                                                                                     <ItemTemplate>
-                                                                                                        <asp:Label ID="lblAcNum1" runat="server" Text='<%# Eval("AC_NUM1") %>' />
+                                                                                                        <asp:Label ID="lblSettledDate" runat="server" Text='<%# Eval("TXN_SETTLED_DATE", "{0:dd-MMM-yy}") %>' />
                                                                                                     </ItemTemplate>
                                                                                                 </asp:TemplateField>
-                                                                                                <asp:TemplateField HeaderText="ACCOUNT NO 2">
+                                                                                                <asp:TemplateField HeaderText="TXN_AMOUNT">
                                                                                                     <ItemTemplate>
-                                                                                                        <asp:Label ID="lblAcNum2" runat="server" Text='<%# Eval("AC_NUM2") %>' />
+                                                                                                        <asp:Label ID="lblTxnAmount" runat="server" Text='<%# Eval("TXN_AMOUNT") %>' />
+                                                                                                    </ItemTemplate>
+                                                                                                </asp:TemplateField>
+                                                                                                <asp:TemplateField HeaderText="DEBIT_GL">
+                                                                                                    <ItemTemplate>
+                                                                                                        <asp:Label ID="lblDebitGL" runat="server" Text='<%# Eval("DEBIT_GL") %>' />
+                                                                                                    </ItemTemplate>
+                                                                                                </asp:TemplateField>
+                                                                                                <asp:TemplateField HeaderText="CREDIT_GL">
+                                                                                                    <ItemTemplate>
+                                                                                                        <asp:Label ID="lblCreditGL" runat="server" Text='<%# Eval("CREDIT_GL") %>' />
+                                                                                                    </ItemTemplate>
+                                                                                                </asp:TemplateField>
+                                                                                                <asp:TemplateField HeaderText="STATUS">
+                                                                                                    <ItemTemplate>
+                                                                                                        <asp:Label ID="lblStatus" runat="server" Text='<%# Eval("STATUS_CODE") %>' />
+                                                                                                    </ItemTemplate>
+                                                                                                </asp:TemplateField>
+                                                                                                <asp:TemplateField HeaderText="REMARKS">
+                                                                                                    <ItemTemplate>
+                                                                                                        <asp:Label ID="lblRemarks" runat="server" Text='<%# Eval("REMARKS") %>' />
+                                                                                                    </ItemTemplate>
+                                                                                                </asp:TemplateField>
+                                                                                                <%-- <asp:TemplateField HeaderText="Product_Name">
+                                                                                                    <ItemTemplate>
+                                                                                                        <asp:Label ID="lblProductName" runat="server" Text='<%# Eval("PRODUCT_NAME") %>' />
+                                                                                                    </ItemTemplate>
+                                                                                                </asp:TemplateField>--%>
+                                                                                                <asp:TemplateField HeaderText="DEBIT_CREDIT">
+                                                                                                    <ItemTemplate>
+                                                                                                        <asp:Label ID="lblDebitCredit" runat="server" Text='<%# Eval("Debit_Credit") %>' />
+                                                                                                    </ItemTemplate>
+                                                                                                </asp:TemplateField>
+                                                                                                <asp:TemplateField HeaderText="SFMS_BATCH_NO">
+                                                                                                    <ItemTemplate>
+                                                                                                        <asp:Label ID="lblBatchNo" runat="server" Text='<%# Eval("SFMS_BATCH_NO") %>' />
+                                                                                                    </ItemTemplate>
+                                                                                                </asp:TemplateField>
+                                                                                                <asp:TemplateField HeaderText="CHECKER_REMARKS">
+                                                                                                    <ItemTemplate>
+                                                                                                        <asp:Label ID="lblCHECKER_REMARKS" runat="server" Text='<%# Eval("CHECKER_REMARKS") %>' />
                                                                                                     </ItemTemplate>
                                                                                                 </asp:TemplateField>
                                                                                             </Columns>
@@ -959,52 +937,27 @@
                                                                                     <div id="Div2" runat="server" style="overflow: auto; position: relative; width: 1005px;
                                                                                         height: auto; text-align: center; border: 1px solid #2F90AF; display: flex; gap: 20px;
                                                                                         padding: 20px;">
-                                                                                        <!-- Left Side: Dropdowns and Textboxes (Split into Two Rows) -->
-                                                                                        <div style="flex: 1; display: flex; flex-direction: column; justify-content: center;
-                                                                                            align-items: center; gap: 20px; border-right: 1px solid #2F90AF; padding-right: 20px;">
-                                                                                            <!-- First Row: Dropdowns -->
-                                                                                            <div style="display: flex; justify-content: center; align-items: center; gap: 20px;">
-                                                                                                <asp:Label ID="lblDebit_GL" runat="server" Text="Debit_GL" CssClass="lbl" />
-                                                                                                <asp:DropDownList ID="ddlDebitGL1" runat="server" CssClass="ddlDropDown" ToolTip="Debit GL"
-                                                                                                    Width="150px" AutoPostBack="true">
-                                                                                                    <asp:ListItem Value="--Select--" Text="--Select--"> </asp:ListItem>
-                                                                                                </asp:DropDownList>
-                                                                                                <asp:Label ID="lblCreditGL" runat="server" Text="CREDIT_GL" CssClass="lbl" />
-                                                                                                <asp:TextBox ID="txtCreditGL" AutoCompleteType="Disabled" runat="server" Width="100px"
-                                                                                                    CssClass="txtSmallTextBox" placeholder=""></asp:TextBox>
+                                                                                        <div style="display: flex; flex-direction: column; gap: 20px; width: 100%;">
+                                                                                            <!-- First row of buttons -->
+                                                                                            <div style="display: flex; justify-content: center; gap: 20px;">
+                                                                                                <asp:Button ID="btnApiCall" runat="Server" Text="CBS Posting" CssClass="bluebtn135"
+                                                                                                    BackColor="Transparent" OnClick="btnApiCall_Click" BorderStyle="None" BorderColor="Transparent" />
+                                                                                                <asp:Button ID="btnAPITKN" runat="Server" Text="Token Call" CssClass="bluebtn135"
+                                                                                                    BackColor="Transparent" OnClick="btnApiTokenCall_Click" BorderStyle="None" BorderColor="Transparent" />
                                                                                             </div>
-                                                                                            <!-- Second Row: Textboxes -->
-                                                                                            <div style="display: flex; justify-content: center; align-items: center; gap: 20px;">
-                                                                                                <asp:Label ID="lblRemarks" runat="server" Text="Remarks" CssClass="lbl" />
-                                                                                                <asp:TextBox ID="txtRemarks" AutoCompleteType="Disabled" runat="server" Width="100px"
-                                                                                                    CssClass="txtSmallTextBox" placeholder=""></asp:TextBox>
-                                                                                            </div>
-                                                                                        </div>
-                                                                                        <!-- Right Side: File Upload and Buttons -->
-                                                                                        <div style="flex: 1; display: flex; flex-direction: column; justify-content: center;
-                                                                                            align-items: center; gap: 20px; padding-left: 20px;">
-                                                                                            <!-- File Upload Section -->
-                                                                                            <div style="display: flex; justify-content: center; align-items: center; gap: 20px;">
-                                                                                                <asp:FileUpload ID="fileUpload" runat="server" />
-                                                                                                <asp:Button ID="btnFileupload" runat="Server" Text="File Upload" CssClass="bluebtn135"
-                                                                                                    OnClick="BtnFileupload_Click" BackColor="Transparent" BorderStyle="None" BorderColor="Transparent" />
-                                                                                            </div>
-                                                                                            <!-- Buttons Section: Split into two rows -->
-                                                                                            <div style="display: flex; flex-direction: column; gap: 20px; width: 100%;">
-                                                                                                <!-- First row of buttons -->
-                                                                                                <div style="display: flex; justify-content: center; gap: 20px;">
-                                                                                                    <asp:Button ID="btnApiCall" runat="Server" Text="CBS Posting" CssClass="bluebtn135"
-                                                                                                        BackColor="Transparent" OnClick="btnApiCall_Click" BorderStyle="None" BorderColor="Transparent" />
-                                                                                                    <asp:Button ID="btnAPITKN" runat="Server" Text="Token Call" CssClass="bluebtn135"
-                                                                                                        BackColor="Transparent" OnClick="btnApiTokenCall_Click" BorderStyle="None" BorderColor="Transparent" />
-                                                                                                </div>
-                                                                                                <!-- Second row of buttons -->
-                                                                                                <div style="display: flex; justify-content: center; gap: 20px;">
-                                                                                                    <asp:Button ID="btnAPIINT" runat="Server" Text="API POST" CssClass="bluebtn135" BackColor="Transparent"
-                                                                                                        OnClick="btnApiIntCall_Click" BorderStyle="None" BorderColor="Transparent" />
-                                                                                                    <asp:Button ID="btnFileGen" runat="Server" Text="File Generation" CssClass="bluebtn135"
-                                                                                                        OnClick="BtnFileGenration_Click" BackColor="Transparent" BorderStyle="None" BorderColor="Transparent" />
-                                                                                                </div>
+                                                                                            <!-- Second row of buttons -->
+                                                                                            <div style="display: flex; justify-content: center; gap: 20px;">
+                                                                                                <asp:Button ID="btnAPIINT" runat="Server" Text="API POST" CssClass="bluebtn135" BackColor="Transparent"
+                                                                                                    OnClick="btnApiIntCall_Click" BorderStyle="None" BorderColor="Transparent" />
+                                                                                                <asp:UpdatePanel ID="UpdatePanel2" runat="server" UpdateMode="Always">
+                                                                                                    <ContentTemplate>
+                                                                                                        <asp:Button ID="btnFileGen" runat="Server" Text="File Generation" CssClass="bluebtn135"
+                                                                                                            OnClick="BtnFileGenration_Click" BackColor="Transparent" BorderStyle="None" BorderColor="Transparent" />
+                                                                                                    </ContentTemplate>
+                                                                                                    <Triggers>
+                                                                                                        <asp:PostBackTrigger ControlID="btnFileGen" />
+                                                                                                    </Triggers>
+                                                                                                </asp:UpdatePanel>
                                                                                             </div>
                                                                                         </div>
                                                                                     </div>
