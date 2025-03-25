@@ -446,6 +446,26 @@ namespace StarRecon
                         lblModeStatus.ForeColor = System.Drawing.Color.Red;
                     }
                 }
+                else if (ddlTxnType.SelectedValue == "36")
+                {
+                    objTask.Write("Reconciliation BtnGLRPTReconciliation_Click Started");
+                    DataTable dt = objTask.CHKRECPROCESS("GLRPT");
+                    if (dt.Rows.Count == 0)
+                    {
+                        objTask.GLRPTReconciliation(Session["FinId"].ToString(), ddlTxnType.SelectedItem.Text);
+
+                        lblModeStatus.Text = "GLRPT Reconciliation Process Completed Successfully";
+                        lblModeStatus.ForeColor = System.Drawing.Color.Green;
+                        objTask.Write("GLRPT Reconciliation BtnBRReconciliation_Click End");
+                    }
+                    else
+                    {
+                        btnReconcile.Visible = false;
+                        lblModeStatus.Text = "";
+                        lblModeStatus.Text = "Reconciliation Process Still Running";
+                        lblModeStatus.ForeColor = System.Drawing.Color.Red;
+                    }
+                }
                 else if (ddlTxnType.SelectedValue == "34")
                 {
                     objTask.Write("Reconciliation BtnBRReconciliation_Click Started");

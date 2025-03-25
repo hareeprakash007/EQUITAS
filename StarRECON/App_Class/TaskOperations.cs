@@ -6164,6 +6164,25 @@ namespace Recon_TaskOperations
                 DAL.ExecuteDML("PROC_TRS_Reconciliation", CommandType.StoredProcedure, Param);
             }
         }
+        //// GLRPTRecon
+        public void GLRPTReconciliation(string FinId, string txntype)
+        {
+            if (HttpContext.Current.Session["General_DB"].ToString() == "1")
+            {
+                OracleDAL DAL = new OracleDAL(HttpContext.Current.Session);
+                OracleParameter[] Param = new OracleParameter[2];
+                Param[0] = new OracleParameter("P_FIN_ID", FinId);
+                Param[1] = new OracleParameter("P_RECON_TYPE", txntype);
+                DAL.ExecuteDML("PROC_GLRPT_RECONCILIATION", CommandType.StoredProcedure, Param);
+            }
+            else
+            {
+                SqlDAL DAL = new SqlDAL(HttpContext.Current.Session);
+                SqlParameter[] Param = new SqlParameter[1];
+                Param[0] = new SqlParameter("@FIN_ID", FinId);
+                DAL.ExecuteDML("PROC_GLRPT_RECONCILIATION", CommandType.StoredProcedure, Param);
+            }
+        }
         public void MFCOLLrecollication(string FinId, string txntype)
         {
             if (HttpContext.Current.Session["General_DB"].ToString() == "1")
