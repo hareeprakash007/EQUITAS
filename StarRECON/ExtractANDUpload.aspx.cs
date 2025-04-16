@@ -2886,6 +2886,9 @@ namespace StarRecon
                         rejectedString = string.Join(",", rjFiles);
                     }
                     _items.Except(list).ToList();
+
+                    _items = _items.Where(f => !f.StartsWith("GL007_Report")).ToList();
+ 
                     lstFiles = DoFileNameAndFileConversionAPI(_items);
 
                     //  ---  File name conversion & file conversion -- Ended
@@ -3259,11 +3262,13 @@ namespace StarRecon
                                         {
                                             Files[0, i] = Filename.Trim().ToUpper();
                                             Files[1, i] = "File Saved Successfully";
+                                            File.Delete(browsepath + Filename);
                                         }
                                         else
                                         {
                                             Files[0, i] = Filename.Trim().ToUpper();
                                             Files[1, i] = "File Saved Successfully";
+                                            File.Delete(browsepath + Filename);
                                         }
 
                                     }

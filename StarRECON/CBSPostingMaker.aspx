@@ -74,6 +74,12 @@
             margin-top: 20px; /* Adjust as needed */
         }
     </style>
+    <%-- <script type="text/javascript" language="javascript">
+
+        setTimeout(function () {
+            window.location.href = "YourRedirectPage.aspx"; // Replace with the desired redirect URL
+        }, 2000); 
+    </script>--%>
     <script type="text/javascript" language="javascript">
         function pageLoad() {
         $("#<%= txtStartTxnDate.ClientID %>").unbind();
@@ -179,6 +185,16 @@
             var fileInput = document.getElementById('<%= fuExcelUpload.ClientID %>');
             if (fileInput.value == "") {
                 alert("Please select a file to upload.");
+                return false;
+            }
+            return true;
+        }
+    </script>
+    <script type="text/javascript">
+        function isNumberKey(evt) {
+            var charCode = evt.which ? evt.which : evt.keyCode;
+            // Allow only numbers (ASCII 48 to 57) or backspace (ASCII 8)
+            if (charCode < 48 || charCode > 57) {
                 return false;
             }
             return true;
@@ -314,7 +330,7 @@
                                                             <td>
                                                                 <asp:DropDownList ID="ddlIssAcq" runat="server" CssClass="ddlDropDown" ToolTip="Manual Recon Type"
                                                                     AutoPostBack="true">
-                                                                    <asp:ListItem Value="--Select--" Text="--Select--"> </asp:ListItem>
+                                                                    <asp:ListItem Value="" Text="--Select--"> </asp:ListItem>
                                                                     <asp:ListItem Value="1" Text="A"></asp:ListItem>
                                                                     <asp:ListItem Value="2" Text="I"></asp:ListItem>
                                                                 </asp:DropDownList>
@@ -416,9 +432,7 @@
         </div>
         <!-- Right Content Area -->
         <div class="right-container">
-          
             <table class="ContainerWrapper" cellpadding="2" cellspacing="0" width="100%">
-               
                 <tbody>
                     <tr class="ContainerHeader">
                         <td align="center">
@@ -442,6 +456,10 @@
                             <table class="Container" cellpadding="0" cellspacing="4" width="100%" height="100%">
                                 <tr>
                                     <td align="center" valign="top">
+                                    <asp:HiddenField ID="HiddenField1" runat="server" />
+                                    <asp:HiddenField ID="HiddenField2" runat="server" />
+                                    <asp:HiddenField ID="HiddenField3" runat="server" />
+                                    <asp:HiddenField ID="HiddenField4" runat="server" />
                                         <div id="divTxnRootGrid" style="overflow: auto; width: 1100px; height: 350px; text-align: left;">
                                             <asp:GridView ID="GridSearch" runat="server" AutoGenerateColumns="false" CssClass="mGrid"
                                                 CellPadding="4" ShowHeaderWhenEmpty="true" GridLines="Vertical" AllowPaging="false"
@@ -496,7 +514,6 @@
                                                         <ItemTemplate>
                                                             <asp:Label ID="lblDebitGL" runat="server" Visible="false" />
                                                             <asp:DropDownList ID="ddlDebitGL" runat="server" Visible="false">
-                                                               
                                                             </asp:DropDownList>
                                                         </ItemTemplate>
                                                     </asp:TemplateField>
@@ -504,11 +521,11 @@
                                                         <ItemTemplate>
                                                             <asp:Label ID="lblCreditGL" runat="server" Visible="false" />
                                                             <asp:DropDownList ID="ddlCreditGL" runat="server" Visible="false">
-                                                               
                                                             </asp:DropDownList>
+                                                            <asp:TextBox ID="txt_CREDIT_GL" runat="server" MaxLength="12" onkeypress="return isNumberKey(event);"
+                                                                Visible="false"></asp:TextBox>
                                                         </ItemTemplate>
                                                     </asp:TemplateField>
-                                                   
                                                     <asp:TemplateField HeaderText="DEB_CRE">
                                                         <ItemTemplate>
                                                             <asp:Label ID="lblDebCre" runat="server" Text='<%# Eval("Debit_Credit") %>' />
@@ -546,7 +563,8 @@
                                                     </asp:TemplateField>
                                                     <asp:TemplateField HeaderText="REMARKS">
                                                         <ItemTemplate>
-                                                            <asp:TextBox ID="txtRemarks" runat="server" Text='<%# Eval("REMARKS") %>' CssClass="form-control"></asp:TextBox>
+                                                            <asp:Label ID="lblRemarks" runat="server" Visible="false" />
+                                                            <asp:TextBox ID="txtRemarks" runat="server" Text='<%# Eval("REMARKS") %>' MaxLength="40"  CssClass="form-control"></asp:TextBox>
                                                         </ItemTemplate>
                                                     </asp:TemplateField>
                                                 </Columns>
@@ -560,7 +578,6 @@
                             </table>
                         </td>
                     </tr>
-                  
                     <tr>
                         <td>
                             <br />
@@ -568,7 +585,7 @@
                     </tr>
                     <tr class="add-gap">
                         <td class="button-container">
-                            <asp:Button ID="btnCbsPosting" runat="Server" Text="CBS Posting" CssClass="bluebtn135"
+                            <asp:Button ID="btnCbsPosting" runat="Server" Text="CBS Initiate" CssClass="bluebtn135"
                                 OnClick="btnCbsPosting_Click" BackColor="Transparent" BorderStyle="None" BorderColor="Transparent" />
                             <asp:UpdatePanel ID="UpdatePanel3" runat="server" UpdateMode="Always">
                                 <ContentTemplate>
@@ -596,7 +613,7 @@
                             <asp:UpdatePanel ID="UpdatePanel1" runat="server" UpdateMode="Always">
                                 <ContentTemplate>
                                     <asp:Button ID="btnFileGen" runat="Server" Text="File Generation" CssClass="bluebtn135"
-                                        OnClick="BtnFileGenration_Click" Enabled="false" BackColor="Transparent" BorderStyle="None"
+                                        OnClick="BtnFileGenration_Click" Visible="false" BackColor="Transparent" BorderStyle="None"
                                         BorderColor="Transparent" />
                                 </ContentTemplate>
                                 <Triggers>

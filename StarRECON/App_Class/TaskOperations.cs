@@ -24546,6 +24546,7 @@ namespace Recon_TaskOperations
         {
             try
             {
+                string endpos1 = string.Empty;
                 Write("Extraction->BL->FileValidation->Start");
                 DataTable dtFileName = new DataTable();
                 Qry = "Select A.FIN_ID, A.IP_CHECK_CYCLE,A.IP_CYCLE_STARTPOS,A.IP_CYCLE_END, ENTITY_ID,SOURCE_ID,DT_FILENAME_IN,DT_INPUT_FORMAT,DT_OUTPUT_FORMAT,DT_STARTPOS,DT_FLDPLACE,DT_DELIMETER,DT_REC_DESC,DT_IDENTIFIER,DT_CONTAIN_LINE,DT_READLINES_LIMIT,IP_FILENAME_IN,IP_FILE_IDENTIFIER,IP_STARTPOS,IP_LEN,IP_FLDPLACE,IP_DELIMETER,IP_REC_DESC,IP_CONTAIN_LINE,IP_READLINES_LIMIT,UPPER(REPLACE(IP_EXTENSION,'.','')) AS IP_EXTENSION,IP_CHECK_DB,IP_DB_NAME,IP_DB_FLD,UPPER(OP_FILE_IDENTIFIER) AS OP_FILE_IDENTIFIER,OP_STARTPOS,UPPER(REPLACE(OP_EXTENSION,'.','')) AS OP_EXTENSION,(Select TXN_VIEWER_FLAG from recon_entity where entity_id=a.entity_id and FIN_ID IN (SELECT FIN_ID FROM RECON_FINANCIAL WHERE FIN_ID='" + HttpContext.Current.Session["FinId"].ToString() + "' OR PFIN_ID='" + HttpContext.Current.Session["FinId"].ToString() + "')) as TXN_VIEWER_FLAG from RECON_ENTITY_FILE_CONFIG A WHERE A.FIN_ID IN (SELECT FIN_ID FROM RECON_FINANCIAL WHERE FIN_ID='" + HttpContext.Current.Session["FinId"].ToString() + "' OR PFIN_ID='" + HttpContext.Current.Session["FinId"].ToString() + "')";
@@ -24646,8 +24647,23 @@ namespace Recon_TaskOperations
                                         dr["DT_STARTPOS"] = Convert.ToInt16(dr["DT_STARTPOS"].ToString()) + endpos;
                                         dr["IP_FILE_IDENTIFIER"] = dr["IP_FILE_IDENTIFIER"] + branch;
                                     }
-                                   
-                                    
+
+                                    if (dr["IP_CYCLE_END"].ToString().ToUpper() == "." && SubLst.FileName.Contains("SFMS_NEFTDEBITCREDITSUMMARYDETAIL_"))
+                                    {
+
+                                        int startIndex = 4;
+                                        int d = 10;
+                                        int endIndex = SubLst.FileName.LastIndexOf(dr["IP_CYCLE_END"].ToString());
+                                        int endpos = (endIndex + 1) - startIndex;
+                                        endpos1 = SubLst.FileName.Substring(34, 4);
+                                        //string d1 = SubLst.FileName.Substring(39, 10);
+
+                                        string startPos = SubLst.FileName.Substring(Convert.ToInt32((dr["IP_CYCLE_STARTPOS"]).ToString()));
+
+                                        string endswith = startPos.IndexOf(dr["IP_CYCLE_END"].ToString()).ToString();
+
+                                        // SubLst.OutFileName = dr["OP_FILE_IDENTIFIER"].ToString() + SubLst.FileName.Substring(Convert.ToInt32(dr["IP_CYCLE_STARTPOS"].ToString()), Convert.ToInt32(endswith) + 1).ToString() + endpos1 + dr["OP_EXTENSION"].ToString();
+                                    }
 
                                     if (dr["IP_CYCLE_END"].ToString().ToUpper() == "_" && SubLst.FileName.Contains("AOF_VR_") && dr["IP_FILE_IDENTIFIER"].ToString().ToUpper() == "AOF_VR_")
                                     {
@@ -24788,7 +24804,9 @@ namespace Recon_TaskOperations
                                                     string endswith = startPos.IndexOf(dr["IP_CYCLE_END"].ToString()).ToString();
                                                     if (dr["IP_CYCLE_END"].ToString().ToUpper() == ".")
                                                     {
-                                                        SubLst.OutFileName = dr["OP_FILE_IDENTIFIER"].ToString() + SubLst.FileDate.Replace("/", "").Replace(".", "").ToUpper() + SubLst.FileName.Substring(Convert.ToInt32(dr["IP_CYCLE_STARTPOS"].ToString()), Convert.ToInt32(endswith) + 1).ToString() + dr["OP_EXTENSION"].ToString();
+                                                        //SubLst.OutFileName = dr["OP_FILE_IDENTIFIER"].ToString() + SubLst.FileDate.Replace("/", "").Replace(".", "").ToUpper() + SubLst.FileName.Substring(Convert.ToInt32(dr["IP_CYCLE_STARTPOS"].ToString()), Convert.ToInt32(endswith) + 1).ToString() + dr["OP_EXTENSION"].ToString();
+                                                        SubLst.OutFileName = dr["OP_FILE_IDENTIFIER"].ToString() + SubLst.FileDate.Replace("/", "").Replace(".", "").ToUpper() + SubLst.FileName.Substring(Convert.ToInt32(dr["IP_CYCLE_STARTPOS"].ToString()), Convert.ToInt32(endswith) + 1).ToString() + endpos1 + "." + dr["OP_EXTENSION"].ToString();
+                                                          
 
 
                                                     }

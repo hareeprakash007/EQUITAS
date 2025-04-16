@@ -213,7 +213,34 @@ var inputList = GridView.getElementsByTagName("input");
 			//var remark = $("input[id*=remark]"); 
 			var remark = row.cells[11].children[0].value;
 			var rowIndex = row.rowIndex - 1;
-			if (DRCR == "C") 
+            //added Amount_source,amount_settlement
+            if (entity_val == 'NEFTRBI')
+            {
+              if (DRCR == "C") 
+              {
+                Amount = parseFloat(row.cells[7].innerText);
+
+                 if (Amount == 0) {
+                   Amount = parseFloat(row.cells[7].innerText);
+                   DRCR = "D";
+                   console.log(Amount, DRCR);
+                }
+              } 
+              else if (DRCR == "D")
+              {
+
+               Amount = parseFloat(row.cells[6].innerText);
+              if (Amount == 0)
+               {
+                 Amount = parseFloat(row.cells[6].innerText);
+                 DRCR = "C";
+                 console.log(Amount, DRCR);
+               }
+              }
+
+            }
+            ///end
+			else if (DRCR == "C") 
 			{
 				Amount = parseFloat(row.cells[6].innerText);
 				if (Amount == 0) 
