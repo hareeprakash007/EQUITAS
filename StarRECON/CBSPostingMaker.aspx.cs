@@ -31,18 +31,20 @@ namespace StarRECON
                 if (!IsPostBack)
                 {
                     DisableControl1();
+                    //ObjCbsPosting.BindGridTxn(GridSearch);
 
                 }
                 else
                 {
-
+                   
                 }
+
             }
             catch (Exception ex)
             {
                 if (!ex.Message.Contains("Thread was being aborted"))
                 {
-                    //ObjLiabilityCBSposting.Write("Liability Posting Screen:- Exception: " + ex.Message, Session["LogFileName"].ToString());
+                   
                 }
             }
         }
@@ -60,19 +62,20 @@ namespace StarRECON
             txtAccNO.Enabled = false;
             TxtIfscCode.Enabled = false;
             btnFilterSearch.Visible = false;
+            btnFileGen.Visible = false;
         }
         private void EnableControl()
         {
             //ddlDebitGL.Enabled = true;
             ddlTransactionStatus.Enabled = true;
-            ddlIssAcq.Enabled = true;
-            txtStartTxnDate.Enabled = true;
+            //ddlIssAcq.Enabled = true;
+            //txtStartTxnDate.Enabled = true;
             txtTxnDate.Enabled = true;
             ddlEntryType.Enabled = true;
-            txtDeviceType.Enabled = true;
-            txtRefNUm.Enabled = true;
-            txtAccNO.Enabled = true;
-            TxtIfscCode.Enabled = true;
+            //txtDeviceType.Enabled = true;
+            //txtRefNUm.Enabled = true;
+            //txtAccNO.Enabled = true;
+            //TxtIfscCode.Enabled = true;
             btnFilterSearch.Visible = true;
         }
         protected void ddlProductName_SelectedIndexChanged(object sender, EventArgs e)
@@ -80,9 +83,6 @@ namespace StarRECON
             if (ddlProductName.SelectedItem.Text == "N_NEFT")
             {
                 EnableControl();
-                //ObjCbsPosting.BindDebitGL(ddlDebitGL1, Session["FinId"].ToString(), PageName, ddlProductName.SelectedItem.Text);
-                //ObjCbsPosting.BindCreditGL(ddlCreditGL1, Session["FinId"].ToString(), PageName, ddlProductName.SelectedItem.Text);
-
                 ObjCbsPosting.Write("LOG ,'" + ddlProductName.SelectedItem.Text.ToString() + "'", Session["LogFileName"].ToString());
             }
         }
@@ -91,76 +91,115 @@ namespace StarRECON
         {
             if (e.Row.RowType == DataControlRowType.DataRow)
             {
-
-                string debitGL = DataBinder.Eval(e.Row.DataItem, "DEBIT_GL") as string;
-                string creditGL = DataBinder.Eval(e.Row.DataItem, "CREDIT_GL") as string;
-
-                var lblDebitGL = e.Row.FindControl("lblDebitGL") as Label;
-                var ddlDebitGL = e.Row.FindControl("ddlDebitGL") as DropDownList;
-
-                var lblCreditGL = e.Row.FindControl("lblCreditGL") as Label;
-                var ddlCreditGL = e.Row.FindControl("ddlCreditGL") as DropDownList;
-
-                // Find controls in the current row
-                Label lblTxnDesc = (Label)e.Row.FindControl("lblTxnDesc");
-                //Label lblDebitGL = (Label)e.Row.FindControl("lblDebitGL");
-                //DropDownList ddlDebitGL = (DropDownList)e.Row.FindControl("ddlDebitGL");
-                //Label lblCreditGL = (Label)e.Row.FindControl("lblCreditGL");
-                //DropDownList ddlCreditGL = (DropDownList)e.Row.FindControl("ddlCreditGL");
-
-                // Check TXN_DESCRIPTION value
-                if (lblTxnDesc.Text == "EOD" || lblTxnDesc.Text == "SOD")
+                if (ddlEntryType.SelectedItem.Value == "MNSB")
                 {
+                    string debitGL = DataBinder.Eval(e.Row.DataItem, "DEBIT_GL") as string;
+                    string creditGL = DataBinder.Eval(e.Row.DataItem, "CREDIT_GL") as string;
 
+                    var lblDebitGL = e.Row.FindControl("lblDebitGL") as Label;
+                    var ddlDebitGL = e.Row.FindControl("ddlDebitGL") as DropDownList;
 
-                    // Set the visibility of the DEBIT_GL controls
-                    if (!string.IsNullOrEmpty(debitGL))
+                    var lblCreditGL = e.Row.FindControl("lblCreditGL") as Label;
+                    var ddlCreditGL = e.Row.FindControl("ddlCreditGL") as DropDownList;
+
+                    
+                    Label lblTxnDesc = (Label)e.Row.FindControl("lblTxnDesc");
+                    if (lblTxnDesc.Text == "EOD" || lblTxnDesc.Text == "SOD")
                     {
-                        // If DEBIT_GL has data, show the Label with data
+                        if (!string.IsNullOrEmpty(debitGL))
+                        {
+                            lblDebitGL.Visible = true;
+                            lblDebitGL.Text = debitGL; 
+                        }
+                        if (!string.IsNullOrEmpty(creditGL))
+                        {
+                            lblCreditGL.Visible = true;
+                            lblCreditGL.Text = creditGL;
+                        }
+                        if (ddlDebitGL != null && string.IsNullOrEmpty(debitGL))
+                        {
+                            ObjCbsPosting.BindDebitGL(ddlDebitGL, Session["FinId"].ToString(), PageName, ddlProductName.SelectedItem.Text);
+                            ddlDebitGL.Visible = true;
+                        }
+
+                        if (ddlCreditGL != null && string.IsNullOrEmpty(creditGL))
+                        {
+                            ObjCbsPosting.BindCreditGL(ddlCreditGL, Session["FinId"].ToString(), PageName, ddlProductName.SelectedItem.Text);
+                            ddlCreditGL.Visible = true;
+                        }
+                    }
+                    else
+                    {
                         lblDebitGL.Visible = true;
-                        lblDebitGL.Text = debitGL;  // Bind the value to the Label
-                    }
-                    
-
-                    // Set the visibility of the CREDIT_GL controls
-                    if (!string.IsNullOrEmpty(creditGL))
-                    {
-                        // If CREDIT_GL has data, show the Label with data
                         lblCreditGL.Visible = true;
-                        lblCreditGL.Text = creditGL;  // Bind the value to the Label
+                        ddlDebitGL.Visible = false;
+                        ddlCreditGL.Visible = false;
                     }
-                    
-
-                    // Optionally: Add DropDownLists visibility or bind them if needed
-                    if (ddlDebitGL != null && string.IsNullOrEmpty(debitGL))
-                    {
-                        // Bind the DropDownList if DEBIT_GL is empty (or for a different condition)
-                        // Example of binding DropDownList (you can bind it as per your requirement)
-                        ObjCbsPosting.BindDebitGL(ddlDebitGL, Session["FinId"].ToString(), PageName, ddlProductName.SelectedItem.Text);
-                        ddlDebitGL.Visible = true;
-                    }
-
-                    if (ddlCreditGL != null && string.IsNullOrEmpty(creditGL))
-                    {
-                        // Bind the DropDownList if CREDIT_GL is empty (or for a different condition)
-                        ObjCbsPosting.BindCreditGL(ddlCreditGL, Session["FinId"].ToString(), PageName, ddlProductName.SelectedItem.Text);
-                        ddlCreditGL.Visible = true;
-                    }
-                    //// Show dropdowns and hide labels
-                    //ddlDebitGL.Visible = true;
-                    //ddlCreditGL.Visible = true;
-                    //ObjCbsPosting.BindDebitGL(ddlDebitGL, Session["FinId"].ToString(), PageName, ddlProductName.SelectedItem.Text);
-                    //ObjCbsPosting.BindCreditGL(ddlCreditGL, Session["FinId"].ToString(), PageName, ddlProductName.SelectedItem.Text);
-                    //lblDebitGL.Visible = false;
-                    //lblCreditGL.Visible = false;
                 }
-                else
+                else if (ddlEntryType.SelectedItem.Value == "NORMAL")
                 {
-                    // Show labels and hide dropdowns
-                    lblDebitGL.Visible = true;
-                    lblCreditGL.Visible = true;
-                    ddlDebitGL.Visible = false;
-                    ddlCreditGL.Visible = false;
+                    string debitGL = DataBinder.Eval(e.Row.DataItem, "DEBIT_GL") as string;
+                    string creditGL = DataBinder.Eval(e.Row.DataItem, "CREDIT_GL") as string;
+                    string ApiRemarks = DataBinder.Eval(e.Row.DataItem, "REMARKS") as string;
+
+                    var lblDebitGL = e.Row.FindControl("lblDebitGL") as Label;
+                    var ddlDebitGL = e.Row.FindControl("ddlDebitGL") as DropDownList;
+
+                    var lblCreditGL = e.Row.FindControl("lblCreditGL") as Label;
+                    var TextCreditGL = e.Row.FindControl("txt_CREDIT_GL") as TextBox;
+
+                    var lblRemarks = e.Row.FindControl("lblRemarks") as Label;
+                    var TextRemarks = e.Row.FindControl("txtRemarks") as TextBox;
+
+                    string TXN_TYPE = ddlEntryType.Text;
+
+                    if (TXN_TYPE == "NORMAL")
+                    {
+                        if (!string.IsNullOrEmpty(debitGL))
+                        {
+                            lblDebitGL.Visible = true;
+                            lblDebitGL.Text = debitGL;
+                        }
+
+
+
+                        if (!string.IsNullOrEmpty(creditGL))
+                        {
+
+                            lblCreditGL.Visible = true;
+                            lblCreditGL.Text = creditGL;
+                        }
+
+                        if (!string.IsNullOrEmpty(ApiRemarks))
+                        {
+
+                            lblRemarks.Visible = true;
+                            lblRemarks.Text = ApiRemarks;
+                            TextRemarks.Visible = false;
+                        }
+
+
+
+                        if (ddlDebitGL != null && string.IsNullOrEmpty(debitGL))
+                        {
+
+                            ObjCbsPosting.BindDebitGL(ddlDebitGL, Session["FinId"].ToString(), PageName, ddlProductName.SelectedItem.Text);
+                            ddlDebitGL.Visible = true;
+                        }
+
+                        if (TextCreditGL != null && string.IsNullOrEmpty(creditGL))
+                        {
+                            TextCreditGL.Visible = true;
+                        }
+
+                    }
+                    //else
+                    //{                        
+                    //    lblDebitGL.Visible = true;
+                    //    lblCreditGL.Visible = true;
+                    //    ddlDebitGL.Visible = false;
+                    //    TextCreditGL.Visible = false;
+                    //}
                 }
             }
         }
@@ -172,17 +211,17 @@ namespace StarRECON
         {
             if (ddlTransactionStatus.SelectedItem.Text == "TO Be Authorize")
             {
-                btnFileGen.Enabled = false;
+                btnFileGen.Visible = false;
                 btnCbsPosting.Visible = false;
             }
             else if (ddlTransactionStatus.SelectedItem.Text == "Authorized")
             {
-                btnFileGen.Enabled = true;
+                btnFileGen.Visible = true;
                 btnCbsPosting.Visible = false;
             }
             else if (ddlTransactionStatus.SelectedItem.Value == "")
             {
-                btnFileGen.Enabled = true;
+                btnFileGen.Visible = false;
                 btnCbsPosting.Visible = true;
             }
         }
@@ -190,14 +229,32 @@ namespace StarRECON
         protected void btnSearch_Click(object sender, EventArgs e)
         {
             DataTable dt = new DataTable();
-
-            if (ddlTransactionStatus.SelectedItem.Value != "")
+            string errorMessage = "";
+            if (string.IsNullOrEmpty(ddlEntryType.SelectedItem.Value))
             {
-                dt = ObjCbsPosting.gridPopulateTxnStatus(GridSearch, "F2", "", txtStartTxnDate.Text, txtTxnDate.Text, txtRefNUm.Text, txtAccNO.Text, ddlProductName.SelectedItem.Text, "", TxtIfscCode.Text, ddlEntryType.SelectedItem.Text, "", ddlTransactionStatus.SelectedItem.Value);
+                errorMessage += "Please select an Transaction Type.<br/>";
+            }
+            if (string.IsNullOrEmpty(txtTxnDate.Text))
+            {
+                errorMessage += "Please enter a Transaction Date.<br/>";
+            }
+            if (!string.IsNullOrEmpty(errorMessage))
+            {
+                lblMsg.Text = errorMessage;
+                lblMsg.Visible = true;
             }
             else
             {
-                dt = ObjCbsPosting.gridPopulateFileGenMakerNew(GridSearch, "F2", "", txtStartTxnDate.Text, txtTxnDate.Text, txtRefNUm.Text, txtAccNO.Text, ddlProductName.SelectedItem.Text, "", TxtIfscCode.Text, ddlEntryType.SelectedItem.Text, "", ddlTransactionStatus.SelectedItem.Value);
+                if (ddlTransactionStatus.SelectedItem.Value != "")
+                {
+                    dt = ObjCbsPosting.gridPopulateTxnStatus(GridSearch, "F2", "", txtStartTxnDate.Text, txtTxnDate.Text, txtRefNUm.Text, txtAccNO.Text, ddlProductName.SelectedItem.Text, "", TxtIfscCode.Text, ddlEntryType.SelectedItem.Text, "", ddlTransactionStatus.SelectedItem.Value);
+                    lblMsg.Text = "";
+                }
+                else
+                {
+                    dt = ObjCbsPosting.gridPopulateFileGenMakerNew(GridSearch, "F2", "", txtStartTxnDate.Text, txtTxnDate.Text, txtRefNUm.Text, txtAccNO.Text, ddlProductName.SelectedItem.Text, "", TxtIfscCode.Text, ddlEntryType.SelectedItem.Text, "", ddlTransactionStatus.SelectedItem.Value);
+                    lblMsg.Text = "";
+                }
             }
         }
         private void ShowMsgg(string Msg)
@@ -218,97 +275,149 @@ namespace StarRECON
             string txnDate = "";
             string Debit_GL = string.Empty;
             string Credit_GL = string.Empty;
-            //foreach (GridViewRow rows in GridSearch.Rows)
-            //{
-            //    CheckBox chkSelect = (CheckBox)rows.FindControl("chkRow1");
+            string TXN_TYPE = ddlEntryType.Text;
+            bool isSelected = false;
 
-            //    if (chkSelect != null && chkSelect.Checked)
-            //    {
-            //        string TxnDesc = ((Label)rows.FindControl("lblTxnDesc")).Text;
-
-            //        if (TxnDesc == "EOD" || TxnDesc == "SOD")
-            //        {
-            //            lblDebit_GL.Enabled = true;
-            //            ddlDebitGL1.Enabled = true;
-            //            lblCreditGL.Enabled = true;
-            //            txtCreditGL.Enabled = true;
-            //        }
-            //    }
-            //}
             foreach (GridViewRow row in GridSearch.Rows)
             {
                 CheckBox chkSelect = (CheckBox)row.FindControl("chkRow1");
 
                 if (chkSelect != null && chkSelect.Checked)
                 {
-                    string TxnUniqueID = string.Empty;
-                    TxnUniqueID = ((Label)row.FindControl("lblTxnUniqueID")).Text;
-                    string TxnDesc = ((Label)row.FindControl("lblTxnDesc")).Text;
-                    if (TxnUniqueID == "")
+                    isSelected = true;
+                    break;
+                }
+            }
+            if (!isSelected)
+            {
+                ShowMsgg("Please select at least one transaction to process^.");
+                return; // Stop the execution here
+            }
+
+            if (TXN_TYPE == "MNSB")
+            {
+                foreach (GridViewRow row in GridSearch.Rows)
+                {
+                    CheckBox chkSelect = (CheckBox)row.FindControl("chkRow1");
+
+                    if (chkSelect != null && chkSelect.Checked)
                     {
-                        if (TxnDesc == "CA DIFF")
+                        string TxnUniqueID = string.Empty;
+                        TxnUniqueID = ((Label)row.FindControl("lblTxnUniqueID")).Text;
+                        string TxnDesc = ((Label)row.FindControl("lblTxnDesc")).Text;
+                        if (TxnUniqueID == "")
                         {
-                            string uniqueID = "DIF" + DateTime.Now.ToString("yyyyMMddHHmmss") + "_" + Guid.NewGuid().ToString("N").Substring(0, 6);
-                            TxnUniqueID = uniqueID;
+                            if (TxnDesc == "CA DIFF")
+                            {
+                                string uniqueID = "DIF" + DateTime.Now.ToString("yyyyMMddHHmmss") + "_" + Guid.NewGuid().ToString("N").Substring(0, 6);
+                                TxnUniqueID = uniqueID;
+                            }
                         }
-                    }
-                    string TxnIdentifier = ((Label)row.FindControl("lblTxnIdentifier")).Text;
-                    string AccNO = ((Label)row.FindControl("lblAccNO")).Text;
-                    string TxnStatus = ((Label)row.FindControl("lblTxnStatus")).Text;
-                    string Acc_Iss = ((Label)row.FindControl("lblAccIss")).Text;
-                    string Deb_Cre = ((Label)row.FindControl("lblDebCre")).Text;
-                    string TxnDate = ((Label)row.FindControl("lblTxnDate")).Text;
-                    string SettledDate = ((Label)row.FindControl("lblSettledDate")).Text;
-                    string TxnAmount = ((Label)row.FindControl("lblTxnAmount")).Text;
-                    string SfmsBNO = ((Label)row.FindControl("lblSfmsBatchNO")).Text;
-                    string Status = ((Label)row.FindControl("lblStatus_CODE")).Text;
-                    string Remarks = ((TextBox)row.FindControl("txtRemarks")).Text;
-                    string CbsPostingUniqueID = ((Label)row.FindControl("lblCbsPostingUniqueID")).Text;
+                        string TxnIdentifier = ((Label)row.FindControl("lblTxnIdentifier")).Text;
+                        string AccNO = ((Label)row.FindControl("lblAccNO")).Text;
+                        string TxnStatus = ((Label)row.FindControl("lblTxnStatus")).Text;
+                        string Acc_Iss = ((Label)row.FindControl("lblAccIss")).Text;
+                        string Deb_Cre = ((Label)row.FindControl("lblDebCre")).Text;
+                        string TxnDate = ((Label)row.FindControl("lblTxnDate")).Text;
+                        string SettledDate = ((Label)row.FindControl("lblSettledDate")).Text;
+                        string TxnAmount = ((Label)row.FindControl("lblTxnAmount")).Text;
+                        string SfmsBNO = ((Label)row.FindControl("lblSfmsBatchNO")).Text;
+                        string Status = ((Label)row.FindControl("lblStatus_CODE")).Text;
+                        string Remarks = ((TextBox)row.FindControl("txtRemarks")).Text;
+                        string CbsPostingUniqueID = ((Label)row.FindControl("lblCbsPostingUniqueID")).Text;
 
-                    if (TxnDesc == "SOD" || TxnDesc == "EOD")
-                    {
-                        DropDownList ddlDebitGL = (DropDownList)row.FindControl("ddlDebitGL");
-                        DropDownList ddlCreditGL = (DropDownList)row.FindControl("ddlCreditGL");
-
-                        if (ddlDebitGL != null && ddlCreditGL != null)
+                        if (TxnDesc == "SOD" || TxnDesc == "EOD")
                         {
-                            Debit_GL = ddlDebitGL.SelectedItem.Value;
-                            Credit_GL = ddlCreditGL.SelectedItem.Value;
+                            DropDownList ddlDebitGL = (DropDownList)row.FindControl("ddlDebitGL");
+                            DropDownList ddlCreditGL = (DropDownList)row.FindControl("ddlCreditGL");
+
+                            if (ddlDebitGL != null && ddlCreditGL != null)
+                            {
+                                Debit_GL = ddlDebitGL.SelectedItem.Value;
+                                Credit_GL = ddlCreditGL.SelectedItem.Value;
+                            }
+
+                        }
+                        else
+                        {
+                            Debit_GL = ((Label)row.FindControl("lblDebitGL")).Text;
+
+                            Credit_GL = ((Label)row.FindControl("lblCreditGL")).Text;
+
                         }
 
-                    }
-                    else
-                    {
-                        Debit_GL = ((Label)row.FindControl("lblDebitGL")).Text;
-
-                        Credit_GL = ((Label)row.FindControl("lblCreditGL")).Text;
-
-                    }
-
-                    //string Debit_GL = ddlDebitGL1.SelectedItem.Value;
-                    //string Credit_GL = ddlCreditGL1.SelectedItem.Value;
-                    string Product = ddlProductName.SelectedItem.Text;
-                    string TxnDetailsType = ddlEntryType.SelectedItem.Value;
-                    if (TxnDesc == "SOD" || TxnDesc == "EOD")
-                    {
-                        if (string.IsNullOrEmpty(Debit_GL) || string.IsNullOrEmpty(Credit_GL))
+                        //string Debit_GL = ddlDebitGL1.SelectedItem.Value;
+                        //string Credit_GL = ddlCreditGL1.SelectedItem.Value;
+                        string Product = ddlProductName.SelectedItem.Text;
+                        string TxnDetailsType = ddlEntryType.SelectedItem.Value;
+                        if (TxnDesc == "SOD" || TxnDesc == "EOD")
                         {
-                            ShowMsgg("Debit_GL and Credit_GL cannot be null for TxnDesc 'SOD' or 'EOD'.");
-                            return;
+                            if (string.IsNullOrEmpty(Debit_GL) || string.IsNullOrEmpty(Credit_GL))
+                            {
+                                ShowMsgg("Please ensure Debit_GL and Credit_GL are provided for transactions 'SOD' or 'EOD'^.");
+                                return;
+                            }
+                            else
+                            {
+                                ShowMsg(ObjCbsPosting.GridCBSPostingAuthorizeAdd_New(Product, TxnUniqueID, TxnDesc, TxnIdentifier, AccNO, TxnStatus, Acc_Iss, Deb_Cre, TxnDate, SettledDate, TxnAmount, SfmsBNO, Debit_GL, Credit_GL, "TO Be Authorize", "Insert", Status, Remarks, TxnDetailsType, "", CbsPostingUniqueID));
+                                lblMsg.Text = "";
+                            }
                         }
                         else
                         {
                             ShowMsg(ObjCbsPosting.GridCBSPostingAuthorizeAdd_New(Product, TxnUniqueID, TxnDesc, TxnIdentifier, AccNO, TxnStatus, Acc_Iss, Deb_Cre, TxnDate, SettledDate, TxnAmount, SfmsBNO, Debit_GL, Credit_GL, "TO Be Authorize", "Insert", Status, Remarks, TxnDetailsType, "", CbsPostingUniqueID));
                             lblMsg.Text = "";
                         }
+
+
                     }
-                    else
+                }
+            }
+            else if (TXN_TYPE == "NORMAL")
+            {
+                foreach (GridViewRow row in GridSearch.Rows)
+                {
+                    CheckBox chkSelect = (CheckBox)row.FindControl("chkRow1");
+
+                    if (chkSelect != null && chkSelect.Checked)
                     {
-                        ShowMsg(ObjCbsPosting.GridCBSPostingAuthorizeAdd_New(Product, TxnUniqueID, TxnDesc, TxnIdentifier, AccNO, TxnStatus, Acc_Iss, Deb_Cre, TxnDate, SettledDate, TxnAmount, SfmsBNO, Debit_GL, Credit_GL, "TO Be Authorize", "Insert", Status, Remarks, TxnDetailsType, "", CbsPostingUniqueID));
-                        lblMsg.Text = "";
+                        string TxnUniqueID = string.Empty;
+                        TxnUniqueID = ((Label)row.FindControl("lblTxnUniqueID")).Text;
+                        string TxnDesc = ((Label)row.FindControl("lblTxnDesc")).Text;
+                        string TxnIdentifier = ((Label)row.FindControl("lblTxnIdentifier")).Text;
+                        string AccNO = ((Label)row.FindControl("lblAccNO")).Text;
+                        string TxnStatus = ((Label)row.FindControl("lblTxnStatus")).Text;
+                        string Acc_Iss = ((Label)row.FindControl("lblAccIss")).Text;
+                        string Deb_Cre = ((Label)row.FindControl("lblDebCre")).Text;
+                        string TxnDate = ((Label)row.FindControl("lblTxnDate")).Text;
+                        string SettledDate = ((Label)row.FindControl("lblSettledDate")).Text;
+                        string TxnAmount = ((Label)row.FindControl("lblTxnAmount")).Text;
+                        string SfmsBNO = ((Label)row.FindControl("lblSfmsBatchNO")).Text;
+                        string Status = ((Label)row.FindControl("lblStatus_CODE")).Text;
+                        string Remarks = ((TextBox)row.FindControl("txtRemarks")).Text;
+                        string CbsPostingUniqueID = ((Label)row.FindControl("lblCbsPostingUniqueID")).Text;
+                        DropDownList ddlDebitGL = (DropDownList)row.FindControl("ddlDebitGL");
+                        TextBox txt_CREDIT_GL = (TextBox)row.FindControl("txt_CREDIT_GL");
+                        string Product = ddlProductName.SelectedItem.Text;
+                        string TxnDetailsType = ddlEntryType.SelectedItem.Value;
+                        if (ddlDebitGL != null && txt_CREDIT_GL != null)
+                        {
+                            Debit_GL = ddlDebitGL.SelectedItem.Value;
+                            Credit_GL = txt_CREDIT_GL.Text;
+                        }
+
+                        if (string.IsNullOrEmpty(Debit_GL) || string.IsNullOrEmpty(Credit_GL) || string.IsNullOrEmpty(Remarks))
+                        {
+                            ShowMsgg("Please ensure Debit_GL, Credit_GL and Remarks have values.^");
+                            return;
+                        }
+                        else
+                        {
+
+                            ShowMsg(ObjCbsPosting.GridCBSPostingAuthorizeAdd_New(Product, TxnUniqueID, TxnDesc, TxnIdentifier, AccNO, TxnStatus, Acc_Iss, Deb_Cre, TxnDate, SettledDate, TxnAmount, SfmsBNO, Debit_GL, Credit_GL, "TO Be Authorize", "Insert", Status, Remarks, TxnDetailsType, "", CbsPostingUniqueID));
+                            lblMsg.Text = "";
+                        }
                     }
-
-
                 }
             }
             ObjCbsPosting.gridPopulateFileGenMakerNew(GridSearch, "F2", "", HttpContext.Current.Session["ValueDate"].ToString(), HttpContext.Current.Session["Txndate"].ToString(), HttpContext.Current.Session["Refnum"].ToString(), HttpContext.Current.Session["AccountNo"].ToString(), HttpContext.Current.Session["ProductType"].ToString(), "", HttpContext.Current.Session["IFSC_Code"].ToString(), HttpContext.Current.Session["Type"].ToString(), "", HttpContext.Current.Session["Transaction_Status"].ToString());
@@ -471,32 +580,78 @@ namespace StarRECON
                     }
                 }
 
-                ObjCbsPosting.datatableUpdate(dtExcel, txtRefNUm.Text);
+                //ObjCbsPosting.datatableUpdate(dtExcel, txtRefNUm.Text);
 
-                DataTable dt = new DataTable();
-                dt = ObjCbsPosting.gridPopulateFileGenMakerNew(GridSearch, "F2", "", "", HttpContext.Current.Session["Txndate"].ToString(), "", "", Session["ProductType"].ToString(), "", "", HttpContext.Current.Session["Type"].ToString(), "", HttpContext.Current.Session["Transaction_Status"].ToString());
+                //DataTable dt = new DataTable();
+                //dt = ObjCbsPosting.gridPopulateFileGenMakerNew(GridSearch, "F2", "", "", HttpContext.Current.Session["Txndate"].ToString(), "", "", Session["ProductType"].ToString(), "", "", HttpContext.Current.Session["Type"].ToString(), "", HttpContext.Current.Session["Transaction_Status"].ToString());
 
-                CheckGridRowsBasedOnDataTable(dtExcel);
+                //CheckGridRowsBasedOnDataTable(dtExcel);
 
                 //// Match TXN_UNIQUE_ID and update status
-                //foreach (GridViewRow row in GridSearch.Rows)
-                //{
-                //    Label lblTxnID = (Label)row.FindControl("lblTxnUniqueID");
-                //    Label lblStatus = (Label)row.FindControl("lblStatus");
+                foreach (GridViewRow row in GridSearch.Rows)
+                {
+                    Label lblTxnID = (Label)row.FindControl("lblTxnUniqueID");
+                    Label lblStatus = (Label)row.FindControl("lblStatus_CODE");
+                    Label lblCreditGL = (Label)row.FindControl("lblCreditGL");
+                    Label lblDebitGL = (Label)row.FindControl("lblDebitGL");
+                    Label lblRemarks = (Label)row.FindControl("lblRemarks");
 
-                //    if (lblTxnID != null && lblStatus != null)
-                //    {
-                //        string txnID = lblTxnID.Text.ToString().Trim();
+                    DropDownList ddlCreditGL = (DropDownList)row.FindControl("ddlCreditGL");
+                    DropDownList ddlDebitGL = (DropDownList)row.FindControl("ddlDebitGL");
+                    TextBox txtCreditGL = (TextBox)row.FindControl("txt_CREDIT_GL");
+                    TextBox txtCbsRemarks = (TextBox)row.FindControl("txtRemarks");
 
-                //        DataRow[] matchingRows = dtExcel.Select("TXN_UNI_ID = '" + txnID + "'");
+                    if (lblTxnID != null && lblStatus != null)
+                    {
+                        string txnID = lblTxnID.Text.ToString().Trim();
 
-                //        if (matchingRows.Length > 0)
-                //        {
-                //            lblStatus.Text = matchingRows[0]["Status"].ToString(); // Update Status
-                //        }
-                //    }
-                //}
+                        DataRow[] matchingRows = dtExcel.Select("TXN_UNI_ID = '" + txnID + "'");
 
+                        if (matchingRows.Length > 0)
+                        {
+                            lblStatus.Text = matchingRows[0]["STATUS"].ToString(); // Update Status
+                            lblCreditGL.Text = matchingRows[0]["CREDIT_GL"].ToString();
+                            lblDebitGL.Text = matchingRows[0]["DEBIT_GL"].ToString();
+                            lblRemarks.Text = matchingRows[0]["REMARKS"].ToString();
+
+                            if (!string.IsNullOrEmpty(matchingRows[0]["DEBIT_GL"].ToString()))
+                            {
+                                ddlDebitGL.Visible = false;
+                                lblDebitGL.Visible = true; 
+                                lblDebitGL.Text = matchingRows[0]["DEBIT_GL"].ToString();
+                            }
+                            else
+                            {
+                                ddlDebitGL.Visible = true; 
+                                lblDebitGL.Visible = false;
+                            }
+
+                            if (!string.IsNullOrEmpty(matchingRows[0]["CREDIT_GL"].ToString()))
+                            {
+                                ddlCreditGL.Visible = false; 
+                                txtCreditGL.Text = matchingRows[0]["CREDIT_GL"].ToString(); 
+                            }
+                            else
+                            {
+                                ddlCreditGL.Visible = false; 
+                                txtCreditGL.Text = string.Empty; 
+                            }
+
+                            if (!string.IsNullOrEmpty(matchingRows[0]["REMARKS"].ToString()))
+                            {
+                                lblRemarks.Visible = false;
+                                txtCbsRemarks.Text = matchingRows[0]["REMARKS"].ToString();
+                            }
+                            else
+                            {
+                                lblRemarks.Visible = false;
+                                txtCreditGL.Text = string.Empty;
+                            }
+                            //ddlCreditGL,txt_CREDIT_GL,lblCreditGL,lblDebitGL,ddlDebitGL
+                        }
+                    }
+                }
+                CheckGridRowsBasedOnDataTable(dtExcel);
                 lblMessage.Text = "Grid updated successfully!";
             }
             else
@@ -571,6 +726,25 @@ namespace StarRECON
 
         protected void BtnFileGenration_Click(object sender, EventArgs e)
         {
+
+            bool isSelected = false;
+
+            foreach (GridViewRow row in GridSearch.Rows)
+            {
+                CheckBox chkSelect = (CheckBox)row.FindControl("chkRow1");
+
+                if (chkSelect != null && chkSelect.Checked)
+                {
+                    isSelected = true;
+                    break;
+                }
+            }
+            if (!isSelected)
+            {
+                ShowMsgg("Please select at least one transaction to process^.");
+                return; 
+            }
+
             if (ddlEntryType.SelectedItem.Text != "--Select--" && ddlEntryType.SelectedItem.Text != "")
             {
                 // Create a StringBuilder to store the GEFU file content
@@ -620,6 +794,10 @@ namespace StarRECON
                 string CREDIT_GL = "";
                 string B_EOS_DR_cod_acct_no = "";
                 string B_EOS_CR_cod_acct_no = "";
+                string B_Type_Txn_DR = "";
+                string B_Type_Txn_CR = "";
+                string B_cod_txn_open_DR = "";
+                string B_cod_txn_open_CR = "";
 
 
                 string bodyfields = "";
@@ -688,16 +866,18 @@ namespace StarRECON
                     if (chkRow != null && chkRow.Checked)
                     {
                         // Body of the content
-                        
                         string TxnUniqueID = ((Label)row.FindControl("lblTxnUniqueID")).Text;
                         ObjCbsPosting.InsertBatchNumberGefu(batchNumber, TxnUniqueID);
-                        
                         // Retrieve header fields and lengths from XML
                         bodyfields = XMLDom.SelectSingleNode("CONFIGURATION/BODYMSG/BODYMSG_MESSAGE_FIELD").InnerText.ToString();
                         string[] Bdy_fld_split = bodyfields.Split(',');
 
                         string Bdy_fldLength = XMLDom.SelectSingleNode("CONFIGURATION/BODYMSG/BDY_VALIDLENGTH").InnerText.ToString();
                         int[] Bdy_split = Array.ConvertAll(Bdy_fldLength.Split(','), int.Parse);
+
+                        CA_DIFF_DESC = ((Label)row.FindControl("lblTxnDesc")).Text;
+                        DEBIT_GL = ((Label)row.FindControl("lblDebitGL")).Text;
+                        CREDIT_GL = ((Label)row.FindControl("lblCreditGL")).Text;
 
                         // Prepare h_input (use appropriate values based on your actual data)
                         string[] B_input = new string[30];
@@ -706,7 +886,13 @@ namespace StarRECON
                         {
                             B_input[1] = "03";
                         }
+                        else
+                        {
+                            B_input[1] = "01";
+                        }
                         B_input[2] = ((Label)row.FindControl("lblAccNO")).Text; // Need to change 
+
+
                         B_input[3] = "09999";
                         B_input[4] = ""; //Need to Change
 
@@ -733,7 +919,14 @@ namespace StarRECON
                             // If the date parsing is successful, format the date as "yyyyMMdd"
                             B_input[13] = valueDate.ToString("ddMMyyyy");
                         }
-                        B_input[14] = ((Label)row.FindControl("lblTxnIdentifier")).Text;
+                        if (CA_DIFF_DESC == "GL OPEN ENTRY" || CA_DIFF_DESC == "SFMS OPEN ENTRY")
+                        {
+                            B_input[14] = ((Label)row.FindControl("lblRemarks")).Text;
+                        }
+                        else
+                        {
+                            B_input[14] = ((Label)row.FindControl("lblTxnIdentifier")).Text;
+                        }
                         B_input[15] = " ";
                         B_input[16] = " ";
                         B_input[17] = " ";
@@ -749,9 +942,8 @@ namespace StarRECON
                         B_input[27] = "N";
                         B_input[28] = " ";
 
-                        CA_DIFF_DESC = ((Label)row.FindControl("lblTxnDesc")).Text;
-                        DEBIT_GL = ((Label)row.FindControl("lblDebitGL")).Text;
-                        CREDIT_GL = ((Label)row.FindControl("lblCreditGL")).Text;
+
+
 
                         // Loop through header fields and their corresponding lengths
                         for (int i = 0; i < Bdy_fld_split.Length; i++)
@@ -770,6 +962,21 @@ namespace StarRECON
                             if (Bdy_fld_split[i] == "cod_acct_no")
                             {
                                 if (CA_DIFF_DESC == "EOD" || CA_DIFF_DESC == "SOD")
+                                {
+                                    if (DEBIT_GL != "")
+                                    {
+                                        B_input[2] = DEBIT_GL;
+                                        item1 = Bdy_split[i] - B_input[2].Length;
+                                        B_EOS_DR_cod_acct_no = B_input[2] + new string(' ', item1);
+                                    }
+                                    if (CREDIT_GL != "")
+                                    {
+                                        B_input[2] = CREDIT_GL;
+                                        item1 = Bdy_split[i] - B_input[2].Length;
+                                        B_EOS_CR_cod_acct_no = B_input[2] + new string(' ', item1);
+                                    }
+                                }
+                                if (CA_DIFF_DESC == "GL OPEN ENTRY" || CA_DIFF_DESC == "SFMS OPEN ENTRY")
                                 {
                                     if (DEBIT_GL != "")
                                     {
@@ -810,8 +1017,26 @@ namespace StarRECON
                             }
                             if (Bdy_fld_split[i] == "cod_txn")
                             {
-                                item1 = Bdy_split[i] - B_input[4].Length;
-                                B_cod_txn = B_input[4] + new string(' ', item1); // Padding with spaces
+                                if (CA_DIFF_DESC == "CA DIFF" || ddlEntryType.SelectedItem.Text == "MNSB")
+                                {
+                                    if (B_cod_drcr == "C")
+                                    {
+                                        B_input[4] = "1460";
+                                        item1 = Bdy_split[i] - B_input[4].Length;
+                                        B_cod_txn = B_input[4] + new string(' ', item1); // Padding with spaces
+                                    }
+                                    else
+                                    {
+                                        B_input[4] = "1060";
+                                        item1 = Bdy_split[i] - B_input[4].Length;
+                                        B_cod_txn = B_input[4] + new string(' ', item1); // Padding with spaces
+                                    }
+                                }
+                                if (CA_DIFF_DESC == "GL OPEN ENTRY" || CA_DIFF_DESC == "SFMS OPEN ENTRY")
+                                {
+                                    item1 = Bdy_split[i] - B_input[4].Length;
+                                    B_cod_txn = B_input[4] + new string(' ', item1); // Padding with spaces
+                                }
                             }
                             if (Bdy_fld_split[i] == "dat_txn")
                             {
@@ -984,21 +1209,7 @@ namespace StarRECON
                             {
                                 item1 = Bdy_split[i] - B_input[28].Length;
                                 B_cod_mis_code = B_input[28] + new string(' ', item1); // Padding with spaces
-                                if (CA_DIFF_DESC == "CA DIFF" || ddlEntryType.SelectedItem.Text == "MNSB")
-                                {
-                                    if (B_cod_drcr == "C")
-                                    {
-                                        B_input[4] = "1460";
-                                        item1 = Bdy_split[i] - B_input[4].Length;
-                                        B_cod_txn = B_input[4] + new string(' ', item1); // Padding with spaces
-                                    }
-                                    else
-                                    {
-                                        B_input[4] = "1060";
-                                        item1 = Bdy_split[i] - B_input[4].Length;
-                                        B_cod_txn = B_input[4] + new string(' ', item1); // Padding with spaces
-                                    }
-                                }
+
                                 if (CA_DIFF_DESC == "EOD" || CA_DIFF_DESC == "SOD")
                                 {
                                     if (DEBIT_GL != "")
@@ -1016,6 +1227,53 @@ namespace StarRECON
                                     {
                                         B_cod_drcr = "C";
                                         bodyLine = B_rec_type + B_typ_txn + B_EOS_CR_cod_acct_no + B_cod_cc_brn + B_cod_txn + B_dat_txn + B_cod_drcr + B_dat_value + B_txn_currency + B_amt_txn_lcy + B_amt_txn_tcy + B_conv_rate + B_reference_no + B_ref_doc_no + B_txt_txn_desc + B_benef_ic + B_benef_name + B_benef_add1 + B_benef_add2 + B_benef_add3 + B_benef_city + B_benef_state + B_benef_cntry + B_benef_zip + B_flg_option + B_cod_issuer + B_cod_pay_brn + B_flg_fdt + B_cod_mis_code;
+
+                                        //Append the body line to the GEFU content
+                                        gefuContent.AppendLine(bodyLine);
+
+                                        F_sumof_cr_amount += Convert.ToDouble(B_input[9]);
+                                        F_sumof_cr_count++;
+                                    }
+                                    //bodyLine = B_rec_type + B_typ_txn + B_cod_acct_no + B_cod_cc_brn + B_cod_txn + B_dat_txn + B_cod_drcr + B_dat_value + B_txn_currency + B_amt_txn_lcy + B_amt_txn_tcy + B_conv_rate + B_reference_no + B_ref_doc_no + B_txt_txn_desc + B_benef_ic + B_benef_name + B_benef_add1 + B_benef_add2 + B_benef_add3 + B_benef_city + B_benef_state + B_benef_cntry + B_benef_zip + B_flg_option + B_cod_issuer + B_cod_pay_brn + B_flg_fdt + B_cod_mis_code;
+
+                                    ////Append the body line to the GEFU content
+                                    //gefuContent.AppendLine(bodyLine);
+                                }
+                                else if (CA_DIFF_DESC == "GL OPEN ENTRY" || CA_DIFF_DESC == "SFMS OPEN ENTRY")
+                                {
+                                    if (DEBIT_GL != "")
+                                    {
+                                        if (DEBIT_GL.Length == 9)
+                                        {
+                                            B_Type_Txn_DR = "03";
+                                            B_cod_txn_open_DR = "1060" + " ";
+                                        }
+
+                                        B_cod_drcr = "D";
+                                        bodyLine = B_rec_type + B_Type_Txn_DR + B_EOS_DR_cod_acct_no + B_cod_cc_brn + B_cod_txn_open_DR + B_dat_txn + B_cod_drcr + B_dat_value + B_txn_currency + B_amt_txn_lcy + B_amt_txn_tcy + B_conv_rate + B_reference_no + B_ref_doc_no + B_txt_txn_desc + B_benef_ic + B_benef_name + B_benef_add1 + B_benef_add2 + B_benef_add3 + B_benef_city + B_benef_state + B_benef_cntry + B_benef_zip + B_flg_option + B_cod_issuer + B_cod_pay_brn + B_flg_fdt + B_cod_mis_code;
+
+                                        //Append the body line to the GEFU content
+                                        gefuContent.AppendLine(bodyLine);
+
+                                        F_sumof_dr_amount += Convert.ToDouble(B_input[9]);
+                                        F_sumof_dr_count++;
+                                    }
+                                    if (CREDIT_GL != "")
+                                    {
+
+                                        if (CREDIT_GL.Length == 12)
+                                        {
+                                            B_Type_Txn_CR = "01";
+                                            B_cod_txn_open_CR = "1408" + " ";
+                                        }
+                                        else if (CREDIT_GL.Length == 9)
+                                        {
+                                            B_Type_Txn_CR = "03";
+                                            B_cod_txn_open_CR = "1460" + " ";
+                                        }
+
+                                        B_cod_drcr = "C";
+                                        bodyLine = B_rec_type + B_Type_Txn_CR + B_EOS_CR_cod_acct_no + B_cod_cc_brn + B_cod_txn_open_CR + B_dat_txn + B_cod_drcr + B_dat_value + B_txn_currency + B_amt_txn_lcy + B_amt_txn_tcy + B_conv_rate + B_reference_no + B_ref_doc_no + B_txt_txn_desc + B_benef_ic + B_benef_name + B_benef_add1 + B_benef_add2 + B_benef_add3 + B_benef_city + B_benef_state + B_benef_cntry + B_benef_zip + B_flg_option + B_cod_issuer + B_cod_pay_brn + B_flg_fdt + B_cod_mis_code;
 
                                         //Append the body line to the GEFU content
                                         gefuContent.AppendLine(bodyLine);
@@ -1088,7 +1346,7 @@ namespace StarRECON
 
                 // Prepare h_input (use appropriate values based on your actual data)
                 string[] f_input = new string[5];
-                f_input[0] = "1";
+                f_input[0] = "3";
                 f_input[1] = Convert.ToString(F_sumof_dr_count);
                 f_input[2] = Convert.ToString(F_sumof_dr_amount);
                 f_input[3] = Convert.ToString(F_sumof_cr_count);
@@ -1141,6 +1399,7 @@ namespace StarRECON
                 string fullFilePath = filePath + fileName;
                 System.IO.File.WriteAllText(fullFilePath, gefuContent.ToString());
 
+
                 // Trigger file download in the browser
                 Response.Clear(); // Clear any previous content in the response
                 Response.ContentType = "application/octet-stream"; // This tells the browser to treat the file as a download
@@ -1149,14 +1408,8 @@ namespace StarRECON
                 Response.End();
 
                 ShowMsg("Successfully generate the GEGU file ...!");
-                if (ddlTransactionStatus.SelectedItem.Value != "")
-                {
-                    ObjCbsPosting.gridPopulateTxnStatus(GridSearch, "F2", "", txtStartTxnDate.Text, txtTxnDate.Text, txtRefNUm.Text, txtAccNO.Text, ddlProductName.SelectedItem.Text, "", TxtIfscCode.Text, ddlEntryType.SelectedItem.Text, "", ddlTransactionStatus.SelectedItem.Value);
-                }
-                else
-                {
-                    ObjCbsPosting.gridPopulateFileGenMakerNew(GridSearch, "F2", "", txtStartTxnDate.Text, txtTxnDate.Text, txtRefNUm.Text, txtAccNO.Text, ddlProductName.SelectedItem.Text, "", TxtIfscCode.Text, ddlEntryType.SelectedItem.Text, "", ddlTransactionStatus.SelectedItem.Value);
-                }
+
+
             }
             else
             {
