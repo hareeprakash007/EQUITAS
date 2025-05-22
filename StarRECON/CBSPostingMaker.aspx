@@ -103,7 +103,24 @@
             $("#<%= txtTxnDate.ClientID %>").keypress(function (event) { event.preventDefault(); });
         }
     </script>
+
+     <script type="text/javascript" language="javascript">
+         function rebindGrid() {
+             // Redirect to the file download handler
+             window.location.href = 'LiabilityCBSposting.aspx';
+
+             // Reload the page after download (adjust timing if needed)
+             setTimeout(function () {
+                 window.location.reload();
+             }, 2000);
+
+             // Prevent postback since this is handled by JavaScript
+             return false;
+         }
+    </script>
+
     <script type="text/javascript" language="javascript">
+
         function SelectAll1(headerCheckbox) {
             var gridView = document.getElementById('<%= GridSearch.ClientID %>');
             var rows = gridView.getElementsByTagName('tr');
@@ -256,6 +273,8 @@
                                                                     <asp:ListItem Value="" Text="--Select--"> </asp:ListItem>
                                                                     <asp:ListItem Value="TO Be Authorize" Text="TO Be Authorize"></asp:ListItem>
                                                                     <asp:ListItem Value="Authorized" Text="Authorized"></asp:ListItem>
+                                                                    <asp:ListItem Value="POSTED" Text="POSTED"></asp:ListItem>
+                                                                    <asp:ListItem Value="NOT POSTED" Text="NOT POSTED"></asp:ListItem>
                                                                 </asp:DropDownList>
                                                             </td>
                                                         </tr>
@@ -264,7 +283,7 @@
                                             </tr>
                                             <tr style="height: 10%; width: 100%;">
                                                 <td align="center" valign="top">
-                                                    <table>
+                                                    <table runat="server" id="tblValDate" visible="false">
                                                         <tr>
                                                             <td colspan="2" style="font-size: 12px;">
                                                                 Value Date
@@ -320,7 +339,7 @@
                                             </tr>
                                             <tr style="height: 10%; width: 100%; width: 100%;">
                                                 <td align="center">
-                                                    <table>
+                                                    <table runat="server" id="tblAccIss" visible="false">
                                                         <tr id="lblsearchd" runat="server">
                                                             <td style="font-size: 12px;">
                                                                 ACQ/ISS
@@ -341,7 +360,7 @@
                                             </tr>
                                             <tr style="height: 10%; width: 100%; width: 100%;">
                                                 <td align="center">
-                                                    <table>
+                                                    <table runat="server" id="tblDeviceType" visible="false">
                                                         <tr>
                                                             <td style="font-size: 12px;">
                                                                 Device Type
@@ -358,7 +377,7 @@
                                             </tr>
                                             <tr style="height: 10%; width: 100%; width: 100%;">
                                                 <td align="center">
-                                                    <table>
+                                                    <table runat="server" id="lblRefNum" visible="false">
                                                         <tr>
                                                             <td style="font-size: 12px;">
                                                                 Reference Number
@@ -375,7 +394,7 @@
                                             </tr>
                                             <tr style="height: 10%; width: 100%; width: 100%;">
                                                 <td align="center">
-                                                    <table>
+                                                    <table runat="server" id="tblAccNO" visible="false">
                                                         <tr>
                                                             <td style="font-size: 12px;">
                                                                 Account No
@@ -392,7 +411,7 @@
                                             </tr>
                                             <tr style="height: 10%; width: 100%; width: 100%;">
                                                 <td align="center">
-                                                    <table>
+                                                    <table runat="server" id="IfscCode" visible="false">
                                                         <tr>
                                                             <td style="font-size: 12px;">
                                                                 IFSC Code
@@ -456,10 +475,10 @@
                             <table class="Container" cellpadding="0" cellspacing="4" width="100%" height="100%">
                                 <tr>
                                     <td align="center" valign="top">
-                                    <asp:HiddenField ID="HiddenField1" runat="server" />
-                                    <asp:HiddenField ID="HiddenField2" runat="server" />
-                                    <asp:HiddenField ID="HiddenField3" runat="server" />
-                                    <asp:HiddenField ID="HiddenField4" runat="server" />
+                                        <asp:HiddenField ID="HiddenField1" runat="server" />
+                                        <asp:HiddenField ID="HiddenField2" runat="server" />
+                                        <asp:HiddenField ID="HiddenField3" runat="server" />
+                                        <asp:HiddenField ID="HiddenField4" runat="server" />
                                         <div id="divTxnRootGrid" style="overflow: auto; width: 1100px; height: 350px; text-align: left;">
                                             <asp:GridView ID="GridSearch" runat="server" AutoGenerateColumns="false" CssClass="mGrid"
                                                 CellPadding="4" ShowHeaderWhenEmpty="true" GridLines="Vertical" AllowPaging="false"
@@ -512,14 +531,14 @@
                                                     </asp:TemplateField>
                                                     <asp:TemplateField HeaderText="DEBIT_GL">
                                                         <ItemTemplate>
-                                                            <asp:Label ID="lblDebitGL" runat="server" Visible="false" />
+                                                            <asp:Label ID="lblDebitGL" runat="server" Visible="false" Text='<%# Eval("DEBIT_GL") %>' />
                                                             <asp:DropDownList ID="ddlDebitGL" runat="server" Visible="false">
                                                             </asp:DropDownList>
                                                         </ItemTemplate>
                                                     </asp:TemplateField>
                                                     <asp:TemplateField HeaderText="CREDIT_GL">
                                                         <ItemTemplate>
-                                                            <asp:Label ID="lblCreditGL" runat="server" Visible="false" />
+                                                            <asp:Label ID="lblCreditGL" runat="server" Visible="false" Text='<%# Eval("CREDIT_GL") %>' />
                                                             <asp:DropDownList ID="ddlCreditGL" runat="server" Visible="false">
                                                             </asp:DropDownList>
                                                             <asp:TextBox ID="txt_CREDIT_GL" runat="server" MaxLength="12" onkeypress="return isNumberKey(event);"
@@ -556,6 +575,16 @@
                                                             <asp:Label ID="lblCHECKER_REMARKS" runat="server" Text='<%# Eval("CHECKER_REMARKS") %>'></asp:Label>
                                                         </ItemTemplate>
                                                     </asp:TemplateField>
+                                                    <asp:TemplateField HeaderText="CONV_ID">
+                                                        <ItemTemplate>
+                                                            <asp:Label ID="lblCONV_ID" runat="server" Text='<%# Eval("CONV_ID") %>' />
+                                                        </ItemTemplate>
+                                                    </asp:TemplateField>
+                                                    <asp:TemplateField HeaderText="CBS_STATUS">
+                                                        <ItemTemplate>
+                                                            <asp:Label ID="lblCBS_STATUS" runat="server" Text='<%# Eval("CBS_STATUS") %>' />
+                                                        </ItemTemplate>
+                                                    </asp:TemplateField>
                                                     <asp:TemplateField HeaderText="STATUS">
                                                         <ItemTemplate>
                                                             <asp:Label ID="lblStatus_CODE" runat="server" Text='<%# Eval("STATUS_CODE") %>'></asp:Label>
@@ -564,7 +593,8 @@
                                                     <asp:TemplateField HeaderText="REMARKS">
                                                         <ItemTemplate>
                                                             <asp:Label ID="lblRemarks" runat="server" Visible="false" />
-                                                            <asp:TextBox ID="txtRemarks" runat="server" Text='<%# Eval("REMARKS") %>' MaxLength="40"  CssClass="form-control"></asp:TextBox>
+                                                            <asp:TextBox ID="txtRemarks" runat="server" Text='<%# Eval("REMARKS") %>' MaxLength="40"
+                                                                CssClass="form-control"></asp:TextBox>
                                                         </ItemTemplate>
                                                     </asp:TemplateField>
                                                 </Columns>
@@ -610,6 +640,7 @@
                                     <asp:PostBackTrigger ControlID="btnDwonload" />
                                 </Triggers>
                             </asp:UpdatePanel>
+                            <%--OnClientClick="rebindGrid();" --%>
                             <asp:UpdatePanel ID="UpdatePanel1" runat="server" UpdateMode="Always">
                                 <ContentTemplate>
                                     <asp:Button ID="btnFileGen" runat="Server" Text="File Generation" CssClass="bluebtn135"

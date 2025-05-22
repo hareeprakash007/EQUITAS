@@ -54,7 +54,6 @@ namespace StarRECON
                 {
                     DisableControl1();
                     DisableControl2();
-
                 }
                 else
                 {
@@ -70,7 +69,20 @@ namespace StarRECON
             }
 
         }
+        protected void BindGrid(object sender, EventArgs e)
+        {
+            if (ddlGefuCrtd.SelectedItem.Value == "")
+            {
+                DataTable dt = new DataTable();
+                dt = ObjCbsPosting.gridPopulateTxnStatus(GridViewFileGenn, "F2", ddlAcIs2.SelectedItem.Value, txtValudate2.Text, txtTxnDate2.Text, txtAcNo2.Text, "", ddlProname2.SelectedItem.Text, "", "", ddlEntryType2.SelectedItem.Value, "", "Authorized");
+            }
+            else
+            {
+                //ObjCbsPosting.gridPopulateGefuTxn(GridViewFileGenn, "F2", ddlAcIs2.SelectedItem.Value, txtValudate2.Text, txtTxnDate2.Text, txtAcNo2.Text, "", ddlProname2.SelectedItem.Text, "", "", ddlEntryType2.SelectedItem.Value, "", "Authorized");
+                ObjCbsPosting.PopulateGefuTxn(GridViewFileGenn, ddlGefuCrtd.SelectedItem.Value);
 
+            }
+        }
         private void RemoveCommasFromTextBoxes(ControlCollection controls)
         {
             foreach (Control control in controls)
@@ -239,8 +251,15 @@ namespace StarRECON
                     string Debit_GL = ((Label)row.FindControl("lblDebitGL")).Text;
                     string Credit_GL = ((Label)row.FindControl("lblCreditGL")).Text;
                     string ChckrRemarks = ((TextBox)row.FindControl("txtChckRemarks")).Text;
-                    ShowMsg(ObjCbsPosting.GridCBSPostingAuthorizeAdd_New(product, txnUniqueID, TxnDesc, "", "", "", "", "", "", "", TxnAmount, "", "", "", "TO Be Authorize", "Delete", "", "", ddlEntryType.SelectedItem.Value, "ChckrRemarks", "")); ;
 
+                    if (string.IsNullOrWhiteSpace(ChckrRemarks))
+                    {
+                        ShowMsg("Checker Remarks are mandatory. To De_Authorize for the transaction " + txnUniqueID);
+                    }
+                    else
+                    {
+                        ShowMsg(ObjCbsPosting.GridCBSPostingAuthorizeAdd_New(product, txnUniqueID, TxnDesc, "", "", "", "", "", "", "", TxnAmount, "", "", "", "TO Be Authorize", "Delete", "", "", ddlEntryType.SelectedItem.Value, ChckrRemarks, ""));
+                    }
                 }
             }
             ObjCbsPosting.ToBeAuthorizedTxn(GridSearch, "F2", txtTxnDate.Text, txtAccNO.Text, ddlProductName.SelectedItem.Text, ddlIssAcq.SelectedItem.Value, ddlEntryType.SelectedItem.Value);
@@ -271,7 +290,7 @@ namespace StarRECON
                 btnApiCall.Visible = false;
                 btnAPITKN.Visible = false;
                 btnAPIINT.Visible = false;
-                
+
             }
             ObjCbsPosting.BindGEFUTxn(ddlGefuCrtd, Session["FinId"].ToString(), PageName, ddlProname2.SelectedItem.Text, ddlEntryType2.SelectedItem.Value, txtTxnDate2.Text);
         }
@@ -295,6 +314,12 @@ namespace StarRECON
 
         protected void BtnFileGenration_Click(object sender, EventArgs e)
         {
+            List<string> txnUniqueIDList = new List<string>();
+
+            //GEFULIST obj = new GEFULIST();
+
+
+            //List<TransactionDetail> transactionDetails = new List<TransactionDetail>();
             bool isSelected = false;
             foreach (GridViewRow row in GridViewFileGenn.Rows)
             {
@@ -433,7 +458,8 @@ namespace StarRECON
                     {
                         // Body of the content
                         string TxnUniqueID = ((Label)row.FindControl("lblTxnUniqueID")).Text;
-                        ObjCbsPosting.InsertBatchNumberGefu(batchNumber, TxnUniqueID);
+                        txnUniqueIDList.Add(TxnUniqueID);
+                        //ObjCbsPosting.InsertBatchNumberGefu(batchNumber, TxnUniqueID, "GefuInitiated");
                         // Retrieve header fields and lengths from XML
                         bodyfields = XMLDom.SelectSingleNode("CONFIGURATION/BODYMSG/BODYMSG_MESSAGE_FIELD").InnerText.ToString();
                         string[] Bdy_fld_split = bodyfields.Split(',');
@@ -962,22 +988,49 @@ namespace StarRECON
 
                 //// Append the footer to the GEFU content
                 //gefuContent.AppendLine(footerLine);
-                string fullFilePath = filePath + fileName;
-                System.IO.File.WriteAllText(fullFilePath, gefuContent.ToString());
 
+                if (F_sumof_dr_amount == F_sumof_cr_amount)
+                {
+                    foreach (var txnID in txnUniqueIDList)
+                    {
+                        string TransactionType = ddlEntryType2.SelectedItem.Value;
+                        string ProductType = ddlProname2.SelectedItem.Value;
+                        //ObjCbsPosting.InsertBatchNumberGefu(batchNumber, txnID, "");
+                        ObjCbsPosting.UpdateApiResponse(txnID, "POSTED", "CBS GEFU POSTING SUCCESS", "", TransactionType, ProductType, batchNumber);
+                    }      
+                    string fullFilePath = filePath + fileName;
+                    System.IO.File.WriteAllText(fullFilePath, gefuContent.ToString());                    
+                    Response.Clear(); // Clear any previous content in the response
+                    Response.ContentType = "application/octet-stream"; // This tells the browser to treat the file as a download
+                    Response.AddHeader("Content-Disposition", "attachment; filename=" + fileName); // Set the filename for download
+                    Response.Write(gefuContent.ToString());
+                    Response.Flush();
+                    Response.End();
+                    //// Complete the request (instead of Response.End())
+                    //HttpContext.Current.ApplicationInstance.CompleteRequest();
 
-                // Trigger file download in the browser
-                Response.Clear(); // Clear any previous content in the response
-                Response.ContentType = "application/octet-stream"; // This tells the browser to treat the file as a download
-                Response.AddHeader("Content-Disposition", "attachment; filename=" + fileName); // Set the filename for download
-                Response.Write(gefuContent.ToString()); // Write the content of the file to the response
-                Response.End();
+                    //// Inject JavaScript to reload the page after file download
+                    //ClientScript.RegisterStartupScript(this.GetType(), "reloadPage", "setTimeout(function() { window.location.reload(); }, 2000);", true);
+                    ////Response.Flush(); // Ensures the response content is sent
+                    //HttpContext.Current.Response.SuppressContent = true; // Prevent further content rendering
+                    //System.Web.HttpContext.Current.ApplicationInstance.CompleteRequest();
+                    //Session["ReloadGrid"] = true;
+                    //ClientScript.RegisterStartupScript(this.GetType(), "reloadPage", "window.location.href='" + Request.Url.AbsoluteUri + "?reloadGrid=true';", true);
 
-                ShowMsg("Successfully generate the GEGU file ...!");
-                ObjCbsPosting.gridPopulateTxnStatus(GridViewFileGenn, "F2", ddlAcIs2.SelectedItem.Value, txtValudate2.Text, txtTxnDate2.Text, txtAcNo2.Text, "", ddlProname2.SelectedItem.Text, "", "", ddlEntryType2.SelectedItem.Value, "", "Authorized");
+                    ////ClientScript.RegisterStartupScript(this.GetType(), "reloadPage", "window.location.reload();", true);
 
+                    ////Response.End();
 
-
+                    ////ShowMsg("Successfully generate the GEGU file ...!");
+                }
+                else
+                {
+                    //string script = "rebindGrid('The Debit and Credit sum of amount is different. Please check before generating the GEFU file...!');";
+                    //ScriptManager.RegisterStartupScript(this, this.GetType(), "showAlert", script, true);
+                    //return;
+                    ShowMsg("The Debit and Credit sum of amount is different. Please check before generate the GEFU file...!");
+                }
+               
             }
             else
             {
@@ -985,6 +1038,12 @@ namespace StarRECON
             }
         }
 
+        public void GenerateAndDownloadFile()
+        {
+            ObjCbsPosting.PopulateGefuTxn(GridViewFileGenn, ddlGefuCrtd.SelectedItem.Value);
+
+        }
+        
         NEFT_API_CBS_POSTING InitiateDigiIFTRequest = new NEFT_API_CBS_POSTING();
 
         private string GenerateConversationID(string appId)
@@ -1108,15 +1167,22 @@ namespace StarRECON
 
         protected void btnApiIntCall_Click(object sender, EventArgs e)
         {
+            string msgHdrResult = string.Empty;
+            string msgBdyStatus = string.Empty;
+            string TransactionType = ddlEntryType2.SelectedItem.Value;
+            string ProductType = ddlProname2.SelectedItem.Value;
             DataTable dt = new DataTable();
             string bearerToken = "";
             string ExpiryDate = "";
+            string responseContent = string.Empty;
             string Acc_Txn_Type = string.Empty;
             string Ref = "ESFB";
             DateTime now = DateTime.Now;
             string dateTime = now.ToString("ddMMyyyyHHmmss");
             string GL_RefNum = Ref + dateTime;
             string allResponses = "";
+            string errorResponse = string.Empty;
+            string UserResponse = string.Empty;
             dt = ObjCbsPosting.GetTokenValues();
             if (dt.Rows.Count > 0)
             {
@@ -1129,7 +1195,7 @@ namespace StarRECON
             DateTime expiryDate = Convert.ToDateTime(ExpiryDate);
             if (expiryDate < DateTime.Now)
             {
-                
+
                 obj.Write("TOKEN EXPIRED: Bearer " + bearerToken, Session["LogFileName"].ToString());
                 ShowMsg("TOKEN EXPIRED: Bearer " + bearerToken);
             }
@@ -1255,10 +1321,10 @@ namespace StarRECON
                         using (HttpWebResponse response = (HttpWebResponse)webRequest.GetResponse())
                         using (StreamReader reader = new StreamReader(response.GetResponseStream()))
                         {
-                            string responseContent = reader.ReadToEnd();
+                            responseContent = reader.ReadToEnd();
                             var jsonObject = JObject.Parse(responseContent);
-                            string msgHdrResult = jsonObject["initiateDigiIFTRep"]["msgHdr"]["result"].ToString();
-                            string msgBdyStatus = jsonObject["initiateDigiIFTRep"]["msgBdy"]["status"].ToString();
+                            msgHdrResult = jsonObject["initiateDigiIFTRep"]["msgHdr"]["result"].ToString();
+                            msgBdyStatus = jsonObject["initiateDigiIFTRep"]["msgBdy"]["status"].ToString();
                             obj.Write("API RESPONSE UPDATE1: " + msgHdrResult, Session["LogFileName"].ToString());
                             obj.Write("API RESPONSE UPDATE2: " + msgBdyStatus, Session["LogFileName"].ToString());
                             string ShortResponse = "msgHdrResult : " + msgHdrResult + " and msgBdyStatus : " + msgBdyStatus;
@@ -1267,20 +1333,35 @@ namespace StarRECON
                             if (Session["LogFileName"] != null)
                             {
                                 obj.Write("API RESPONSE2: " + responseContent, Session["LogFileName"].ToString());
-                                
+
                             }
-                            allResponses += responseContent;
+                            if (msgHdrResult == "OK")
+                            {
+                                ObjCbsPosting.UpdateApiResponse(transaction.TxnUniqueID, "POSTED", "CBS POSTING SUCCESS", conID, TransactionType, ProductType, "");
+                                obj.Write("API RESPONSE3: " + responseContent, Session["LogFileName"].ToString());
+                                UserResponse = "CBS POSTING INITIATED AND SUCCESSFULLY POSTED AND CONVERSATION ID is " + conID;
+                            }
+                            //else if (msgHdrResult == "ERROR")
+                            //{
+                            //    ObjCbsPosting.UpdateApiResponse(transaction.TxnUniqueID, "NOT POSTED", "CBS POSTING FAILURE", conID, TransactionType, ProductType);
+                            //    obj.Write("API RESPONSE4: " + responseContent, Session["LogFileName"].ToString());
+                            //}
+                            ObjCbsPosting.gridPopulateTxnStatus(GridViewFileGenn, "F2", ddlAcIs2.SelectedItem.Value, txtValudate2.Text, txtTxnDate2.Text, txtAcNo2.Text, "", ddlProname2.SelectedItem.Text, "", "", ddlEntryType2.SelectedItem.Value, "", "Authorized");
                         }
                     }
                     catch (WebException ex)
                     {
-                        string errorResponse = string.Empty;
+
                         if (ex.Response != null)
                         {
                             using (StreamReader reader = new StreamReader(ex.Response.GetResponseStream()))
                             {
                                 errorResponse = reader.ReadToEnd();
-                                ShowMsg(errorResponse); 
+                                ObjCbsPosting.StoreApiResponse(transaction.TxnUniqueID, errorResponse, "");
+                                ObjCbsPosting.UpdateApiResponse(transaction.TxnUniqueID, "NOT POSTED", "CBS POSTING FAILURE", conID, TransactionType, ProductType,"");
+                                UserResponse = "CBS POSTING INITIATED AND FAIL TO POST AND CONVERSATION ID is " + conID;
+                                ObjCbsPosting.gridPopulateTxnStatus(GridViewFileGenn, "F2", ddlAcIs2.SelectedItem.Value, txtValudate2.Text, txtTxnDate2.Text, txtAcNo2.Text, "", ddlProname2.SelectedItem.Text, "", "", ddlEntryType2.SelectedItem.Value, "", "Authorized");
+                                ShowMsg(UserResponse);
                             }
                         }
                         if (Session["LogFileName"] != null)
@@ -1292,7 +1373,7 @@ namespace StarRECON
                     catch (Exception ex)
                     {
                         string errorMessage = "Unexpected Error: " + ex.Message;
-                        ShowMsg(errorMessage); 
+                        ShowMsg(errorMessage);
                         string stackTrace = "Stack Trace: " + ex.StackTrace;
                         if (Session["LogFileName"] != null)
                         {
@@ -1301,84 +1382,129 @@ namespace StarRECON
                         }
 
                     }
-
+                    //allResponses += responseContent;
+                    //allResponses += errorResponse;
+                    allResponses += UserResponse;
                 }
-                ShowMsg(allResponses); 
+                ShowMsg(allResponses);
             }
         }
 
 
         protected void btnApiCall_Click(object sender, EventArgs e)
         {
-            string tokenUrl = "https://10.107.10.207:9443/oauth2/token";
-            string postData = "grant_type=client_credentials";
-            string username = "VQfnljWC4flffWcO1_jfrapTssga";
-            string password = "JoLcEafaifIGOaGw1Lm6_eZNjNwa";
-            string authValue = Convert.ToBase64String(Encoding.ASCII.GetBytes(username + ":" + password));
-            BL_Config_KeyField obj = new BL_Config_KeyField();
 
-
-            if (Session["LogFileName"] == null)
+            DataTable dt = new DataTable();
+            string bearerToken = "";
+            string ExpiryDate = "";
+            string Acc_Txn_Type = string.Empty;
+            dt = ObjCbsPosting.GetTokenValues();
+            if (dt.Rows.Count > 0)
             {
-                obj.Write("Error: Session LogFileName is null.", "default_log.txt");
-                return;
+                bearerToken = dt.Rows[0]["Access_Token"].ToString();
+                ExpiryDate = dt.Rows[0]["ExpiryDate"].ToString();
             }
+            DateTime expiryDate = Convert.ToDateTime(ExpiryDate);
 
-            try
+
+            if (expiryDate < DateTime.Now)
             {
-
-                ServicePointManager.SecurityProtocol = (SecurityProtocolType)3072;
-                ServicePointManager.ServerCertificateValidationCallback = delegate { return true; };
-
-
-                HttpWebRequest request = (HttpWebRequest)WebRequest.Create(tokenUrl);
-                request.Method = "POST";
-                request.ContentType = "application/x-www-form-urlencoded";
-                request.Headers["Authorization"] = "Basic " + authValue;
+                string tokenUrl = "https://10.107.10.207:9443/oauth2/token";
+                string postData = "grant_type=client_credentials";
+                string username = "VQfnljWC4flffWcO1_jfrapTssga";
+                string password = "JoLcEafaifIGOaGw1Lm6_eZNjNwa";
+                string authValue = Convert.ToBase64String(Encoding.ASCII.GetBytes(username + ":" + password));
+                BL_Config_KeyField obj = new BL_Config_KeyField();
 
 
-                using (StreamWriter writer = new StreamWriter(request.GetRequestStream()))
+                if (Session["LogFileName"] == null)
                 {
-                    writer.Write(postData);
+                    obj.Write("Error: Session LogFileName is null.", "default_log.txt");
+                    return;
                 }
 
-
-                using (HttpWebResponse response = (HttpWebResponse)request.GetResponse())
-                using (StreamReader reader = new StreamReader(response.GetResponseStream()))
+                try
                 {
-                    responseContentToken = reader.ReadToEnd();
-                    var tokenData = JsonConvert.DeserializeObject<Dictionary<string, string>>(responseContentToken);
-                    string accessToken = tokenData["access_token"];
-                    string scope = tokenData["scope"];
-                    string tokenType = tokenData["token_type"];
-                    int expiresIn = int.Parse(tokenData["expires_in"]);
-                    string expIn = expiresIn.ToString();
-                    ObjCbsPosting.StoreTokenValues(accessToken, scope, tokenType, expIn, ddlProname2.SelectedItem.Value, Session["UserId"].ToString());
-                    obj.Write("API RESPONSE: " + responseContentToken, Session["LogFileName"].ToString());
+
+                    ServicePointManager.SecurityProtocol = (SecurityProtocolType)3072;
+
+                    ServicePointManager.ServerCertificateValidationCallback = delegate { return true; };
+                    HttpWebRequest request = (HttpWebRequest)WebRequest.Create(tokenUrl);
+                    request.Method = "POST";
+                    request.ContentType = "application/x-www-form-urlencoded";
+                    request.Headers["Authorization"] = "Basic " + authValue;
+
+
+                    using (StreamWriter writer = new StreamWriter(request.GetRequestStream()))
+                    {
+                        writer.Write(postData);
+                    }
+
+
+                    using (HttpWebResponse response = (HttpWebResponse)request.GetResponse())
+                    using (StreamReader reader = new StreamReader(response.GetResponseStream()))
+                    {
+                        responseContentToken = reader.ReadToEnd();
+                        var tokenData = JsonConvert.DeserializeObject<Dictionary<string, string>>(responseContentToken);
+                        string accessToken = tokenData["access_token"];
+                        string scope = tokenData["scope"];
+                        string tokenType = tokenData["token_type"];
+                        int expiresIn = int.Parse(tokenData["expires_in"]);
+                        string expIn = expiresIn.ToString();
+                        obj.Write("API RESPONSE: " + responseContentToken, Session["LogFileName"].ToString());
+                        obj.Write("API RESPONSE: " + accessToken, Session["LogFileName"].ToString());
+                        obj.Write("API RESPONSE: " + scope, Session["LogFileName"].ToString());
+                        obj.Write("API RESPONSE: " + tokenType, Session["LogFileName"].ToString());
+                        obj.Write("API RESPONSE: " + expIn, Session["LogFileName"].ToString());
+                        obj.Write("API RESPONSE: " + ddlProname2.SelectedItem.Value, Session["LogFileName"].ToString());
+                        obj.Write("API RESPONSE: " + Session["UserId"].ToString(), Session["LogFileName"].ToString());
+                        string MESSAGE = ObjCbsPosting.StoreTokenValues(accessToken, scope, tokenType, expIn, ddlProname2.SelectedItem.Value, Session["UserId"].ToString());
+                        obj.Write("API RESPONSE: " + MESSAGE, Session["LogFileName"].ToString());
+                    }
+
+
                 }
-
-                ////////APIINITIATE//////
-
-
-                DataTable dt = new DataTable();
-                string bearerToken = "";
-                string ExpiryDate = "";
-                string Acc_Txn_Type = string.Empty;
-                dt = ObjCbsPosting.GetTokenValues();
-                if (dt.Rows.Count > 0)
+                catch (WebException ex)
                 {
-                    bearerToken = dt.Rows[0]["Access_Token"].ToString();
-                    ExpiryDate = dt.Rows[0]["ExpiryDate"].ToString();
+                    string errorResponse = string.Empty;
+                    if (ex.Response != null)
+                    {
+                        using (StreamReader reader = new StreamReader(ex.Response.GetResponseStream()))
+                        {
+                            errorResponse = reader.ReadToEnd();
+                        }
+                    }
+
+
+                    obj.Write("API RESPONSE: " + ex.Message, Session["LogFileName"].ToString());
+                    obj.Write("Error Response: " + errorResponse, Session["LogFileName"].ToString());
                 }
-
-
-                DateTime expiryDate = Convert.ToDateTime(ExpiryDate);
-                if (expiryDate < DateTime.Now)
+                catch (Exception ex)
                 {
-                    obj.Write("TOKEN EXPIRED: Bearer " + bearerToken, Session["LogFileName"].ToString());
+
+                    obj.Write("Unexpected Error: " + ex.Message, Session["LogFileName"].ToString());
                 }
-                else
-                {
+                //obj.Write("TOKEN EXPIRED: Bearer " + bearerToken, Session["LogFileName"].ToString());
+            }
+            else
+            {
+                string msgHdrResult = string.Empty;
+                string msgBdyStatus = string.Empty;
+                string TransactionType = ddlEntryType2.SelectedItem.Value;
+                string ProductType = ddlProname2.SelectedItem.Value;
+                DataTable dt1 = new DataTable();
+                string bearerToken1 = "";
+                //string ExpiryDate = "";
+                string responseContent = string.Empty;
+                string Ref = "ESFB";
+                DateTime now = DateTime.Now;
+                string dateTime = now.ToString("ddMMyyyyHHmmss");
+                string GL_RefNum = Ref + dateTime;
+                string allResponses = "";
+                string errorResponse = string.Empty;
+                string UserResponse = string.Empty;
+                
+               
                     ServicePointManager.SecurityProtocol = (SecurityProtocolType)3072;
                     ServicePointManager.ServerCertificateValidationCallback = delegate { return true; };
                     List<APITransactionDetails> selectedTransactions = new List<APITransactionDetails>();
@@ -1389,7 +1515,7 @@ namespace StarRECON
                         if (chkSelect != null && chkSelect.Checked)
                         {
                             APITransactionDetails transactionDetails = new APITransactionDetails();
-                            //transactionDetails.Product = ((Label)row.FindControl("lblProductName")).Text;
+                            //transactionDetails.Product = ((Label)row.FindControl("lblProductName")).Text;   lblRemarks
                             transactionDetails.TxnUniqueID = ((Label)row.FindControl("lblTxnUniqueID")).Text;
                             transactionDetails.TxnDesc = ((Label)row.FindControl("lblTxnDesc")).Text;
                             transactionDetails.TxnIdentifier = ((Label)row.FindControl("lblTxnIdentifier")).Text;
@@ -1400,6 +1526,7 @@ namespace StarRECON
                             transactionDetails.TxnAmount = ((Label)row.FindControl("lblTxnAmount")).Text;
                             transactionDetails.Debit_GL = ((Label)row.FindControl("lblDebitGL")).Text;
                             transactionDetails.Credit_GL = ((Label)row.FindControl("lblCreditGL")).Text;
+                            transactionDetails.RemarksNaration = ((Label)row.FindControl("lblRemarks")).Text;
 
                             selectedTransactions.Add(transactionDetails);
                         }
@@ -1421,7 +1548,9 @@ namespace StarRECON
                         string conID = GenerateConversationID(appId);
                         string exRefID = GenerateExternalReferenceId();
                         string chanlID = "RCN";
-                        string remarks = "NEFT PROCESS CBS POSTING";
+                        //string remarks = "NEFT PROCESS CBS POSTING";
+                        string remarks = "NEFT Rev ";
+                        string narrative = remarks + transaction.TxnIdentifier;
                         string BalReq = "N";
                         string apiUrl = "https://apibanking-uat.equitasbank.com/ift/v1.0.0/create";
                         var requestObj = new
@@ -1457,9 +1586,9 @@ namespace StarRECON
                                     toAccountCCY = 1,
                                     txnAmount = transaction.TxnAmount,
                                     txnType = Acc_Txn_Type,
-                                    glReferenceNo = transaction.TxnIdentifier,
+                                    glReferenceNo = (DateTime.Now.ToString("ddMMyyyy")),
                                     toAccountBranch = "0",
-                                    narrative = remarks,
+                                    narrative = transaction.RemarksNaration,
                                     balanceRequired = BalReq
                                 }
                             }
@@ -1473,12 +1602,12 @@ namespace StarRECON
                             webRequest.Method = "POST";
                             webRequest.ContentType = "application/json";
                             webRequest.PreAuthenticate = true;
-                            webRequest.Headers["Authorization"] = "Bearer " + bearerToken;
+                            webRequest.Headers["Authorization"] = "Bearer " + bearerToken1;
                             if (Session["LogFileName"] != null)
                             {
-                                string maskedToken = bearerToken.Length > 4 ? bearerToken.Substring(0, 4) + "****" : "****";
+                                string maskedToken = bearerToken1.Length > 4 ? bearerToken1.Substring(0, 4) + "****" : "****";
                                 obj.Write("AUTHORIZATION HEADER: Bearer " + maskedToken, Session["LogFileName"].ToString());
-                                obj.Write("AUTHORIZATION HEADER TOKEN: Bearer " + bearerToken, Session["LogFileName"].ToString());
+                                obj.Write("AUTHORIZATION HEADER TOKEN: Bearer " + bearerToken1, Session["LogFileName"].ToString());
                             }
 
                             webRequest.Timeout = 60000;
@@ -1491,31 +1620,51 @@ namespace StarRECON
                             }
                             if (Session["LogFileName"] != null)
                             {
-                                obj.Write("API REQUEST BODY: " + requestBody, Session["LogFileName"].ToString());
+                                obj.Write("API REQUEST BODY1: " + requestBody, Session["LogFileName"].ToString());
                             }
                             using (HttpWebResponse response = (HttpWebResponse)webRequest.GetResponse())
                             using (StreamReader reader = new StreamReader(response.GetResponseStream()))
                             {
-                                string responseContent = reader.ReadToEnd();
+                                responseContent = reader.ReadToEnd();
                                 var jsonObject = JObject.Parse(responseContent);
-                                string msgHdrResult = jsonObject["initiateDigiIFTRep"]["msgHdr"]["result"].ToString();
-                                string msgBdyStatus = jsonObject["initiateDigiIFTRep"]["msgBdy"]["status"].ToString();
+                                msgHdrResult = jsonObject["initiateDigiIFTRep"]["msgHdr"]["result"].ToString();
+                                msgBdyStatus = jsonObject["initiateDigiIFTRep"]["msgBdy"]["status"].ToString();
+                                obj.Write("API RESPONSE UPDATE1: " + msgHdrResult, Session["LogFileName"].ToString());
+                                obj.Write("API RESPONSE UPDATE2: " + msgBdyStatus, Session["LogFileName"].ToString());
                                 string ShortResponse = "msgHdrResult : " + msgHdrResult + " and msgBdyStatus : " + msgBdyStatus;
+                                obj.Write("API RESPONSE UPDATE: " + ShortResponse, Session["LogFileName"].ToString());
                                 ObjCbsPosting.StoreApiResponse(transaction.TxnUniqueID, responseContent, ShortResponse);
                                 if (Session["LogFileName"] != null)
                                 {
-                                    obj.Write("API RESPONSE: " + responseContent, Session["LogFileName"].ToString());
+                                    obj.Write("API RESPONSE2: " + responseContent, Session["LogFileName"].ToString());
+
                                 }
+                                if (msgHdrResult == "OK")
+                                {
+                                    ObjCbsPosting.UpdateApiResponse(transaction.TxnUniqueID, "POSTED", "CBS POSTING SUCCESS", conID, TransactionType, ProductType, "");
+                                    obj.Write("API RESPONSE3: " + responseContent, Session["LogFileName"].ToString());
+                                    UserResponse = "CBS POSTING INITIATED AND SUCCESSFULLY POSTED AND CONVERSATION ID is " + conID;
+                                }
+                                //else if (msgHdrResult == "ERROR")
+                                //{
+                                //    ObjCbsPosting.UpdateApiResponse(transaction.TxnUniqueID, "NOT POSTED", "CBS POSTING FAILURE", conID, TransactionType, ProductType);
+                                //    obj.Write("API RESPONSE4: " + responseContent, Session["LogFileName"].ToString());
+                                //}
+                                ObjCbsPosting.gridPopulateTxnStatus(GridViewFileGenn, "F2", ddlAcIs2.SelectedItem.Value, txtValudate2.Text, txtTxnDate2.Text, txtAcNo2.Text, "", ddlProname2.SelectedItem.Text, "", "", ddlEntryType2.SelectedItem.Value, "", "Authorized");
                             }
                         }
                         catch (WebException ex)
                         {
-                            string errorResponse = string.Empty;
+
                             if (ex.Response != null)
                             {
                                 using (StreamReader reader = new StreamReader(ex.Response.GetResponseStream()))
                                 {
                                     errorResponse = reader.ReadToEnd();
+                                    ObjCbsPosting.UpdateApiResponse(transaction.TxnUniqueID, "NOT POSTED", "CBS POSTING FAILURE", conID, TransactionType, ProductType, "");
+                                    UserResponse = "CBS POSTING INITIATED AND FAIL TO POST AND CONVERSATION ID is " + conID;
+                                    ObjCbsPosting.gridPopulateTxnStatus(GridViewFileGenn, "F2", ddlAcIs2.SelectedItem.Value, txtValudate2.Text, txtTxnDate2.Text, txtAcNo2.Text, "", ddlProname2.SelectedItem.Text, "", "", ddlEntryType2.SelectedItem.Value, "", "Authorized");
+                                    ShowMsg(UserResponse);
                                 }
                             }
                             if (Session["LogFileName"] != null)
@@ -1527,6 +1676,7 @@ namespace StarRECON
                         catch (Exception ex)
                         {
                             string errorMessage = "Unexpected Error: " + ex.Message;
+                            ShowMsg(errorMessage);
                             string stackTrace = "Stack Trace: " + ex.StackTrace;
                             if (Session["LogFileName"] != null)
                             {
@@ -1535,31 +1685,17 @@ namespace StarRECON
                             }
 
                         }
-
+                        //allResponses += responseContent;
+                        //allResponses += errorResponse;
+                        allResponses += UserResponse;
                     }
-                }
+                    ShowMsg(allResponses);
             }
-            catch (WebException ex)
-            {
-                string errorResponse = string.Empty;
-                if (ex.Response != null)
-                {
-                    using (StreamReader reader = new StreamReader(ex.Response.GetResponseStream()))
-                    {
-                        errorResponse = reader.ReadToEnd();
-                    }
-                }
 
 
-                obj.Write("API RESPONSE: " + ex.Message, Session["LogFileName"].ToString());
-                obj.Write("Error Response: " + errorResponse, Session["LogFileName"].ToString());
-            }
-            catch (Exception ex)
-            {
-
-                obj.Write("Unexpected Error: " + ex.Message, Session["LogFileName"].ToString());
-            }
         }
+
+       
     }
 }
 

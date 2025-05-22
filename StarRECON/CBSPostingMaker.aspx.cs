@@ -36,7 +36,7 @@ namespace StarRECON
                 }
                 else
                 {
-                   
+
                 }
 
             }
@@ -44,7 +44,7 @@ namespace StarRECON
             {
                 if (!ex.Message.Contains("Thread was being aborted"))
                 {
-                   
+
                 }
             }
         }
@@ -93,48 +93,80 @@ namespace StarRECON
             {
                 if (ddlEntryType.SelectedItem.Value == "MNSB")
                 {
-                    string debitGL = DataBinder.Eval(e.Row.DataItem, "DEBIT_GL") as string;
-                    string creditGL = DataBinder.Eval(e.Row.DataItem, "CREDIT_GL") as string;
+                    Label lblDebitGL = (Label)e.Row.FindControl("lblDebitGL");
+                    string DEBIT_GL = lblDebitGL.Text;
+                    lblDebitGL.Visible = true;
 
-                    var lblDebitGL = e.Row.FindControl("lblDebitGL") as Label;
-                    var ddlDebitGL = e.Row.FindControl("ddlDebitGL") as DropDownList;
+                    Label lblCreditGL = (Label)e.Row.FindControl("lblCreditGL");
+                    string CREDIT_GL = lblDebitGL.Text;
+                    lblCreditGL.Visible = true;
+                      
+                    //string debitGL = DataBinder.Eval(e.Row.DataItem, "DEBIT_GL") as string;
+                    //string creditGL = DataBinder.Eval(e.Row.DataItem, "CREDIT_GL") as string;
 
-                    var lblCreditGL = e.Row.FindControl("lblCreditGL") as Label;
-                    var ddlCreditGL = e.Row.FindControl("ddlCreditGL") as DropDownList;
+                    //var lblDebitGL = e.Row.FindControl("lblDebitGL") as Label;
+                    //var ddlDebitGL = e.Row.FindControl("ddlDebitGL") as DropDownList;
 
-                    
-                    Label lblTxnDesc = (Label)e.Row.FindControl("lblTxnDesc");
-                    if (lblTxnDesc.Text == "EOD" || lblTxnDesc.Text == "SOD")
-                    {
-                        if (!string.IsNullOrEmpty(debitGL))
-                        {
-                            lblDebitGL.Visible = true;
-                            lblDebitGL.Text = debitGL; 
-                        }
-                        if (!string.IsNullOrEmpty(creditGL))
-                        {
-                            lblCreditGL.Visible = true;
-                            lblCreditGL.Text = creditGL;
-                        }
-                        if (ddlDebitGL != null && string.IsNullOrEmpty(debitGL))
-                        {
-                            ObjCbsPosting.BindDebitGL(ddlDebitGL, Session["FinId"].ToString(), PageName, ddlProductName.SelectedItem.Text);
-                            ddlDebitGL.Visible = true;
-                        }
+                    //var lblCreditGL = e.Row.FindControl("lblCreditGL") as Label;
+                    //var ddlCreditGL = e.Row.FindControl("ddlCreditGL") as DropDownList;
 
-                        if (ddlCreditGL != null && string.IsNullOrEmpty(creditGL))
-                        {
-                            ObjCbsPosting.BindCreditGL(ddlCreditGL, Session["FinId"].ToString(), PageName, ddlProductName.SelectedItem.Text);
-                            ddlCreditGL.Visible = true;
-                        }
-                    }
-                    else
-                    {
-                        lblDebitGL.Visible = true;
-                        lblCreditGL.Visible = true;
-                        ddlDebitGL.Visible = false;
-                        ddlCreditGL.Visible = false;
-                    }
+
+                    //Label lblTxnDesc = (Label)e.Row.FindControl("lblTxnDesc");
+                    //if (lblTxnDesc.Text == "EOD" || lblTxnDesc.Text == "SOD")
+                    //{
+                    //    lblDebitGL.Visible = true;
+                    //    lblCreditGL.Visible = true;
+                    //    ddlDebitGL.Visible = false;
+                    //    ddlCreditGL.Visible = false;
+                    //    //if (lblTxnDesc.Text == "EOD")
+                    //    //{
+                    //    //    ddlDebitGL.Visible = false;
+                    //    //    lblDebitGL.Visible = true;
+                    //    //    lblDebitGL.Text = "110040003";
+
+                    //    //    ddlCreditGL.Visible = false;
+                    //    //    lblCreditGL.Visible = true;
+                    //    //    lblCreditGL.Text = "110040001";
+                    //    //}
+                    //    //else if (lblTxnDesc.Text == "SOD")
+                    //    //{
+                    //    //    ddlDebitGL.Visible = false;
+                    //    //    lblDebitGL.Visible = true;
+                    //    //    lblDebitGL.Text = "110040001";
+
+                    //    //    ddlCreditGL.Visible = false;
+                    //    //    lblCreditGL.Visible = true;
+                    //    //    lblCreditGL.Text = "110040003";
+                    //    //}
+                    //    //if (!string.IsNullOrEmpty(debitGL))
+                    //    //{
+                    //    //    lblDebitGL.Visible = true;
+                    //    //    lblDebitGL.Text = debitGL;
+                    //    //}
+                    //    //if (!string.IsNullOrEmpty(creditGL))
+                    //    //{
+                    //    //    lblCreditGL.Visible = true;
+                    //    //    lblCreditGL.Text = creditGL;
+                    //    //}
+                    //    //if (ddlDebitGL != null && string.IsNullOrEmpty(debitGL))
+                    //    //{
+                    //    //    ObjCbsPosting.BindDebitGL(ddlDebitGL, Session["FinId"].ToString(), PageName, ddlProductName.SelectedItem.Text);
+                    //    //    ddlDebitGL.Visible = true;
+                    //    //}
+
+                    //    //if (ddlCreditGL != null && string.IsNullOrEmpty(creditGL))
+                    //    //{
+                    //    //    ObjCbsPosting.BindCreditGL(ddlCreditGL, Session["FinId"].ToString(), PageName, ddlProductName.SelectedItem.Text);
+                    //    //    ddlCreditGL.Visible = true;
+                    //    //}
+                    //}
+                    //else
+                    //{
+                    //    lblDebitGL.Visible = true;
+                    //    lblCreditGL.Visible = true;
+                    //    ddlDebitGL.Visible = false;
+                    //    ddlCreditGL.Visible = false;
+                    //}
                 }
                 else if (ddlEntryType.SelectedItem.Value == "NORMAL")
                 {
@@ -219,6 +251,16 @@ namespace StarRECON
                 btnFileGen.Visible = true;
                 btnCbsPosting.Visible = false;
             }
+            else if (ddlTransactionStatus.SelectedItem.Text == "POSTED")
+            {
+                btnFileGen.Visible = false;
+                btnCbsPosting.Visible = false;
+            }
+            else if (ddlTransactionStatus.SelectedItem.Text == "NOT POSTED")
+            {
+                btnFileGen.Visible = false;
+                btnCbsPosting.Visible = false;
+            }
             else if (ddlTransactionStatus.SelectedItem.Value == "")
             {
                 btnFileGen.Visible = false;
@@ -230,13 +272,14 @@ namespace StarRECON
         {
             DataTable dt = new DataTable();
             string errorMessage = "";
+            lblMessage.Text = "";
             if (string.IsNullOrEmpty(ddlEntryType.SelectedItem.Value))
             {
-                errorMessage += "Please select an Transaction Type.<br/>";
+                errorMessage += "Please select an Transaction Type^.<br/>";
             }
             if (string.IsNullOrEmpty(txtTxnDate.Text))
             {
-                errorMessage += "Please enter a Transaction Date.<br/>";
+                errorMessage += "Please enter a Transaction Date^.<br/>";
             }
             if (!string.IsNullOrEmpty(errorMessage))
             {
@@ -273,6 +316,7 @@ namespace StarRECON
         {
             string strMsg = "";
             string txnDate = "";
+            lblMessage.Text = "";
             string Debit_GL = string.Empty;
             string Credit_GL = string.Empty;
             string TXN_TYPE = ddlEntryType.Text;
@@ -328,14 +372,24 @@ namespace StarRECON
 
                         if (TxnDesc == "SOD" || TxnDesc == "EOD")
                         {
-                            DropDownList ddlDebitGL = (DropDownList)row.FindControl("ddlDebitGL");
-                            DropDownList ddlCreditGL = (DropDownList)row.FindControl("ddlCreditGL");
+                            Debit_GL = ((Label)row.FindControl("lblDebitGL")).Text;
+                            Credit_GL = ((Label)row.FindControl("lblCreditGL")).Text;
+                            //DropDownList ddlDebitGL = (DropDownList)row.FindControl("ddlDebitGL");
+                            //DropDownList ddlCreditGL = (DropDownList)row.FindControl("ddlCreditGL");
 
-                            if (ddlDebitGL != null && ddlCreditGL != null)
-                            {
-                                Debit_GL = ddlDebitGL.SelectedItem.Value;
-                                Credit_GL = ddlCreditGL.SelectedItem.Value;
-                            }
+                            //if (ddlDebitGL != null && ddlCreditGL != null)
+                            //{
+                            //    Debit_GL = ddlDebitGL.SelectedItem.Value;
+                            //    if (Debit_GL == "")
+                            //    {
+                            //        Debit_GL = ((Label)row.FindControl("lblDebitGL")).Text;
+                            //    }
+                            //    Credit_GL = ddlCreditGL.SelectedItem.Value;
+                            //    if (Credit_GL == "")
+                            //    {
+                            //        Credit_GL = ((Label)row.FindControl("lblCreditGL")).Text;
+                            //    }
+                            //}
 
                         }
                         else
@@ -354,7 +408,7 @@ namespace StarRECON
                         {
                             if (string.IsNullOrEmpty(Debit_GL) || string.IsNullOrEmpty(Credit_GL))
                             {
-                                ShowMsgg("Please ensure Debit_GL and Credit_GL are provided for transactions 'SOD' or 'EOD'^.");
+                                ShowMsg("Please ensure Debit_GL and Credit_GL are provided for transactions 'SOD' or 'EOD'.");
                                 return;
                             }
                             else
@@ -365,8 +419,10 @@ namespace StarRECON
                         }
                         else
                         {
+
                             ShowMsg(ObjCbsPosting.GridCBSPostingAuthorizeAdd_New(Product, TxnUniqueID, TxnDesc, TxnIdentifier, AccNO, TxnStatus, Acc_Iss, Deb_Cre, TxnDate, SettledDate, TxnAmount, SfmsBNO, Debit_GL, Credit_GL, "TO Be Authorize", "Insert", Status, Remarks, TxnDetailsType, "", CbsPostingUniqueID));
                             lblMsg.Text = "";
+
                         }
 
 
@@ -399,12 +455,35 @@ namespace StarRECON
                         DropDownList ddlDebitGL = (DropDownList)row.FindControl("ddlDebitGL");
                         TextBox txt_CREDIT_GL = (TextBox)row.FindControl("txt_CREDIT_GL");
                         string Product = ddlProductName.SelectedItem.Text;
+                        string lblCreditGL = ((Label)row.FindControl("lblCreditGL")).Text;
+                        string lblDebitGL = ((Label)row.FindControl("lblDebitGL")).Text;
                         string TxnDetailsType = ddlEntryType.SelectedItem.Value;
-                        if (ddlDebitGL != null && txt_CREDIT_GL != null)
+                        if (txt_CREDIT_GL != null && !string.IsNullOrEmpty(txt_CREDIT_GL.Text))
                         {
-                            Debit_GL = ddlDebitGL.SelectedItem.Value;
                             Credit_GL = txt_CREDIT_GL.Text;
                         }
+                        else
+                        {
+                            Credit_GL = lblCreditGL;
+                        }
+                        if (ddlDebitGL != null && !string.IsNullOrEmpty(ddlDebitGL.SelectedItem.Value))
+                        {
+                            Debit_GL = ddlDebitGL.SelectedItem.Value;
+                        }
+                        else
+                        {
+                            Debit_GL = lblDebitGL;
+                        }
+
+                        //if (ddlDebitGL != null && txt_CREDIT_GL != null)
+                        //{
+                        //    Debit_GL = ddlDebitGL.SelectedItem.Value;
+                        //    Credit_GL = txt_CREDIT_GL.Text;
+                        //    if (Credit_GL == "")
+                        //    {
+                        //        Credit_GL = lblCreditGL;
+                        //    }
+                        //}
 
                         if (string.IsNullOrEmpty(Debit_GL) || string.IsNullOrEmpty(Credit_GL) || string.IsNullOrEmpty(Remarks))
                         {
@@ -413,7 +492,6 @@ namespace StarRECON
                         }
                         else
                         {
-
                             ShowMsg(ObjCbsPosting.GridCBSPostingAuthorizeAdd_New(Product, TxnUniqueID, TxnDesc, TxnIdentifier, AccNO, TxnStatus, Acc_Iss, Deb_Cre, TxnDate, SettledDate, TxnAmount, SfmsBNO, Debit_GL, Credit_GL, "TO Be Authorize", "Insert", Status, Remarks, TxnDetailsType, "", CbsPostingUniqueID));
                             lblMsg.Text = "";
                         }
@@ -428,6 +506,7 @@ namespace StarRECON
         protected void btnDownload_Click(object sender, EventArgs e)
         {
             DataTable dt = new DataTable();
+            lblMessage.Text = "";
             try
             {
                 if (Session["Mode"].ToString() == "D")
@@ -459,6 +538,8 @@ namespace StarRECON
                             dr["TXN_STATUS"] = ((Label)row.FindControl("lblTxnStatus")).Text;
                             dr["ACC_ISS"] = ((Label)row.FindControl("lblAccIss")).Text;
                             dr["DEB_CRE"] = ((Label)row.FindControl("lblDebCre")).Text;
+                            dr["DEBIT_GL"] = ((Label)row.FindControl("lblDebitGL")).Text;
+                            dr["CREDIT_GL"] = ((Label)row.FindControl("lblCreditGL")).Text;
                             dr["TXN_DATE"] = ((Label)row.FindControl("lblTxnDate")).Text;
                             dr["SETTLED_DATE"] = ((Label)row.FindControl("lblSettledDate")).Text;
                             dr["TXN_AMOUNT"] = ((Label)row.FindControl("lblTxnAmount")).Text;
@@ -486,6 +567,8 @@ namespace StarRECON
                             dr["TXN_STATUS"] = ((Label)row.FindControl("lblTxnStatus")).Text;
                             dr["ACC_ISS"] = ((Label)row.FindControl("lblAccIss")).Text;
                             dr["DEB_CRE"] = ((Label)row.FindControl("lblDebCre")).Text;
+                            dr["DEBIT_GL"] = ((Label)row.FindControl("lblDebitGL")).Text;
+                            dr["CREDIT_GL"] = ((Label)row.FindControl("lblCreditGL")).Text;
                             dr["TXN_DATE"] = ((Label)row.FindControl("lblTxnDate")).Text;
                             dr["SETTLED_DATE"] = ((Label)row.FindControl("lblSettledDate")).Text;
                             dr["TXN_AMOUNT"] = ((Label)row.FindControl("lblTxnAmount")).Text;
@@ -538,121 +621,306 @@ namespace StarRECON
         {
             if (fuExcelUpload.HasFile)
             {
-                string filePath = Path.Combine(Server.MapPath("~/Files/CBS_Upload"), fuExcelUpload.FileName);
-                if (!Directory.Exists(Server.MapPath("~/Files/CBS_Upload")))
+                string TXN_TYPE = ddlEntryType.Text;
+                if (TXN_TYPE == "NORMAL")
                 {
-                    Directory.CreateDirectory(Server.MapPath("~/Files/CBS_Upload"));
-                }
 
-                fuExcelUpload.SaveAs(filePath);
-                DataTable dtExcel = new DataTable();
-                using (XLWorkbook workBook = new XLWorkbook(filePath))
-                {
-                    IXLWorksheet worksheet = workBook.Worksheet(1);
-                    bool firstRow = true;
-                    List<string> columnNames = new List<string>();
 
-                    foreach (IXLRow row in worksheet.RowsUsed())
+
+                    string filePath = Path.Combine(Server.MapPath("~/Files/CBS_Upload"), fuExcelUpload.FileName);
+                    if (!Directory.Exists(Server.MapPath("~/Files/CBS_Upload")))
                     {
-                        if (firstRow)
-                        {
-                            foreach (IXLCell cell in row.CellsUsed())
-                            {
-                                string columnName = cell.Value.ToString().Trim();
-                                columnNames.Add(columnName);
-                                dtExcel.Columns.Add(columnName);
-                            }
-                            firstRow = false;
-                        }
-                        else
-                        {
-                            DataRow dataRow = dtExcel.NewRow();
-                            int columnIndex = 0;
-                            foreach (string columnName in columnNames)
-                            {
-                                IXLCell cell = row.Cell(columnIndex + 1);
-                                dataRow[columnName] = cell.Value.ToString().Trim();
-                                columnIndex++;
-                            }
+                        Directory.CreateDirectory(Server.MapPath("~/Files/CBS_Upload"));
+                    }
 
-                            dtExcel.Rows.Add(dataRow);
+                    fuExcelUpload.SaveAs(filePath);
+                    DataTable dtExcel = new DataTable();
+                    using (XLWorkbook workBook = new XLWorkbook(filePath))
+                    {
+                        IXLWorksheet worksheet = workBook.Worksheet(1);
+                        bool firstRow = true;
+                        List<string> columnNames = new List<string>();
+
+                        foreach (IXLRow row in worksheet.RowsUsed())
+                        {
+                            if (firstRow)
+                            {
+                                foreach (IXLCell cell in row.CellsUsed())
+                                {
+                                    string columnName = cell.Value.ToString().Trim();
+                                    columnNames.Add(columnName);
+                                    dtExcel.Columns.Add(columnName);
+                                }
+                                firstRow = false;
+                            }
+                            else
+                            {
+                                DataRow dataRow = dtExcel.NewRow();
+                                int columnIndex = 0;
+                                foreach (string columnName in columnNames)
+                                {
+                                    IXLCell cell = row.Cell(columnIndex + 1);
+                                    dataRow[columnName] = cell.Value.ToString().Trim();
+                                    columnIndex++;
+                                }
+
+                                dtExcel.Rows.Add(dataRow);
+                            }
                         }
                     }
-                }
 
-                //ObjCbsPosting.datatableUpdate(dtExcel, txtRefNUm.Text);
+                    //ObjCbsPosting.datatableUpdate(dtExcel, txtRefNUm.Text);
 
-                //DataTable dt = new DataTable();
-                //dt = ObjCbsPosting.gridPopulateFileGenMakerNew(GridSearch, "F2", "", "", HttpContext.Current.Session["Txndate"].ToString(), "", "", Session["ProductType"].ToString(), "", "", HttpContext.Current.Session["Type"].ToString(), "", HttpContext.Current.Session["Transaction_Status"].ToString());
+                    //DataTable dt = new DataTable();
+                    //dt = ObjCbsPosting.gridPopulateFileGenMakerNew(GridSearch, "F2", "", "", HttpContext.Current.Session["Txndate"].ToString(), "", "", Session["ProductType"].ToString(), "", "", HttpContext.Current.Session["Type"].ToString(), "", HttpContext.Current.Session["Transaction_Status"].ToString());
 
-                //CheckGridRowsBasedOnDataTable(dtExcel);
+                    //CheckGridRowsBasedOnDataTable(dtExcel);
 
-                //// Match TXN_UNIQUE_ID and update status
-                foreach (GridViewRow row in GridSearch.Rows)
-                {
-                    Label lblTxnID = (Label)row.FindControl("lblTxnUniqueID");
-                    Label lblStatus = (Label)row.FindControl("lblStatus_CODE");
-                    Label lblCreditGL = (Label)row.FindControl("lblCreditGL");
-                    Label lblDebitGL = (Label)row.FindControl("lblDebitGL");
-                    Label lblRemarks = (Label)row.FindControl("lblRemarks");
-
-                    DropDownList ddlCreditGL = (DropDownList)row.FindControl("ddlCreditGL");
-                    DropDownList ddlDebitGL = (DropDownList)row.FindControl("ddlDebitGL");
-                    TextBox txtCreditGL = (TextBox)row.FindControl("txt_CREDIT_GL");
-                    TextBox txtCbsRemarks = (TextBox)row.FindControl("txtRemarks");
-
-                    if (lblTxnID != null && lblStatus != null)
+                    //// Match TXN_UNIQUE_ID and update status
+                    foreach (GridViewRow row in GridSearch.Rows)
                     {
-                        string txnID = lblTxnID.Text.ToString().Trim();
+                        Label lblTxnID = (Label)row.FindControl("lblTxnUniqueID");
+                        Label lblAMount = (Label)row.FindControl("lblTxnAmount");
+                        Label lblStatus = (Label)row.FindControl("lblStatus_CODE");
+                        Label lblCreditGL = (Label)row.FindControl("lblCreditGL");
+                        Label lblDebitGL = (Label)row.FindControl("lblDebitGL");
+                        Label lblRemarks = (Label)row.FindControl("lblRemarks");
 
-                        DataRow[] matchingRows = dtExcel.Select("TXN_UNI_ID = '" + txnID + "'");
+                        DropDownList ddlCreditGL = (DropDownList)row.FindControl("ddlCreditGL");
+                        DropDownList ddlDebitGL = (DropDownList)row.FindControl("ddlDebitGL");
+                        TextBox txtCreditGL = (TextBox)row.FindControl("txt_CREDIT_GL");
+                        TextBox txtCbsRemarks = (TextBox)row.FindControl("txtRemarks");
 
-                        if (matchingRows.Length > 0)
+                        if (lblTxnID != null && lblStatus != null)
                         {
-                            lblStatus.Text = matchingRows[0]["STATUS"].ToString(); // Update Status
-                            lblCreditGL.Text = matchingRows[0]["CREDIT_GL"].ToString();
-                            lblDebitGL.Text = matchingRows[0]["DEBIT_GL"].ToString();
-                            lblRemarks.Text = matchingRows[0]["REMARKS"].ToString();
+                            string txnID = lblTxnID.Text.ToString().Trim();
+                            string amount = lblAMount.Text.ToString().Trim();
+                            string condition = "TXN_UNI_ID = '" + txnID + "' AND TXN_AMOUNT = '" + amount + "'";
+                            DataRow[] matchingRows = dtExcel.Select(condition);
 
-                            if (!string.IsNullOrEmpty(matchingRows[0]["DEBIT_GL"].ToString()))
+                            //DataRow[] matchingRows = dtExcel.Select("TXN_UNI_ID = '" + txnID + "'");
+
+                            if (matchingRows.Length > 0)
                             {
-                                ddlDebitGL.Visible = false;
-                                lblDebitGL.Visible = true; 
+                                lblStatus.Text = matchingRows[0]["STATUS"].ToString(); // Update Status
+                                lblCreditGL.Text = matchingRows[0]["CREDIT_GL"].ToString();
                                 lblDebitGL.Text = matchingRows[0]["DEBIT_GL"].ToString();
-                            }
-                            else
-                            {
-                                ddlDebitGL.Visible = true; 
-                                lblDebitGL.Visible = false;
-                            }
+                                lblRemarks.Text = matchingRows[0]["REMARKS"].ToString();
 
-                            if (!string.IsNullOrEmpty(matchingRows[0]["CREDIT_GL"].ToString()))
-                            {
-                                ddlCreditGL.Visible = false; 
-                                txtCreditGL.Text = matchingRows[0]["CREDIT_GL"].ToString(); 
-                            }
-                            else
-                            {
-                                ddlCreditGL.Visible = false; 
-                                txtCreditGL.Text = string.Empty; 
-                            }
+                                if (!string.IsNullOrEmpty(matchingRows[0]["DEBIT_GL"].ToString()))
+                                {
+                                    ddlDebitGL.Visible = false;
+                                    lblDebitGL.Visible = true;
+                                    lblDebitGL.Text = matchingRows[0]["DEBIT_GL"].ToString();
+                                }
+                                else
+                                {
+                                    ddlDebitGL.Visible = true;
+                                    lblDebitGL.Visible = false;
+                                }
 
-                            if (!string.IsNullOrEmpty(matchingRows[0]["REMARKS"].ToString()))
-                            {
-                                lblRemarks.Visible = false;
-                                txtCbsRemarks.Text = matchingRows[0]["REMARKS"].ToString();
+                                if (!string.IsNullOrEmpty(matchingRows[0]["CREDIT_GL"].ToString()))
+                                {
+                                    ddlCreditGL.Visible = false;
+                                    lblCreditGL.Visible = true;
+                                    lblCreditGL.Text = matchingRows[0]["CREDIT_GL"].ToString();
+                                    txtCreditGL.Visible = false;
+                                }
+                                else
+                                {
+                                    ddlCreditGL.Visible = false;
+                                    txtCreditGL.Text = string.Empty;
+                                }
+
+                                if (!string.IsNullOrEmpty(matchingRows[0]["REMARKS"].ToString()))
+                                {
+                                    lblRemarks.Visible = false;
+                                    txtCbsRemarks.Text = matchingRows[0]["REMARKS"].ToString();
+                                }
+                                else
+                                {
+                                    lblRemarks.Visible = false;
+                                    //txtCreditGL.Text = string.Empty;
+                                }
+                                //ddlCreditGL,txt_CREDIT_GL,lblCreditGL,lblDebitGL,ddlDebitGL
                             }
-                            else
-                            {
-                                lblRemarks.Visible = false;
-                                txtCreditGL.Text = string.Empty;
-                            }
-                            //ddlCreditGL,txt_CREDIT_GL,lblCreditGL,lblDebitGL,ddlDebitGL
                         }
                     }
+                    CheckGridRowsBasedOnDataTable(dtExcel);
+                    lblMessage.Text = "Grid updated successfully!";
+
+
+
                 }
-                CheckGridRowsBasedOnDataTable(dtExcel);
-                lblMessage.Text = "Grid updated successfully!";
+                else if (TXN_TYPE == "MNSB")
+                {
+
+
+                    string filePath = Path.Combine(Server.MapPath("~/Files/CBS_Upload"), fuExcelUpload.FileName);
+                    if (!Directory.Exists(Server.MapPath("~/Files/CBS_Upload")))
+                    {
+                        Directory.CreateDirectory(Server.MapPath("~/Files/CBS_Upload"));
+                    }
+
+                    fuExcelUpload.SaveAs(filePath);
+                    DataTable dtExcel = new DataTable();
+                    using (XLWorkbook workBook = new XLWorkbook(filePath))
+                    {
+                        IXLWorksheet worksheet = workBook.Worksheet(1);
+                        bool firstRow = true;
+                        List<string> columnNames = new List<string>();
+
+                        foreach (IXLRow row in worksheet.RowsUsed())
+                        {
+                            if (firstRow)
+                            {
+                                foreach (IXLCell cell in row.CellsUsed())
+                                {
+                                    string columnName = cell.Value.ToString().Trim();
+                                    columnNames.Add(columnName);
+                                    dtExcel.Columns.Add(columnName);
+                                }
+                                firstRow = false;
+                            }
+                            else
+                            {
+                                DataRow dataRow = dtExcel.NewRow();
+                                int columnIndex = 0;
+                                foreach (string columnName in columnNames)
+                                {
+                                    IXLCell cell = row.Cell(columnIndex + 1);
+                                    dataRow[columnName] = cell.Value.ToString().Trim();
+                                    columnIndex++;
+                                }
+
+                                dtExcel.Rows.Add(dataRow);
+                            }
+                        }
+                    }
+
+                    //ObjCbsPosting.datatableUpdate(dtExcel, txtRefNUm.Text);
+
+                    //DataTable dt = new DataTable();
+                    //dt = ObjCbsPosting.gridPopulateFileGenMakerNew(GridSearch, "F2", "", "", HttpContext.Current.Session["Txndate"].ToString(), "", "", Session["ProductType"].ToString(), "", "", HttpContext.Current.Session["Type"].ToString(), "", HttpContext.Current.Session["Transaction_Status"].ToString());
+
+                    //CheckGridRowsBasedOnDataTable(dtExcel);
+
+                    //// Match TXN_UNIQUE_ID and update status
+                    foreach (GridViewRow row in GridSearch.Rows)
+                    {
+                        Label lblTxnID = (Label)row.FindControl("lblTxnUniqueID");
+                        Label lblAMount = (Label)row.FindControl("lblTxnAmount");
+                        Label lblTXN_DESC = (Label)row.FindControl("lblTxnDesc");
+
+                        Label lblStatus = (Label)row.FindControl("lblStatus_CODE");
+                        Label lblCreditGL = (Label)row.FindControl("lblCreditGL");
+                        Label lblDebitGL = (Label)row.FindControl("lblDebitGL");
+                        Label lblRemarks = (Label)row.FindControl("lblRemarks");
+
+                        DropDownList ddlCreditGL = (DropDownList)row.FindControl("ddlCreditGL");
+                        DropDownList ddlDebitGL = (DropDownList)row.FindControl("ddlDebitGL");
+                        TextBox txtCreditGL = (TextBox)row.FindControl("txt_CREDIT_GL");
+                        TextBox txtCbsRemarks = (TextBox)row.FindControl("txtRemarks");
+
+                        if (lblTxnID != null && lblStatus != null)
+                        {
+                            string txnID = lblTxnID.Text.ToString().Trim();
+                            string TXN_DESC = lblTXN_DESC.Text.ToString().Trim();
+                            string amount = lblAMount.Text.ToString().Trim();
+                            string condition = "TXN_UNI_ID = '" + txnID + "' AND TXN_AMOUNT = '" + amount + "'";
+                            DataRow[] matchingRows = dtExcel.Select(condition);
+                            //DataRow[] matchingRows = dtExcel.Select("TXN_UNI_ID = '" + txnID + "'");
+
+                            if (TXN_DESC == "SOD" || TXN_DESC == "EOD")
+                            {
+
+
+                                if (matchingRows.Length > 0)
+                                {
+                                    lblStatus.Text = matchingRows[0]["STATUS"].ToString(); // Update Status
+                                    lblCreditGL.Text = matchingRows[0]["CREDIT_GL"].ToString();
+                                    lblDebitGL.Text = matchingRows[0]["DEBIT_GL"].ToString();
+                                    lblRemarks.Text = matchingRows[0]["REMARKS"].ToString();
+
+                                    if (!string.IsNullOrEmpty(matchingRows[0]["DEBIT_GL"].ToString()))
+                                    {
+                                        ddlDebitGL.Visible = false;
+                                        lblDebitGL.Visible = true;
+                                        lblDebitGL.Text = matchingRows[0]["DEBIT_GL"].ToString();
+                                    }
+                                    else
+                                    {
+                                        ddlDebitGL.Visible = true;
+
+                                    }
+
+                                    if (!string.IsNullOrEmpty(matchingRows[0]["CREDIT_GL"].ToString()))
+                                    {
+                                        ddlCreditGL.Visible = false;
+                                        txtCreditGL.Visible = false;
+                                        lblCreditGL.Visible = true;
+                                        lblCreditGL.Text = matchingRows[0]["CREDIT_GL"].ToString();
+                                    }
+                                    else
+                                    {
+                                        ddlCreditGL.Visible = true;
+                                        txtCreditGL.Visible = false;
+                                    }
+
+                                    if (!string.IsNullOrEmpty(matchingRows[0]["REMARKS"].ToString()))
+                                    {
+                                        lblRemarks.Visible = false;
+                                        txtCbsRemarks.Visible = true;
+                                        txtCbsRemarks.Text = matchingRows[0]["REMARKS"].ToString();
+
+                                    }
+                                    else
+                                    {
+                                        txtCbsRemarks.Visible = true;
+                                        //lblRemarks.Visible = false;
+                                        //txtCreditGL.Text = string.Empty;
+                                    }
+                                    //ddlCreditGL,txt_CREDIT_GL,lblCreditGL,lblDebitGL,ddlDebitGL
+                                }
+
+
+                            }
+                            else
+                            {
+
+
+                                if (matchingRows.Length > 0)
+                                {
+                                    lblStatus.Text = matchingRows[0]["STATUS"].ToString();
+                                    lblRemarks.Text = matchingRows[0]["REMARKS"].ToString();
+                                    if (!string.IsNullOrEmpty(matchingRows[0]["REMARKS"].ToString()))
+                                    {
+                                        lblRemarks.Visible = false;
+                                        txtCbsRemarks.Visible = true;
+                                        txtCbsRemarks.Text = matchingRows[0]["REMARKS"].ToString();
+
+                                    }
+                                    else
+                                    {
+                                        txtCbsRemarks.Visible = true;
+                                        //lblRemarks.Visible = false;
+                                        //txtCreditGL.Text = string.Empty;
+                                    }
+                                }
+                            }
+
+
+                        }
+                    }
+                    CheckGridRowsBasedOnDataTable(dtExcel);
+                    lblMessage.Text = "Grid updated successfully!";
+
+
+
+
+
+                }
+
             }
             else
             {
@@ -726,7 +994,7 @@ namespace StarRECON
 
         protected void BtnFileGenration_Click(object sender, EventArgs e)
         {
-
+            List<string> txnUniqueIDList = new List<string>();
             bool isSelected = false;
 
             foreach (GridViewRow row in GridSearch.Rows)
@@ -742,7 +1010,7 @@ namespace StarRECON
             if (!isSelected)
             {
                 ShowMsgg("Please select at least one transaction to process^.");
-                return; 
+                return;
             }
 
             if (ddlEntryType.SelectedItem.Text != "--Select--" && ddlEntryType.SelectedItem.Text != "")
@@ -867,7 +1135,8 @@ namespace StarRECON
                     {
                         // Body of the content
                         string TxnUniqueID = ((Label)row.FindControl("lblTxnUniqueID")).Text;
-                        ObjCbsPosting.InsertBatchNumberGefu(batchNumber, TxnUniqueID);
+                        txnUniqueIDList.Add(TxnUniqueID);
+                        //ObjCbsPosting.InsertBatchNumberGefu(batchNumber, TxnUniqueID);
                         // Retrieve header fields and lengths from XML
                         bodyfields = XMLDom.SelectSingleNode("CONFIGURATION/BODYMSG/BODYMSG_MESSAGE_FIELD").InnerText.ToString();
                         string[] Bdy_fld_split = bodyfields.Split(',');
@@ -1396,19 +1665,38 @@ namespace StarRECON
 
                 //// Append the footer to the GEFU content
                 //gefuContent.AppendLine(footerLine);
-                string fullFilePath = filePath + fileName;
-                System.IO.File.WriteAllText(fullFilePath, gefuContent.ToString());
+
+                if (F_sumof_dr_amount == F_sumof_cr_amount)
+                {
+
+                    foreach (var txnID in txnUniqueIDList)
+                    {
+                        string TransactionType = ddlEntryType.SelectedItem.Value;
+                        string ProductType = ddlProductName.SelectedItem.Value;
+                        //ObjCbsPosting.InsertBatchNumberGefu(batchNumber, txnID, "");
+                        ObjCbsPosting.UpdateApiResponse(txnID, "POSTED", "CBS GEFU POSTING SUCCESS", "", TransactionType, ProductType, batchNumber);
+                    }
+
+                    string fullFilePath = filePath + fileName;
+                    System.IO.File.WriteAllText(fullFilePath, gefuContent.ToString());
 
 
-                // Trigger file download in the browser
-                Response.Clear(); // Clear any previous content in the response
-                Response.ContentType = "application/octet-stream"; // This tells the browser to treat the file as a download
-                Response.AddHeader("Content-Disposition", "attachment; filename=" + fileName); // Set the filename for download
-                Response.Write(gefuContent.ToString()); // Write the content of the file to the response
-                Response.End();
+                    // Trigger file download in the browser
+                    Response.Clear(); // Clear any previous content in the response
+                    Response.ContentType = "application/octet-stream"; // This tells the browser to treat the file as a download
+                    Response.AddHeader("Content-Disposition", "attachment; filename=" + fileName); // Set the filename for download
+                    Response.Write(gefuContent.ToString()); // Write the content of the file to the response
+                    Response.Flush(); // Ensures the response content is sent
+                    //HttpContext.Current.Response.SuppressContent = true; // Prevent further content rendering
+                    //System.Web.HttpContext.Current.ApplicationInstance.CompleteRequest();
+                    Response.End();
 
-                ShowMsg("Successfully generate the GEGU file ...!");
-
+                    ShowMsg("Successfully generate the GEGU file ...!");
+                }
+                else
+                {
+                    ShowMsg("The Debit and Credit sum of amount is different. Please check before generate the GEFU file...!");
+                }
 
             }
             else

@@ -120,6 +120,68 @@ namespace StarRECON.App_Class
             sw.WriteLine(str);
             sw.Close();
         }
+        public void rptvsglRoundFigureConvert(string file, string xLSavePath, string outputpath, string filename)
+        {
+            SpireXLS.Workbook workbook = new SpireXLS.Workbook();
+            workbook.LoadFromFile(file);
+
+
+            SpireXLS.Worksheet sheet = workbook.Worksheets[0];
+            for (int row = 1; row <= sheet.LastRow; row++)
+            {
+
+                CellRange cell = sheet.Range[row, 3];
+                if (cell.NumberValue != double.NaN)
+                {
+                    cell.NumberFormat = "0.00";
+                }
+            }
+            sheet.SaveToFile(outputpath, "^", Encoding.UTF8);
+            StreamReader file1 = new StreamReader(outputpath);
+            string str = file1.ReadToEnd();
+            file1.Close();
+            str = str.Replace("\"", "");
+            StreamWriter sw = File.CreateText(outputpath);
+            sw.WriteLine(str);
+            sw.Close();
+        }
+        public void rptvsglLoanRoundFigureConvert(string file, string xLSavePath, string outputpath, string filename)
+        {
+            SpireXLS.Workbook workbook = new SpireXLS.Workbook();
+            workbook.LoadFromFile(file);
+
+
+            SpireXLS.Worksheet sheet = workbook.Worksheets[0];
+            int[] targetColumns = { 22, 24, 26, 28, 29, 30, 31, 36, 37, 78, 79 };
+
+            for (int row = 1; row <= sheet.LastRow; row++)
+            {
+
+                //CellRange cell = sheet.Range[row, 3];
+                //if (cell.NumberValue != double.NaN)
+                //{
+                //    cell.NumberFormat = "0.00";
+                //}
+                foreach (int col in targetColumns)
+                {
+                    CellRange cell = sheet.Range[row, col];
+
+                    // Apply format if the cell contains a number and is not empty
+                    if (!double.IsNaN(cell.NumberValue))
+                    {
+                        cell.NumberFormat = "0.00";
+                    }
+                }
+            }
+            sheet.SaveToFile(outputpath, "^", Encoding.UTF8);
+            StreamReader file1 = new StreamReader(outputpath);
+            string str = file1.ReadToEnd();
+            file1.Close();
+            str = str.Replace("\"", "");
+            StreamWriter sw = File.CreateText(outputpath);
+            sw.WriteLine(str);
+            sw.Close();
+        }
         //NEFT RBI STATEMENT
         public void NEFTRoundFigureConvert(string file, string xLSavePath, string outputpath, string filename)
         {

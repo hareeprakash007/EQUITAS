@@ -2422,7 +2422,7 @@ namespace StarRecon
                             objTask.Write("Files Name & Path : ");
                         }
                     }
-                    else if (_browsedFileNameSelected.ToUpper().Contains("GL_ACCT_") || _browsedFileNameSelected.ToUpper().Contains("SELF_REGISTRATION-CBS") || _browsedFileNameSelected.Contains("TAG_ISSUANCE-CBS") || _browsedFileNameSelected.Contains("TAG_RECHARGE-CBS"))
+                    else if (_browsedFileNameSelected.ToUpper().Contains("GL_ACCT_OLD") || _browsedFileNameSelected.ToUpper().Contains("SELF_REGISTRATION-CBS") || _browsedFileNameSelected.Contains("TAG_ISSUANCE-CBS") || _browsedFileNameSelected.Contains("TAG_RECHARGE-CBS"))
                     {
                         //  File Convertion & Name Conversion
 
@@ -2599,6 +2599,18 @@ namespace StarRecon
                     {
                         _newFile = ExtractFilesPath + _browsedFileNameSelected.Replace(".XLS", "").Trim().ToUpper() + ".CSV";
                         fConvert.RoundFigureConvert(ExtractFilesPath + _browsedFileNameSelected.Trim().ToUpper(), ExtractFilesPath, _newFile, _browsedFileNameSelected.Trim().ToUpper());
+
+                    }
+                    else if (_browsedFileNameSelected.ToUpper().Contains("GL_SET"))
+                    {
+                        _newFile = ExtractFilesPath + _browsedFileNameSelected.Replace(".XLSX", "").Trim().ToUpper() + ".CSV";
+                        fConvert.rptvsglRoundFigureConvert(ExtractFilesPath + _browsedFileNameSelected.Trim().ToUpper(), ExtractFilesPath, _newFile, _browsedFileNameSelected.Trim().ToUpper());
+
+                    }
+                    else if (_browsedFileNameSelected.ToUpper().Contains("LOAN_ACCOUNT_BALANCE_DPD_"))
+                    {
+                        _newFile = ExtractFilesPath + _browsedFileNameSelected.Replace(".XLSB", "").Trim().ToUpper() + ".CSV";
+                        fConvert.rptvsglLoanRoundFigureConvert(ExtractFilesPath + _browsedFileNameSelected.Trim().ToUpper(), ExtractFilesPath, _newFile, _browsedFileNameSelected.Trim().ToUpper());
 
                     }
                     //NEFT RBI
@@ -4312,7 +4324,7 @@ namespace StarRecon
                         objTask.Write("Files Name & Path : ");
                     }
                 }
-                else if (_browsedFileNameSelected.ToUpper().Contains("GL_ACCT_") || _browsedFileNameSelected.ToUpper().Contains("SELF_REGISTRATION-CBS") || _browsedFileNameSelected.Contains("TAG_ISSUANCE-CBS") || _browsedFileNameSelected.Contains("TAG_RECHARGE-CBS"))
+                else if (_browsedFileNameSelected.ToUpper().Contains("GL_ACCT_OLD") || _browsedFileNameSelected.ToUpper().Contains("SELF_REGISTRATION-CBS") || _browsedFileNameSelected.Contains("TAG_ISSUANCE-CBS") || _browsedFileNameSelected.Contains("TAG_RECHARGE-CBS"))
                 {
                     //  File Convertion & Name Conversion
 

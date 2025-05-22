@@ -134,6 +134,22 @@
         }
     </script>
     <script type="text/javascript" language="javascript">
+        function rebindGrid(message) {
+            debugger;
+            // Show alert message (only if a message is provided)
+            if (message && message !== "") {
+                alert(message);
+            }
+
+            setTimeout(function () {
+                __doPostBack('btnBindGrid', '');
+            }, 3000); // Adjust timing if necessary
+
+            return false; // Prevent full page reload
+        }
+    </script>
+    <script type="text/javascript" language="javascript">
+
         function SelectAll1(headerCheckbox) {
             var gridView = document.getElementById('<%= GridSearch.ClientID %>');
             var rows = gridView.getElementsByTagName('tr');
@@ -272,7 +288,7 @@
                                                                     </tr>
                                                                     <tr style="height: 10%; width: 100%;">
                                                                         <td align="center" valign="top">
-                                                                            <table>
+                                                                            <table runat="server" id="tblValDatee" visible="false">
                                                                                 <tr>
                                                                                     <td colspan="2" style="font-size: 12px;">
                                                                                         Value Date
@@ -327,7 +343,7 @@
                                                                     </tr>
                                                                     <tr style="height: 10%; width: 100%; width: 100%;">
                                                                         <td align="center">
-                                                                            <table>
+                                                                            <table runat="server" id="tblAcqIssu" visible="false">
                                                                                 <tr id="lblsearchd" runat="server">
                                                                                     <td style="font-size: 12px;">
                                                                                         ACQ/ISS
@@ -348,7 +364,7 @@
                                                                     </tr>
                                                                     <tr style="height: 10%; width: 100%; width: 100%;">
                                                                         <td align="center">
-                                                                            <table>
+                                                                            <table runat="server" id="tblAccNO" visible="false">
                                                                                 <tr>
                                                                                     <td style="font-size: 12px;">
                                                                                         Account No
@@ -579,7 +595,7 @@
                                                                     </tr>
                                                                     <tr style="height: 10%; width: 100%;">
                                                                         <td align="center" valign="top">
-                                                                            <table>
+                                                                            <table runat="server" id="tblValDate" visible="false">
                                                                                 <tr>
                                                                                     <td colspan="2" style="font-size: 12px;">
                                                                                         Value Date
@@ -652,7 +668,7 @@
                                                                     </tr>
                                                                     <tr style="height: 10%; width: 100%; width: 100%;">
                                                                         <td align="center">
-                                                                            <table>
+                                                                            <table runat="server" id="tblAcqIss" visible="false">
                                                                                 <tr id="Tr3" runat="server">
                                                                                     <td style="font-size: 12px;">
                                                                                         ACQ/ISS
@@ -673,7 +689,7 @@
                                                                     </tr>
                                                                     <tr style="height: 10%; width: 100%; width: 100%;">
                                                                         <td align="center">
-                                                                            <table>
+                                                                            <table runat="server" id="tblAcNO" visible="false">
                                                                                 <tr>
                                                                                     <td style="font-size: 12px;">
                                                                                         Account No
@@ -775,6 +791,16 @@
                                                                                     <asp:Label ID="lblTRANSACTION_STATUS" runat="server" Text='<%# Eval("TRANSACTION_STATUS") %>' />
                                                                                 </ItemTemplate>
                                                                             </asp:TemplateField>
+                                                                            <asp:TemplateField HeaderText="CONV_ID">
+                                                                                <ItemTemplate>
+                                                                                    <asp:Label ID="lblCONV_ID" runat="server" Text='<%# Eval("CONV_ID") %>' />
+                                                                                </ItemTemplate>
+                                                                            </asp:TemplateField>
+                                                                            <asp:TemplateField HeaderText="CBS_STATUS">
+                                                                                <ItemTemplate>
+                                                                                    <asp:Label ID="lblCBS_STATUS" runat="server" Text='<%# Eval("CBS_STATUS") %>' />
+                                                                                </ItemTemplate>
+                                                                            </asp:TemplateField>
                                                                             <asp:TemplateField HeaderText="ACC_ISS">
                                                                                 <ItemTemplate>
                                                                                     <asp:Label ID="lblAccIss" runat="server" Text='<%# Eval("ACQ_ISS_FLAG") %>' />
@@ -846,6 +872,7 @@
                                                     </table>
                                                 </td>
                                             </tr>
+                                             <%--OnClientClick="rebindGrid();"--%>
                                             <tr class="add-gap">
                                                 <td class="button-container">
                                                     <asp:Button ID="btnApiCall" runat="Server" Text="API POSTING" CssClass="bluebtn135"
@@ -857,12 +884,14 @@
                                                     <asp:UpdatePanel ID="UpdatePanel2" runat="server" UpdateMode="Always">
                                                         <ContentTemplate>
                                                             <asp:Button ID="btnFileGen" runat="Server" Text="File Generation" CssClass="bluebtn135"
-                                                                BackColor="Transparent" OnClick="BtnFileGenration_Click" BorderStyle="None" BorderColor="Transparent" />
+                                                                BackColor="Transparent" OnClick="BtnFileGenration_Click"
+                                                                BorderStyle="None" BorderColor="Transparent" />
                                                         </ContentTemplate>
                                                         <Triggers>
                                                             <asp:PostBackTrigger ControlID="btnFileGen" />
                                                         </Triggers>
                                                     </asp:UpdatePanel>
+                                                    <asp:Button ID="btnBindGrid" runat="server" style="display:none;" OnClick="BindGrid" />
                                                 </td>
                                             </tr>
                                         </tbody>
