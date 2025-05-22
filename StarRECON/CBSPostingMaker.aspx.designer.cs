@@ -40,6 +40,15 @@ namespace StarRECON {
         protected global::System.Web.UI.WebControls.DropDownList ddlTransactionStatus;
         
         /// <summary>
+        /// tblValDate control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.HtmlControls.HtmlTable tblValDate;
+        
+        /// <summary>
         /// txtStartTxnDate control.
         /// </summary>
         /// <remarks>
@@ -67,6 +76,15 @@ namespace StarRECON {
         protected global::System.Web.UI.WebControls.DropDownList ddlEntryType;
         
         /// <summary>
+        /// tblAccIss control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.HtmlControls.HtmlTable tblAccIss;
+        
+        /// <summary>
         /// lblsearchd control.
         /// </summary>
         /// <remarks>
@@ -85,6 +103,15 @@ namespace StarRECON {
         protected global::System.Web.UI.WebControls.DropDownList ddlIssAcq;
         
         /// <summary>
+        /// tblDeviceType control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.HtmlControls.HtmlTable tblDeviceType;
+        
+        /// <summary>
         /// txtDeviceType control.
         /// </summary>
         /// <remarks>
@@ -92,6 +119,15 @@ namespace StarRECON {
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
         protected global::System.Web.UI.WebControls.TextBox txtDeviceType;
+        
+        /// <summary>
+        /// lblRefNum control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.HtmlControls.HtmlTable lblRefNum;
         
         /// <summary>
         /// txtRefNUm control.
@@ -103,6 +139,15 @@ namespace StarRECON {
         protected global::System.Web.UI.WebControls.TextBox txtRefNUm;
         
         /// <summary>
+        /// tblAccNO control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.HtmlControls.HtmlTable tblAccNO;
+        
+        /// <summary>
         /// txtAccNO control.
         /// </summary>
         /// <remarks>
@@ -110,6 +155,15 @@ namespace StarRECON {
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
         protected global::System.Web.UI.WebControls.TextBox txtAccNO;
+        
+        /// <summary>
+        /// IfscCode control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.HtmlControls.HtmlTable IfscCode;
         
         /// <summary>
         /// TxtIfscCode control.

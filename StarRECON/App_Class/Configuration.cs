@@ -36885,7 +36885,7 @@ namespace Recon_Configuration
             string Query = "";
             OracleDAL DAL = new OracleDAL(HttpContext.Current.Session);
             DataTable dt = new DataTable();
-            Query = "SELECT TXN_UNIQUE_ID AS TXN_UNIQUE_ID, TXN_DESC AS TXN_DESCRIPTION, TXN_IDENTIFIER AS TXN_IDENTIFIER, ACC_NO1 AS ACCOUNT_NO, TXN_STATUS AS TRANSACTION_STATUS,  ACC_ISS AS ACQ_ISS_FLAG, TXN_DATE AS VALUE_DATE, SETTLED_DATE AS TXN_SETTLED_DATE, TXN_AMOUNT AS TXN_AMOUNT, DEBIT_GL AS DEBIT_GL, CREDIT_GL AS CREDIT_GL, POSTING_STATUS AS STATUS_CODE, REMARKS AS REMARKS, DEBIT_CREDIT AS Debit_Credit, SFMS_BATCH_NO AS SFMS_BATCH_NO, CHECKER_REMARKS AS CHECKER_REMARKS FROM RECON_CBSPOSTING_AUTHORIZE WHERE GEFU_BATCH_ID ='" + GefuDate + "'";
+            Query = "SELECT TXN_UNIQUE_ID AS TXN_UNIQUE_ID, TXN_DESC AS TXN_DESCRIPTION, TXN_IDENTIFIER AS TXN_IDENTIFIER, ACC_NO1 AS ACCOUNT_NO, ACC_NO2 AS CONV_ID, CBS_STATUS AS CBS_STATUS, POSTING_STATUS AS TRANSACTION_STATUS,  ACC_ISS AS ACQ_ISS_FLAG, TXN_DATE AS VALUE_DATE, SETTLED_DATE AS TXN_SETTLED_DATE, TXN_AMOUNT AS TXN_AMOUNT, DEBIT_GL AS DEBIT_GL, CREDIT_GL AS CREDIT_GL, STATUS AS STATUS_CODE,  REMARKS AS REMARKS, DEBIT_CREDIT AS Debit_Credit, SFMS_BATCH_NO AS SFMS_BATCH_NO, CHECKER_REMARKS AS CHECKER_REMARKS FROM RECON_CBSPOSTING_AUTHORIZE WHERE GEFU_BATCH_ID ='" + GefuDate + "'";
             DAL.ReturnDataTable(Query, CommandType.Text, dt);
             if (dt.Rows.Count > 0)
             {
@@ -37259,7 +37259,7 @@ namespace Recon_Configuration
                     {
                         if (TxnDesc == "EOD" || TxnDesc == "SOD")
                         {
-                            Query = "INSERT INTO RECON_CBSPOSTING_AUTHORIZE (DEBIT_CREDIT, PRODUCT_NAME,TXN_UNIQUE_ID,TXN_DESC,TXN_IDENTIFIER,ACC_NO1,TXN_STATUS,ACC_ISS,TXN_DATE,SETTLED_DATE,TXN_AMOUNT,SFMS_BATCH_NO,DEBIT_GL,CREDIT_GL,POSTING_STATUS,FIN_ID,STATUS,REMARKS,TXN_DETAILS_TYPE,CBS_POSTING_TXN_UNIQUE_ID) VALUES ('" + Deb_Cre + "','" + Product + "', '" + TxnUniqueID + "','" + TxnDesc + "','" + TxnIdentifier + "','" + AccNO + "','" + TxnStatus + "','" + Acc_Iss + "','" + TxnDate + "','" + SettledDate + "' ,'" + TxnAmount + "','" + SfmsBNO + "','" + Debit_GL + "','" + Credit_GL + "','" + Posting_Status + "', 'F2','" + Status + "','" + Remarks + "','" + TxnDetailsType + "','" + CbsPostingUniqueID + "')";
+                            Query = "INSERT INTO RECON_CBSPOSTING_AUTHORIZE (DEBIT_CREDIT, PRODUCT_NAME,TXN_UNIQUE_ID,TXN_DESC,TXN_IDENTIFIER,ACC_NO1,TXN_STATUS,ACC_ISS,TXN_DATE,SETTLED_DATE,TXN_AMOUNT,SFMS_BATCH_NO,DEBIT_GL,CREDIT_GL,POSTING_STATUS,FIN_ID,STATUS,REMARKS,TXN_DETAILS_TYPE,CBS_POSTING_TXN_UNIQUE_ID,MAKER_ID) VALUES ('" + Deb_Cre + "','" + Product + "', '" + TxnUniqueID + "','" + TxnDesc + "','" + TxnIdentifier + "','" + AccNO + "','" + TxnStatus + "','" + Acc_Iss + "','" + TxnDate + "','" + SettledDate + "' ,'" + TxnAmount + "','" + SfmsBNO + "','" + Debit_GL + "','" + Credit_GL + "','" + Posting_Status + "', 'F2','" + Status + "','" + Remarks + "','" + TxnDetailsType + "','" + CbsPostingUniqueID + "','" + HttpContext.Current.Session["UserName"].ToString() + "')";
                             DAL.ExecuteDML(Query, CommandType.Text);
                             string UpdateQuery3 = "update RECON_NEFTRBI_MATCHED_F2 set INSOP_REVERSAL_CODE = '1' where DEVICE_TYPE='" + Product + "' AND TXN_UNIQUE_ID = '" + TxnUniqueID + "'";
                             DAL.ExecuteDML(UpdateQuery3, CommandType.Text);
@@ -37269,7 +37269,7 @@ namespace Recon_Configuration
                         else
                         {
 
-                            Query = "INSERT INTO RECON_CBSPOSTING_AUTHORIZE (DEBIT_CREDIT, PRODUCT_NAME,TXN_UNIQUE_ID,TXN_DESC,TXN_IDENTIFIER,ACC_NO1,TXN_STATUS,ACC_ISS,TXN_DATE,SETTLED_DATE,TXN_AMOUNT,SFMS_BATCH_NO,DEBIT_GL,CREDIT_GL,POSTING_STATUS,FIN_ID,STATUS,REMARKS,TXN_DETAILS_TYPE,CBS_POSTING_TXN_UNIQUE_ID) VALUES ('" + Deb_Cre + "','" + Product + "', '" + TxnUniqueID + "','" + TxnDesc + "','" + TxnIdentifier + "','" + AccNO + "','" + TxnStatus + "','" + Acc_Iss + "','" + TxnDate + "','" + SettledDate + "' ,'" + TxnAmount + "','" + SfmsBNO + "','" + Debit_GL + "','" + Credit_GL + "','" + Posting_Status + "', 'F2','" + Status + "','" + Remarks + "','" + TxnDetailsType + "','" + CbsPostingUniqueID + "')";
+                            Query = "INSERT INTO RECON_CBSPOSTING_AUTHORIZE (DEBIT_CREDIT, PRODUCT_NAME,TXN_UNIQUE_ID,TXN_DESC,TXN_IDENTIFIER,ACC_NO1,TXN_STATUS,ACC_ISS,TXN_DATE,SETTLED_DATE,TXN_AMOUNT,SFMS_BATCH_NO,DEBIT_GL,CREDIT_GL,POSTING_STATUS,FIN_ID,STATUS,REMARKS,TXN_DETAILS_TYPE,CBS_POSTING_TXN_UNIQUE_ID,MAKER_ID) VALUES ('" + Deb_Cre + "','" + Product + "', '" + TxnUniqueID + "','" + TxnDesc + "','" + TxnIdentifier + "','" + AccNO + "','" + TxnStatus + "','" + Acc_Iss + "','" + TxnDate + "','" + SettledDate + "' ,'" + TxnAmount + "','" + SfmsBNO + "','" + Debit_GL + "','" + Credit_GL + "','" + Posting_Status + "', 'F2','" + Status + "','" + Remarks + "','" + TxnDetailsType + "','" + CbsPostingUniqueID + "','" + HttpContext.Current.Session["UserName"].ToString() + "')";
                             DAL.ExecuteDML(Query, CommandType.Text);
                             string UpdateQry = "update RECON_NEFTSUM_PENDING_F2 set CURRENCY_CODE_2 = '1' where DEVICE_TYPE='" + Product + "' AND TXN_UNIQUE_ID = '" + TxnUniqueID + "'";
                             DAL.ExecuteDML(UpdateQry, CommandType.Text);
@@ -37283,7 +37283,7 @@ namespace Recon_Configuration
                     }
                     else if (TxnDetailsType == "NORMAL")
                     {
-                        Query = "INSERT INTO RECON_CBSPOSTING_AUTHORIZE (DEBIT_CREDIT, PRODUCT_NAME,TXN_UNIQUE_ID,TXN_DESC,TXN_IDENTIFIER,ACC_NO1,TXN_STATUS,ACC_ISS,TXN_DATE,SETTLED_DATE,TXN_AMOUNT,SFMS_BATCH_NO,DEBIT_GL,CREDIT_GL,POSTING_STATUS,FIN_ID,STATUS,REMARKS,TXN_DETAILS_TYPE,CBS_POSTING_TXN_UNIQUE_ID) VALUES ('" + Deb_Cre + "','" + Product + "', '" + TxnUniqueID + "','" + TxnDesc + "','" + TxnIdentifier + "','" + AccNO + "','" + TxnStatus + "','" + Acc_Iss + "','" + TxnDate + "','" + SettledDate + "' ,'" + TxnAmount + "','" + SfmsBNO + "','" + Debit_GL + "','" + Credit_GL + "','" + Posting_Status + "', 'F2','" + Status + "','" + Remarks + "','" + TxnDetailsType + "','" + CbsPostingUniqueID + "')";
+                        Query = "INSERT INTO RECON_CBSPOSTING_AUTHORIZE (DEBIT_CREDIT, PRODUCT_NAME,TXN_UNIQUE_ID,TXN_DESC,TXN_IDENTIFIER,ACC_NO1,TXN_STATUS,ACC_ISS,TXN_DATE,SETTLED_DATE,TXN_AMOUNT,SFMS_BATCH_NO,DEBIT_GL,CREDIT_GL,POSTING_STATUS,FIN_ID,STATUS,REMARKS,TXN_DETAILS_TYPE,CBS_POSTING_TXN_UNIQUE_ID,MAKER_ID) VALUES ('" + Deb_Cre + "','" + Product + "', '" + TxnUniqueID + "','" + TxnDesc + "','" + TxnIdentifier + "','" + AccNO + "','" + TxnStatus + "','" + Acc_Iss + "','" + TxnDate + "','" + SettledDate + "' ,'" + TxnAmount + "','" + SfmsBNO + "','" + Debit_GL + "','" + Credit_GL + "','" + Posting_Status + "', 'F2','" + Status + "','" + Remarks + "','" + TxnDetailsType + "','" + CbsPostingUniqueID + "','" + HttpContext.Current.Session["UserName"].ToString() + "')";
                         DAL.ExecuteDML(Query, CommandType.Text);
                         Qry = "update RECON_MEMBER_MATCHED_F2 set CURRENCY_CODE_2 = '1' where DEVICE_TYPE='" + Product + "' AND TXN_UNIQUE_ID = '" + TxnUniqueID + "'";
                         DAL.ExecuteDML(Qry, CommandType.Text);
@@ -37308,7 +37308,9 @@ namespace Recon_Configuration
                 }
                 else if (Type == "Update")
                 {
-                    Query = "UPDATE  RECON_CBSPOSTING_AUTHORIZE SET POSTING_STATUS = '" + Posting_Status + "'  WHERE PRODUCT_NAME = '" + Product + "' AND TXN_UNIQUE_ID = '" + TxnUniqueID + "'";
+                    DateTime currentDate = DateTime.Now;
+                    string formattedDate = currentDate.ToString("yyyy-MM-dd HH:mm:ss");
+                    Query = "UPDATE  RECON_CBSPOSTING_AUTHORIZE SET POSTING_STATUS = '" + Posting_Status + "', CHECKER_ID ='" + HttpContext.Current.Session["UserName"].ToString() + "'  WHERE PRODUCT_NAME = '" + Product + "' AND TXN_UNIQUE_ID = '" + TxnUniqueID + "' AND TXN_AMOUNT='" + TxnAmount + "'";
                     DAL.ExecuteDML(Query, CommandType.Text);
                     Msg = "CBS POSTING TXN AUTHORIZED! PLEASE DO FILE GENERATION....!";
                 }
@@ -37331,6 +37333,8 @@ namespace Recon_Configuration
                                 DAL.ExecuteDML(UpdateQuery3, CommandType.Text);
                                 string UpdateQuery4 = "update RECON_NEFTRBI_PENDING_F2 set INSOP_REVERSAL_CODE = '' where DEVICE_TYPE='" + Product + "' AND TXN_UNIQUE_ID = '" + TxnUniqueID + "'";
                                 DAL.ExecuteDML(UpdateQuery4, CommandType.Text);
+                                UpdateQuery4 = "update RECON_NEFTRBI_DATA_F2 set RESERVE_20 = '" + ChckrRemarks + "' where TXN_UNIQUE_ID = '" + TxnUniqueID + "'";
+                                DAL.ExecuteDML(UpdateQuery4, CommandType.Text);
 
                             }
                             else
@@ -37346,6 +37350,10 @@ namespace Recon_Configuration
                                 DAL.ExecuteDML(Qry, CommandType.Text);
                                 Qry = "update RECON_MEMBER_PENDING_F2 set CURRENCY_CODE_2 = '' where DEVICE_TYPE='" + Product + "' AND MTI = '" + BatchNO + "' AND TXN_SETTLED_DATE = '" + TxnDate + "'";
                                 DAL.ExecuteDML(Qry, CommandType.Text);
+                                Qry = "update RECON_NEFTSUM_DATA_F2 set RESERVE_20 = '" + ChckrRemarks + "' where TXN_UNIQUE_ID = '" + TxnUniqueID + "'";
+                                DAL.ExecuteDML(Qry, CommandType.Text);
+                                Qry = "update RECON_MEMBER_DATA_F2 set RESERVE_20 = '" + ChckrRemarks + "' where TXN_UNIQUE_ID = '" + TxnUniqueID + "'";
+                                DAL.ExecuteDML(Qry, CommandType.Text);
                             }
                         }
                     }
@@ -37359,6 +37367,10 @@ namespace Recon_Configuration
                         DAL.ExecuteDML(Qry, CommandType.Text);
                         string UpdateQuery2 = "update RECON_ATM_PENDING_F2 set CURRENCY_CODE_2 = '' where DEVICE_TYPE='" + Product + "' AND  TXN_UNIQUE_ID = '" + TxnUniqueID + "'";
                         DAL.ExecuteDML(UpdateQuery2, CommandType.Text);
+                        Qry = "update RECON_ATM_DATA_F2 set RESERVE_20 = '" + ChckrRemarks + "' where TXN_UNIQUE_ID = '" + TxnUniqueID + "'";
+                        DAL.ExecuteDML(Qry, CommandType.Text);
+                        Qry = "update RECON_MEMBER_DATA_F2 set RESERVE_20 = '" + ChckrRemarks + "' where TXN_UNIQUE_ID = '" + TxnUniqueID + "'";
+                        DAL.ExecuteDML(Qry, CommandType.Text);
                     }
 
 
@@ -37373,7 +37385,7 @@ namespace Recon_Configuration
             }
             return Msg;
         }
-        public void InsertBatchNumberGefu(string BatchNumber, string TxnUniqueID)
+        public void InsertBatchNumberGefu(string BatchNumber, string TxnUniqueID, string GefuCreated)
         {
             string Qry = string.Empty;
             string Msg = string.Empty;
@@ -37569,6 +37581,126 @@ namespace Recon_Configuration
                 Write("Excetion in API RESPONSE UPDATE : " + ex.Message.ToString());
             }
         }
+
+        public void UpdateApiResponse(string txnUniID, string posting_response, string posting_shortRsponse, string ConID, string TransactionType, string ProductType, string BatchNumber)
+        {
+            OracleDAL DAL = new OracleDAL(HttpContext.Current.Session);
+            string PostDetails = "API POSTED";
+            string GefuPostDetails = "GEFU POSTED";
+            string GefuGenDetails = "GEFU GENERATED";
+            DateTime currentDate = DateTime.Now;
+            string formattedDate = currentDate.ToString("yyyy-MM-dd HH:mm:ss");
+            try
+            {
+                //N_NEFT
+                //HttpContext.Current.Session["UserName"].ToString()
+                if (TransactionType == "NORMAL")
+                {
+                    string Qry = string.Empty;
+                    if (posting_response == "POSTED")
+                    {
+
+                        Qry = "UPDATE  RECON_CBSPOSTING_AUTHORIZE SET POSTING_STATUS = '" + posting_response + "', CBS_STATUS = '" + posting_shortRsponse + "', ACC_NO2='" + ConID + "', POSTED_DATE = TO_DATE('" + formattedDate + "', 'YYYY-MM-DD HH24:MI:SS') WHERE TXN_UNIQUE_ID = '" + txnUniID + "'";
+                        DAL.ExecuteDML(Qry, CommandType.Text);
+                        Write("API DETAILS UPDATE : " + Qry);
+                        Qry = "UPDATE  RECON_MEMBER_DATA_F2 SET RESERVE_13 = '" + HttpContext.Current.Session["UserName"].ToString() + "' , RESERVE_14 = '" + PostDetails + "' WHERE TXN_UNIQUE_ID = '" + txnUniID + "'";
+                        DAL.ExecuteDML(Qry, CommandType.Text);
+                        Write("API DETAILS UPDATE : " + Qry);
+                        Qry = "UPDATE  RECON_ATM_DATA_F2 SET RESERVE_13 = '" + HttpContext.Current.Session["UserName"].ToString() + "' , RESERVE_14 = '" + PostDetails + "' WHERE TXN_UNIQUE_ID = '" + txnUniID + "'";
+                        DAL.ExecuteDML(Qry, CommandType.Text);
+                        Write("API DETAILS UPDATE : " + Qry);
+                    }
+                    else
+                    {
+                        Qry = "UPDATE  RECON_CBSPOSTING_AUTHORIZE SET POSTING_STATUS = '" + posting_response + "' , CBS_STATUS = '" + posting_shortRsponse + "', ACC_NO2='" + ConID + "', POSTED_DATE = TO_DATE('" + formattedDate + "', 'YYYY-MM-DD HH24:MI:SS') WHERE TXN_UNIQUE_ID = '" + txnUniID + "'";
+                        DAL.ExecuteDML(Qry, CommandType.Text);
+                        Write("API DETAILS UPDATE : " + Qry);
+                        Qry = "update RECON_MEMBER_MATCHED_F2 set CURRENCY_CODE_2 = '' where DEVICE_TYPE='" + ProductType + "' AND  TXN_UNIQUE_ID = '" + txnUniID + "'";
+                        DAL.ExecuteDML(Qry, CommandType.Text);
+                        Write("API DETAILS UPDATE : " + Qry);
+                        Qry = "update RECON_MEMBER_PENDING_F2 set CURRENCY_CODE_2 = '' where DEVICE_TYPE='" + ProductType + "' AND  TXN_UNIQUE_ID = '" + txnUniID + "'";
+                        DAL.ExecuteDML(Qry, CommandType.Text);
+                        Write("API DETAILS UPDATE : " + Qry);
+                        Qry = "update RECON_ATM_PENDING_F2 set CURRENCY_CODE_2 = '' where DEVICE_TYPE='" + ProductType + "' AND  TXN_UNIQUE_ID = '" + txnUniID + "'";
+                        DAL.ExecuteDML(Qry, CommandType.Text);
+                        Write("API DETAILS UPDATE : " + Qry);
+                    }
+                }
+                else if (TransactionType == "MNSB")
+                {
+                    string Qry = string.Empty;
+                    if (posting_response == "POSTED")
+                    {
+
+                        string Msg = string.Empty;
+                        Qry = "UPDATE  RECON_CBSPOSTING_AUTHORIZE SET GEFU_BATCH_ID = '" + BatchNumber + "', POSTING_STATUS = '" + GefuGenDetails + "', POSTED_DATE = TO_DATE('" + formattedDate + "', 'YYYY-MM-DD HH24:MI:SS')  WHERE TXN_UNIQUE_ID = '" + txnUniID + "'";
+                        DAL.ExecuteDML(Qry, CommandType.Text);
+                        Qry = "UPDATE  RECON_NEFTSUM_DATA_F2 SET RESERVE_13 = '" + HttpContext.Current.Session["UserName"].ToString() + "' , RESERVE_14 = '" + GefuPostDetails + "' WHERE TXN_UNIQUE_ID = '" + txnUniID + "'";
+                        DAL.ExecuteDML(Qry, CommandType.Text);
+                        Qry = "UPDATE  RECON_MEMBER_DATA_F2 SET RESERVE_13 = '" + HttpContext.Current.Session["UserName"].ToString() + "' , RESERVE_14 = '" + GefuPostDetails + "' WHERE TXN_UNIQUE_ID = '" + txnUniID + "'";
+                        DAL.ExecuteDML(Qry, CommandType.Text);
+                        Qry = "UPDATE  RECON_NEFTRBI_DATA_F2 SET RESERVE_13 = '" + HttpContext.Current.Session["UserName"].ToString() + "' , RESERVE_14 = '" + GefuPostDetails + "' WHERE TXN_UNIQUE_ID = '" + txnUniID + "'";
+                        DAL.ExecuteDML(Qry, CommandType.Text);
+
+                    }
+                    else
+                    {
+
+                    }
+                }
+
+            }
+            catch (Exception ex)
+            {
+                ex.Message.ToString();
+                DAL.RollbackTransaction();
+                Write("Excetion in API RESPONSE UPDATE : " + ex.Message.ToString());
+            }
+        }
+
+
+        public DataTable AfterGefugridPopulateTxnStatus(string Finid, string AcqIss_Flag, string ValDate, string Txndate, string Refnum, string AccountNo, string ProductType, string DebitGL, string IFSC_Code, string Type, string CreditGL, string TransactionStatus)
+        {
+            DataTable dt = new DataTable();
+            try
+            {
+
+                string msg = "";
+                if (HttpContext.Current.Session["General_DB"].ToString() == "1")
+                {
+                    Write("Financial_Id" + Finid);
+                    OracleDAL DAL = new OracleDAL(HttpContext.Current.Session);
+                    OracleParameter[] param = new OracleParameter[8];
+                    param[0] = new OracleParameter("Financial_Id", Finid);
+                    param[1] = new OracleParameter("AcqIss_Flag", AcqIss_Flag);
+                    param[2] = new OracleParameter("Txndate", Txndate);
+                    param[3] = new OracleParameter("Account_No", AccountNo);
+                    param[4] = new OracleParameter("Product_Type", ProductType);
+                    param[5] = new OracleParameter("Entry_Type", Type);
+                    param[6] = new OracleParameter("Transaction_Status", TransactionStatus);
+                    param[7] = new OracleParameter("SearchResult", OracleType.Cursor, 7000);
+                    param[7].Size = 255;
+                    param[7].Direction = ParameterDirection.Output;
+                    DAL.ReturnDataTable("Proc_Liability_FileGeneration_Search_Checker_Authorized", CommandType.StoredProcedure, dt, param);
+
+
+                }
+                else
+                {
+
+                }
+
+            }
+
+
+            catch (Exception ex)
+            {
+                ex.Message.ToString();
+            }
+            return dt;
+
+        }
+
     }
 
 
@@ -37641,6 +37773,14 @@ namespace Recon_Configuration
         public string ChckrRemarks { get; set; }
 
         public string RemarksNaration { get; set; }
+    }
+
+    public class GEFULIST : ActivityLog
+    {
+        public string TxnUniqueID { get; set; }
+        public string DEBIT_GL { get; set; }
+        public string CREDIT_GL { get; set; }
+
     }
 
 }
