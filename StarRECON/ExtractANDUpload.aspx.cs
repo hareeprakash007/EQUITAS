@@ -2422,7 +2422,7 @@ namespace StarRecon
                             objTask.Write("Files Name & Path : ");
                         }
                     }
-                    else if (_browsedFileNameSelected.ToUpper().Contains("GL_ACCT_OLD") || _browsedFileNameSelected.ToUpper().Contains("SELF_REGISTRATION-CBS") || _browsedFileNameSelected.Contains("TAG_ISSUANCE-CBS") || _browsedFileNameSelected.Contains("TAG_RECHARGE-CBS"))
+                    else if (_browsedFileNameSelected.ToUpper().Contains("GL_ACCT_") || _browsedFileNameSelected.ToUpper().Contains("SELF_REGISTRATION-CBS") || _browsedFileNameSelected.Contains("TAG_ISSUANCE-CBS") || _browsedFileNameSelected.Contains("TAG_RECHARGE-CBS"))
                     {
                         //  File Convertion & Name Conversion
 
@@ -4324,7 +4324,7 @@ namespace StarRecon
                         objTask.Write("Files Name & Path : ");
                     }
                 }
-                else if (_browsedFileNameSelected.ToUpper().Contains("GL_ACCT_OLD") || _browsedFileNameSelected.ToUpper().Contains("SELF_REGISTRATION-CBS") || _browsedFileNameSelected.Contains("TAG_ISSUANCE-CBS") || _browsedFileNameSelected.Contains("TAG_RECHARGE-CBS"))
+                else if (_browsedFileNameSelected.ToUpper().Contains("GL_ACCT_") || _browsedFileNameSelected.ToUpper().Contains("SELF_REGISTRATION-CBS") || _browsedFileNameSelected.Contains("TAG_ISSUANCE-CBS") || _browsedFileNameSelected.Contains("TAG_RECHARGE-CBS"))
                 {
                     //  File Convertion & Name Conversion
 

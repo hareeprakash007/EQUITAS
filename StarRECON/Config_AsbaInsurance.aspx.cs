@@ -28,18 +28,18 @@ namespace StarRECON
                 {
                     lblMsg.Text = string.Empty;
 
-                    ViewState["Save_Flag"]= "";
-                    
+                    ViewState["Save_Flag"] = "";
+
                     productbind();
                     lockbox();
-                 
+
                     asba.gridPopulate(grdAsba);
                     //insurance
                     asbainsurace.gridpopulated(grdinsurance);
                     AsbaProductbind();
                     lockboxinsurance();
                     IClear();
-                    
+
 
 
                 }
@@ -48,19 +48,19 @@ namespace StarRECON
             {
                 ScriptManager.RegisterStartupScript(this, GetType(), "MyScript", "alert('" + ex.Message.ToString().Replace("'", "") + "');", true);
             }
-         
+
         }
         protected void ddl_productcat(object sender, EventArgs e)
         {
             //asba.Getproductdata(ddlproductname);
         }
-       
-        
-      
+
+
+
         public void productbind()
         {
             DataTable data = asba.Getproductdata();
-          
+
             ddlproductname.DataSource = data;
             ddlproductname.DataTextField = "Reserve_17";
             ddlproductname.DataValueField = "Reserve_17";
@@ -68,7 +68,7 @@ namespace StarRECON
             // Insert the "--Select--" item at the first position
             ddlproductname.Items.Insert(0, new ListItem("--Select--", "0"));
             ddlproductname.SelectedIndex = 0; // Make "--Select--" the default selected item
-          
+
         }
 
         public void lockbox()
@@ -80,7 +80,7 @@ namespace StarRECON
             btnDelete.Visible = false;
             txtPercent.Enabled = false;
             ddlproductname.Enabled = false;
-            
+
         }
 
         protected void btnNew_Click(object sender, EventArgs e)
@@ -96,9 +96,9 @@ namespace StarRECON
         {
             try
             {
-                DataTable dt =new DataTable();
-                dt=asba.productbinding();
-                lblMsg.Text = string.Empty;
+                DataTable dt = new DataTable();
+                dt = asba.productbinding();
+                lblMessage.Text = string.Empty;
                 ViewState["Save_Flag"] = "Update";
                 ddlproductname.Enabled = true;
                 txtPercent.Enabled = true;
@@ -112,9 +112,9 @@ namespace StarRECON
                 ddlproductname.DataTextField = "PRODUCT_CATEGOERY";
                 ddlproductname.DataValueField = "PRODUCT_CATEGOERY";
                 ddlproductname.DataBind();
-                
+
                 ddlproductname.Items.FindByText(grdAsba.Rows[grdAsba.SelectedIndex].Cells[0].Text.Replace("&nbsp;", "")).Selected = true;
-                txtPercent.Text = grdAsba.Rows[grdAsba.SelectedIndex].Cells[1].Text.Replace("&nbsp;", ""); 
+                txtPercent.Text = grdAsba.Rows[grdAsba.SelectedIndex].Cells[1].Text.Replace("&nbsp;", "");
                 grdAsba.SelectedIndex = -1;
                 ddlproductname.Items.Insert(0, new ListItem("--Select--", "0"));
             }
@@ -159,7 +159,7 @@ namespace StarRECON
                     Clear();
                     btnNew.Visible = true;
                     lockbox();
-                    ddlproductname.SelectedIndex = 0; 
+                    ddlproductname.SelectedIndex = 0;
 
                 }
 
@@ -171,7 +171,7 @@ namespace StarRECON
                 //lblMsg.ForeColor = System.Drawing.Color.Red;
 
             }
-           
+
 
         }
         protected void btnEdit_Click(object sender, EventArgs e)
@@ -186,7 +186,7 @@ namespace StarRECON
                     lblMsg.ForeColor = System.Drawing.Color.Green;
                     lblMsg.Text = "Successfully Updated";
                     Clear();
-                    ddlproductname.SelectedIndex = 0; 
+                    ddlproductname.SelectedIndex = 0;
 
                 }
 
@@ -199,7 +199,7 @@ namespace StarRECON
                 lblMsg.Text = "Error: " + ex.Message;
 
             }
-           
+
 
         }
         public void Clear()
@@ -208,10 +208,10 @@ namespace StarRECON
             ddlproductname.SelectedIndex = 0;
 
         }
-      
+
         protected void btnDelete_Click(object sender, EventArgs e)
         {
-            
+
             try
             {
                 lblMsg.Text = string.Empty;
@@ -228,7 +228,7 @@ namespace StarRECON
 
 
             }
-            catch(Exception ex)
+            catch (Exception ex)
             {
 
                 lblMsg.ForeColor = System.Drawing.Color.Red;
@@ -237,8 +237,8 @@ namespace StarRECON
 
             }
 
-        }                                                          
-                                                        //LIABILITY_INSURANCE//
+        }
+        //LIABILITY_INSURANCE//
 
         //------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -251,20 +251,25 @@ namespace StarRECON
             if (ddlchannelpartner.SelectedValue == "HDFC" || ddlchannelpartner.SelectedValue == "Hdfc" || ddlchannelpartner.SelectedValue == "hdfc")
             {
                 //PRODUCT CODE...
-                ddlinproductcode.Enabled = true;
-                DataTable productcodedt = asbainsurace.GetProductcode(ddlchannelpartner.SelectedValue,ddlinproductname.SelectedValue);
-            
-                ddlinproductcode.DataSource = productcodedt;
-                ddlinproductcode.DataTextField = "REFNUM";
-                ddlinproductcode.DataValueField = "REFNUM";
-                ddlinproductcode.DataBind();
+                ddlinppt.Enabled = true;
+                //DataTable productcodedt = asbainsurace.GetProductcode(ddlchannelpartner.SelectedValue, ddlinproductname.SelectedValue);
+                DataTable productppt = asbainsurace.Getppt(ddlchannelpartner.SelectedValue, ddlinproductname.SelectedValue);
+
+                ddlinppt.DataSource = productppt;
+                ddlinppt.DataTextField = "TRACE_NO";
+                ddlinppt.DataValueField = "TRACE_NO";
+                ddlinppt.DataBind();
+                //ddlinproductcode.DataSource = productcodedt;
+                //ddlinproductcode.DataTextField = "REFNUM";
+                //ddlinproductcode.DataValueField = "REFNUM";
+                //ddlinproductcode.DataBind();
 
                 ddlinproductcode.Items.Insert(0, new ListItem("--Select--", "0"));
                 ddlinproductcode.SelectedIndex = 0;
-               
+
 
             }
-            if (ddlchannelpartner.SelectedValue == "ICICI" || ddlchannelpartner.SelectedValue== "icici" || ddlchannelpartner.SelectedValue == "Icici")
+            if (ddlchannelpartner.SelectedValue == "ICICI" || ddlchannelpartner.SelectedValue == "icici" || ddlchannelpartner.SelectedValue == "Icici")
             {
                 //PRODUCT CODE...
                 ddlinproductcode.Enabled = true;
@@ -296,11 +301,11 @@ namespace StarRECON
 
 
             }
-           
-          
-           
 
-         
+
+
+
+
 
 
         }
@@ -312,7 +317,7 @@ namespace StarRECON
                 ddlinppt.Enabled = true;
                 //product ptt bind
                 DataTable productppt = asbainsurace.Getppt(ddlchannelpartner.SelectedValue, ddlinproductcode.SelectedValue);
-             
+
                 ddlinppt.DataSource = productppt;
                 ddlinppt.DataTextField = "TRACE_NO";
                 ddlinppt.DataValueField = "TRACE_NO";
@@ -355,8 +360,8 @@ namespace StarRECON
 
 
             }
-           
-           
+
+
 
 
         }
@@ -373,8 +378,8 @@ namespace StarRECON
 
             if (ddlchannelpartner.SelectedValue == "HDFC Ergo" || ddlchannelpartner.SelectedValue == "HDFC ERGO" || ddlchannelpartner.SelectedValue == "hdfc ergo")
             {
-               // ddlinprodsubcat.Enabled = true;
-                DataTable productsubcat = asbainsurace.product_subcat(ddlchannelpartner.SelectedValue,ddlinproductcat.SelectedValue);
+                // ddlinprodsubcat.Enabled = true;
+                DataTable productsubcat = asbainsurace.product_subcat(ddlchannelpartner.SelectedValue, ddlinproductcat.SelectedValue);
                 //ddlinprodsubcat.DataSource = productsubcat;
                 //ddlinprodsubcat.DataTextField = "PAN";
                 //ddlinprodsubcat.DataValueField = "PAN";
@@ -382,10 +387,10 @@ namespace StarRECON
 
                 //ddlinprodsubcat.Items.Insert(0, new ListItem("--Select--", "0"));
                 //ddlinprodsubcat.SelectedIndex = 0;
-               
+
 
             }
-           
+
 
         }
         protected void ddl_inprodsubcat(object sender, EventArgs e)
@@ -397,11 +402,12 @@ namespace StarRECON
         #region gridbind
         protected void grdinsurance_SelectedIndexChanged(object sender, EventArgs e)
         {
+            lblMessage.Text = string.Empty;
             DataTable dt = new DataTable();
             dt = asbainsurace.productbinding();
-         
+
             ddlchannelpartner.DataSource = dt;
-           
+
             ddlchannelpartner.DataTextField = "CHANNEL_PARTNER";
             ddlchannelpartner.DataValueField = "CHANNEL_PARTNER";
             ddlchannelpartner.DataBind();
@@ -433,7 +439,7 @@ namespace StarRECON
             //ddlinprodsubcat.DataTextField = "PRODUCT_SUBCATEGOERY";
             //ddlinprodsubcat.DataValueField = "PRODUCT_SUBCATEGOERY";
             //ddlinprodsubcat.DataBind();
-            
+
             string cellText = grdinsurance.Rows[grdinsurance.SelectedIndex].Cells[0].Text.Replace("&nbsp;", "");
 
             // Find the item in the dropdown list by text
@@ -450,33 +456,33 @@ namespace StarRECON
                 Btn_iCancle.Visible = true;
 
 
-
+                ddlchannelpartner.Enabled = false;
                 ddlinproductname.Enabled = false;
                 ddlinproductcode.Enabled = false;
                 ddlinppt.Enabled = false;
-             //   ddlinprodsubcat.Enabled = false;
+                //   ddlinprodsubcat.Enabled = false;
                 txtpercentage.Enabled = true;
                 ddlinproductcat.Enabled = false;
 
                 group_1.Visible = true;
-                group_2.Visible = true;
+                group_2.Visible = false;
                 group_3.Visible = false;
                 group_4.Visible = true;
                 group_5.Visible = true;
-               // group_6.Visible = false;
+                // group_6.Visible = false;
 
 
 
                 ddlchannelpartner.Items.FindByText(grdinsurance.Rows[grdinsurance.SelectedIndex].Cells[0].Text.Replace("&nbsp;", "")).Selected = true;
                 ddlinproductname.Items.FindByText(grdinsurance.Rows[grdinsurance.SelectedIndex].Cells[1].Text.Replace("&nbsp;", "")).Selected = true;
-                ddlinproductcode.Items.FindByText(grdinsurance.Rows[grdinsurance.SelectedIndex].Cells[2].Text.Replace("&nbsp;", "")).Selected = true;
+                //ddlinproductcode.Items.FindByText(grdinsurance.Rows[grdinsurance.SelectedIndex].Cells[2].Text.Replace("&nbsp;", "")).Selected = true;
                 ddlinppt.Items.FindByText(grdinsurance.Rows[grdinsurance.SelectedIndex].Cells[4].Text.Replace("&nbsp;", "")).Selected = true;
-                txtpercentage.Text = grdinsurance.Rows[grdinsurance.SelectedIndex].Cells[5].Text.Replace("&nbsp;", "");
-       
-               
+                txtpercentage.Text = grdinsurance.Rows[grdinsurance.SelectedIndex].Cells[6].Text.Replace("&nbsp;", "");
+
+
                 grdinsurance.SelectedIndex = -1;
-                
-                
+
+
             }
             else if ((item.Text.Trim() != null && item.Text.Trim() == "BALIC") || item.Text.Trim() == "balic" || item.Text.Trim() == "Balic")
             {
@@ -486,11 +492,11 @@ namespace StarRECON
                 Btn_iSave.Visible = true;
                 Btn_iDelete.Visible = true;
                 Btn_iCancle.Visible = true;
-               
+
                 ddlinproductname.Enabled = false;
                 ddlinproductcode.Enabled = false;
                 ddlinppt.Enabled = false;
-               // ddlinprodsubcat.Enabled = false;
+                // ddlinprodsubcat.Enabled = false;
                 txtpercentage.Enabled = true;
                 ddlinproductcat.Enabled = false;
 
@@ -499,8 +505,8 @@ namespace StarRECON
                 group_3.Visible = false;
                 group_4.Visible = true;
                 group_5.Visible = true;
-            //    group_6.Visible = false;
-                
+                //    group_6.Visible = false;
+
 
 
                 ddlchannelpartner.Items.FindByText(grdinsurance.Rows[grdinsurance.SelectedIndex].Cells[0].Text.Replace("&nbsp;", "")).Selected = true;
@@ -509,11 +515,11 @@ namespace StarRECON
                 ddlinppt.Items.FindByText(grdinsurance.Rows[grdinsurance.SelectedIndex].Cells[4].Text.Replace("&nbsp;", "")).Selected = true;
                 txtpercentage.Text = grdinsurance.Rows[grdinsurance.SelectedIndex].Cells[5].Text.Replace("&nbsp;", "");
 
-               
+
                 grdinsurance.SelectedIndex = -1;
             }
 
-            else if ((item.Text.Trim()!= null && item.Text.Trim() == "ICICIL") || item.Text.Trim() == "icicil" || item.Text.Trim() == "Icicil")
+            else if ((item.Text.Trim() != null && item.Text.Trim() == "ICICIL") || item.Text.Trim() == "icicil" || item.Text.Trim() == "Icicil")
             {
                 lblMsg.Text = string.Empty;
                 ViewState["Save_Flag"] = "Update";
@@ -526,7 +532,7 @@ namespace StarRECON
                 ddlinproductname.Enabled = false;
                 ddlinproductcode.Enabled = false;
                 ddlinppt.Enabled = false;
-               // ddlinprodsubcat.Enabled = false;
+                // ddlinprodsubcat.Enabled = false;
                 txtpercentage.Enabled = true;
                 ddlinproductcat.Enabled = false;
 
@@ -535,15 +541,15 @@ namespace StarRECON
                 group_3.Visible = false;
                 group_4.Visible = false;
                 group_5.Visible = true;
-            //    group_6.Visible = false;
+                //    group_6.Visible = false;
 
 
                 ddlchannelpartner.Items.FindByText(grdinsurance.Rows[grdinsurance.SelectedIndex].Cells[0].Text.Replace("&nbsp;", "")).Selected = true;
                 ddlinproductname.Items.FindByText(grdinsurance.Rows[grdinsurance.SelectedIndex].Cells[1].Text.Replace("&nbsp;", "")).Selected = true;
-                
+
                 txtpercentage.Text = grdinsurance.Rows[grdinsurance.SelectedIndex].Cells[5].Text.Replace("&nbsp;", "");
 
-             
+
                 grdinsurance.SelectedIndex = -1;
 
 
@@ -562,7 +568,7 @@ namespace StarRECON
                 ddlinproductname.Enabled = false;
                 ddlinproductcode.Enabled = false;
                 ddlinppt.Enabled = false;
-              //  ddlinprodsubcat.Enabled = false;
+                //  ddlinprodsubcat.Enabled = false;
                 ddlinproductcat.Enabled = false;
                 txtpercentage.Enabled = true;
 
@@ -571,15 +577,15 @@ namespace StarRECON
                 group_3.Visible = true;
                 group_4.Visible = false;
                 group_5.Visible = true;
-               // group_6.Visible = false;
+                // group_6.Visible = false;
 
                 ddlchannelpartner.Items.FindByText(grdinsurance.Rows[grdinsurance.SelectedIndex].Cells[0].Text.Replace("&nbsp;", "")).Selected = true;
 
                 ddlinproductcat.Items.FindByText(grdinsurance.Rows[grdinsurance.SelectedIndex].Cells[3].Text.Replace("&nbsp;", "")).Selected = true;
-               
+
                 txtpercentage.Text = grdinsurance.Rows[grdinsurance.SelectedIndex].Cells[5].Text.Replace("&nbsp;", "");
 
-              
+
                 grdinsurance.SelectedIndex = -1;
 
             }
@@ -597,7 +603,7 @@ namespace StarRECON
                 ddlinproductname.Enabled = false;
                 ddlinproductcode.Enabled = false;
                 ddlinppt.Enabled = false;
-              //  ddlinprodsubcat.Enabled = false;
+                //  ddlinprodsubcat.Enabled = false;
                 ddlinproductcat.Enabled = false;
                 txtpercentage.Enabled = true;
 
@@ -606,17 +612,17 @@ namespace StarRECON
                 group_3.Visible = false;
                 group_4.Visible = false;
                 group_5.Visible = true;
-           //     group_6.Visible = false;
+                //     group_6.Visible = false;
 
                 ddlchannelpartner.Items.FindByText(grdinsurance.Rows[grdinsurance.SelectedIndex].Cells[0].Text.Replace("&nbsp;", "")).Selected = true;
                 ddlinproductname.Items.FindByText(grdinsurance.Rows[grdinsurance.SelectedIndex].Cells[1].Text.Replace("&nbsp;", "")).Selected = true;
                 // ddlinproductcode.Text = grdinsurance.Rows[grdinsurance.SelectedIndex].Cells[2].Text.Replace("&nbsp;", "");
                 //ddlinppt.Text = grdinsurance.Rows[grdinsurance.SelectedIndex].Cells[4].Text.Replace("&nbsp;", "");
                 //ddlinproductcat.Text = grdinsurance.Rows[grdinsurance.SelectedIndex].Cells[3].Text.Replace("&nbsp;", "");
-               
+
                 txtpercentage.Text = grdinsurance.Rows[grdinsurance.SelectedIndex].Cells[5].Text.Replace("&nbsp;", "");
 
-                
+
                 grdinsurance.SelectedIndex = -1;
 
             }
@@ -636,7 +642,7 @@ namespace StarRECON
                     ddlinproductname.Enabled = false;
                     ddlinproductcode.Enabled = false;
                     ddlinppt.Enabled = false;
-                //    ddlinprodsubcat.Enabled = false;
+                    //    ddlinprodsubcat.Enabled = false;
                     ddlinproductcat.Enabled = false;
                     txtpercentage.Enabled = true;
 
@@ -645,7 +651,7 @@ namespace StarRECON
                     group_3.Visible = true;
                     group_4.Visible = false;
                     group_5.Visible = true;
-               //     group_6.Visible = false;
+                    //     group_6.Visible = false;
                     string cellText1 = grdinsurance.Rows[grdinsurance.SelectedIndex].Cells[3].Text;
                     string decodedText = HttpUtility.HtmlDecode(cellText1).Replace("&nbsp;", "").Trim();
                     ddlchannelpartner.Items.FindByText(grdinsurance.Rows[grdinsurance.SelectedIndex].Cells[0].Text.Replace("&nbsp;", "")).Selected = true;
@@ -657,7 +663,7 @@ namespace StarRECON
                     ddlinproductcat.SelectedItem.Text = decodedText;
 
                     txtpercentage.Text = grdinsurance.Rows[grdinsurance.SelectedIndex].Cells[5].Text.Replace("&nbsp;", "");
-                  
+
 
                     grdinsurance.SelectedIndex = -1;
 
@@ -685,7 +691,7 @@ namespace StarRECON
                 lblMessage.Text = string.Empty;
                 ddlinproductname.Enabled = false;
                 ddlinproductcode.Enabled = false;
-              //  ddlinprodsubcat.Enabled = false;
+                //  ddlinprodsubcat.Enabled = false;
                 txtpercentage.Enabled = true;
                 ddlinproductcat.Enabled = false;
 
@@ -694,16 +700,16 @@ namespace StarRECON
                 group_3.Visible = true;
                 group_4.Visible = false;
                 group_5.Visible = true;
-              //  group_6.Visible = true;
+                //  group_6.Visible = true;
 
                 ddlchannelpartner.Items.FindByText(grdinsurance.Rows[grdinsurance.SelectedIndex].Cells[0].Text.Replace("&nbsp;", "")).Selected = true;
                 string cellText1 = grdinsurance.Rows[grdinsurance.SelectedIndex].Cells[3].Text;
                 string decodedText = HttpUtility.HtmlDecode(cellText1).Replace("&nbsp;", "").Trim();
                 //ddlinproductcat.Items.FindByText(grdinsurance.Rows[grdinsurance.SelectedIndex].Cells[3].Text.Replace("&nbsp;", "")).Selected = true;
-              //  ddlinprodsubcat.Items.FindByText(grdinsurance.Rows[grdinsurance.SelectedIndex].Cells[5].Text.Replace("&nbsp;", "")).Selected = true;
+                //  ddlinprodsubcat.Items.FindByText(grdinsurance.Rows[grdinsurance.SelectedIndex].Cells[5].Text.Replace("&nbsp;", "")).Selected = true;
                 txtpercentage.Text = grdinsurance.Rows[grdinsurance.SelectedIndex].Cells[5].Text.Replace("&nbsp;", "");
                 ddlinproductcat.Text = decodedText;
-             
+
                 grdinsurance.SelectedIndex = -1;
             }
             else if ((item.Text.Trim() != null && item.Text == "Niva Bupa") || item.Text.Trim() == "NIVA BUPA" || item.Text.Trim() == "niva bupa" || item.Text.Trim() == "NIVA bupa")
@@ -772,7 +778,7 @@ namespace StarRECON
                 //ddlinprodsubcat.Text = grdinsurance.Rows[grdinsurance.SelectedIndex].Cells[5].Text.Replace("&nbsp;", "");
                 txtpercentage.Text = grdinsurance.Rows[grdinsurance.SelectedIndex].Cells[5].Text.Replace("&nbsp;", "");
 
-               
+
                 grdinsurance.SelectedIndex = -1;
             }
 
@@ -788,7 +794,7 @@ namespace StarRECON
 
                 lblMessage.Text = string.Empty;
                 txtpercentage.Enabled = true;
-               
+
                 group_1.Visible = true;
                 group_2.Visible = false;
                 group_3.Visible = false;
@@ -799,17 +805,17 @@ namespace StarRECON
 
 
                 ddlchannelpartner.Items.FindByText(grdinsurance.Rows[grdinsurance.SelectedIndex].Cells[0].Text.Replace("&nbsp;", "")).Selected = true;
-               ddlinproductname.Items.FindByText(grdinsurance.Rows[grdinsurance.SelectedIndex].Cells[1].Text.Replace("&nbsp;", "")).Selected = true;
+                ddlinproductname.Items.FindByText(grdinsurance.Rows[grdinsurance.SelectedIndex].Cells[1].Text.Replace("&nbsp;", "")).Selected = true;
                 //ddlinproductname.Text = grdinsurance.Rows[grdinsurance.SelectedIndex].Cells[1].Text.Replace("&nbsp;", "");
-              
+
                 txtpercentage.Text = grdinsurance.Rows[grdinsurance.SelectedIndex].Cells[5].Text.Replace("&nbsp;", "");
 
-               
+
                 grdinsurance.SelectedIndex = -1;
             }
-            
-           
-          
+
+
+
 
 
         }
@@ -827,13 +833,13 @@ namespace StarRECON
             {
                 lblMessage.Text = string.Empty;
                 DataTable data = asbainsurace.Getproductname(Selectedvalue);
-                
+
                 ddlinproductname.DataSource = data;
                 ddlinproductname.DataTextField = "REFNUM_3";
                 ddlinproductname.DataValueField = "REFNUM_3";
                 ddlinproductname.DataBind();
 
-                
+
                 txtpercentage.Enabled = true;
                 ddlinproductname.Enabled = true;
                 group_1.Visible = true;
@@ -856,7 +862,7 @@ namespace StarRECON
                 ddlinproductname.DataValueField = "REFNUM_3";
                 ddlinproductname.DataBind();
 
-                
+
                 txtpercentage.Enabled = true;
                 ddlinproductcode.Enabled = false;
                 ddlinppt.Enabled = false;
@@ -884,10 +890,10 @@ namespace StarRECON
 
 
 
-               
+
                 ddlinproductname.Enabled = false;
                 ddlinproductcode.Enabled = false;
-                 //ddlinprodsubcat.Enabled = false;
+                //ddlinprodsubcat.Enabled = false;
                 txtpercentage.Enabled = true;
                 ddlinproductcat.Enabled = true;
 
@@ -896,13 +902,13 @@ namespace StarRECON
                 group_3.Visible = true;
                 group_4.Visible = false;
                 group_5.Visible = true;
-             //   group_6.Visible = true;
+                //   group_6.Visible = true;
                 asbainsurace.gridpopulated(grdinsurance);
                 IClear();
 
 
             }
-                //niva bupa
+            //niva bupa
             else if (Selectedvalue == "Niva Bupa" || Selectedvalue == "NIVA BUPA" || Selectedvalue == "niva bupa")
             {
                 lblMessage.Text = string.Empty;
@@ -943,21 +949,21 @@ namespace StarRECON
                 ddlinproductname.DataTextField = "REFNUM_3";
                 ddlinproductname.DataValueField = "REFNUM_3";
                 ddlinproductname.DataBind();
-               
-               
+
+
                 ddlinproductname.Enabled = true;
                 ddlinproductcode.Enabled = false;
                 ddlinppt.Enabled = false;
-               // ddlinprodsubcat.Enabled = false;
+                // ddlinprodsubcat.Enabled = false;
                 txtpercentage.Enabled = true;
                 ddlinproductcat.Enabled = false;
 
                 group_1.Visible = true;
-                group_2.Visible = true;
+                group_2.Visible = false;
                 group_3.Visible = false;
                 group_4.Visible = true;
                 group_5.Visible = true;
-              //  group_6.Visible = false;
+                //  group_6.Visible = false;
                 asbainsurace.gridpopulated(grdinsurance);
                 IClear();
 
@@ -975,7 +981,7 @@ namespace StarRECON
                 ddlinproductname.DataBind();
 
 
-               
+
                 ddlinproductname.Enabled = true;
                 ddlinproductcode.Enabled = false;
                 ddlinppt.Enabled = false;
@@ -988,7 +994,7 @@ namespace StarRECON
                 group_3.Visible = false;
                 group_4.Visible = false;
                 group_5.Visible = true;
-               // group_6.Visible = false;
+                // group_6.Visible = false;
                 asbainsurace.gridpopulated(grdinsurance);
                 IClear();
 
@@ -1008,7 +1014,7 @@ namespace StarRECON
                 ddlinproductname.Enabled = true;
                 ddlinproductcode.Enabled = false;
                 ddlinppt.Enabled = false;
-               // ddlinprodsubcat.Enabled = false;
+                // ddlinprodsubcat.Enabled = false;
                 txtpercentage.Enabled = true;
                 ddlinproductcat.Enabled = false;
 
@@ -1017,7 +1023,7 @@ namespace StarRECON
                 group_3.Visible = false;
                 group_4.Visible = true;
                 group_5.Visible = true;
-              //  group_6.Visible = false;
+                //  group_6.Visible = false;
                 asbainsurace.gridpopulated(grdinsurance);
                 IClear();
 
@@ -1034,11 +1040,11 @@ namespace StarRECON
                 ddlinproductcat.DataBind();
 
 
-                
+
                 ddlinproductname.Enabled = false;
                 ddlinproductcode.Enabled = false;
                 ddlinppt.Enabled = false;
-              //  ddlinprodsubcat.Enabled = false;
+                //  ddlinprodsubcat.Enabled = false;
                 ddlinproductcat.Enabled = true;
                 txtpercentage.Enabled = true;
 
@@ -1047,7 +1053,7 @@ namespace StarRECON
                 group_3.Visible = true;
                 group_4.Visible = false;
                 group_5.Visible = true;
-               // group_6.Visible = false;
+                // group_6.Visible = false;
                 asbainsurace.gridpopulated(grdinsurance);
                 IClear();
 
@@ -1076,7 +1082,7 @@ namespace StarRECON
                 group_3.Visible = true;
                 group_4.Visible = false;
                 group_5.Visible = true;
-              //  group_6.Visible = false;
+                //  group_6.Visible = false;
                 asbainsurace.gridpopulated(grdinsurance);
                 IClear();
 
@@ -1086,7 +1092,7 @@ namespace StarRECON
             {
                 lblMessage.Text = string.Empty;
 
-               
+
                 DataTable data = asbainsurace.Getproductname(Selectedvalue);
 
                 ddlinproductname.DataSource = data;
@@ -1098,7 +1104,7 @@ namespace StarRECON
                 ddlinproductname.Enabled = true;
                 ddlinproductcode.Enabled = false;
                 ddlinppt.Enabled = false;
-              //  ddlinprodsubcat.Enabled = false;
+                //  ddlinprodsubcat.Enabled = false;
                 ddlinproductcat.Enabled = false;
                 txtpercentage.Enabled = true;
 
@@ -1107,16 +1113,16 @@ namespace StarRECON
                 group_3.Visible = false;
                 group_4.Visible = false;
                 group_5.Visible = true;
-              //  group_6.Visible = false;
+                //  group_6.Visible = false;
                 asbainsurace.gridpopulated(grdinsurance);
                 IClear();
 
 
             }
-            
-            
-          
-            
+
+
+
+
         }
         #endregion
         //isurance productbind
@@ -1129,7 +1135,7 @@ namespace StarRECON
             ddlchannelpartner.DataBind();
             ddlchannelpartner.Items.Insert(0, new ListItem("--Select--", "0"));
             ddlchannelpartner.SelectedIndex = 0; // Make "--Select--" the default selected item
-          
+
 
 
         }
@@ -1151,7 +1157,7 @@ namespace StarRECON
             ddlinproductcat.Items.Insert(0, new ListItem("--Select--", "0"));
             ddlinproductcat.SelectedIndex = 0;
 
-           
+
             txtpercentage.Text = "";
 
         }
@@ -1172,12 +1178,12 @@ namespace StarRECON
             ddlinproductcat.Enabled = false;
             ddlinproductcode.Enabled = false;
             ddlinppt.Enabled = false;
-           // ddlinprodsubcat.Enabled = false;
-           
+            // ddlinprodsubcat.Enabled = false;
+
 
 
         }
-        
+
         //public void unlock()
         //{
         //    txtpercentage.Enabled = true;
@@ -1191,19 +1197,19 @@ namespace StarRECON
         {
             ViewState["Save_Flag"] = "Insert";
 
-            lblMsg.Text = string.Empty;
+            lblMessage.Text = string.Empty;
             ddlchannelpartner.Enabled = true;
             Btn_iSave.Visible = true;
             Btn_iCancle.Visible = true;
             Btn_iNew.Visible = false;
             IClear();
             AsbaProductbind();
-            
+
 
         }
         protected void Btn_iEdit_Click(object sender, EventArgs e)
         {
-       
+
 
         }
 
@@ -1230,7 +1236,7 @@ namespace StarRECON
                     //SAVE
                     else if (ddlchannelpartner.SelectedValue == "ICICI" || ddlchannelpartner.SelectedValue == "icici" || ddlchannelpartner.SelectedValue == "Icici")
                     {
-                        asbainsurace.Icicicommission(ddlchannelpartner.SelectedValue, ddlinproductname.Text, ddlinproductcode.Text, ddlinppt.Text,txtpercentage.Text,"Insert");
+                        asbainsurace.Icicicommission(ddlchannelpartner.SelectedValue, ddlinproductname.Text, ddlinproductcode.Text, ddlinppt.Text, txtpercentage.Text, "Insert");
                         lblMessage.ForeColor = System.Drawing.Color.Green;
                         lblMessage.Text = "Saved Successfully";
                         IClear();
@@ -1241,7 +1247,7 @@ namespace StarRECON
                     //SAVE
                     else if (ddlchannelpartner.SelectedValue == "ICICIL" || ddlchannelpartner.SelectedValue == "icicil" || ddlchannelpartner.SelectedValue == "Icicil")
                     {
-                        asbainsurace.Icicil(ddlchannelpartner.SelectedValue, ddlinproductname.Text,txtpercentage.Text, "Insert");
+                        asbainsurace.Icicil(ddlchannelpartner.SelectedValue, ddlinproductname.Text, txtpercentage.Text, "Insert");
                         lblMessage.ForeColor = System.Drawing.Color.Green;
                         lblMessage.Text = "Saved Successfully";
                         IClear();
@@ -1252,7 +1258,7 @@ namespace StarRECON
                     //SAVE
                     else if (ddlchannelpartner.SelectedValue == "HDFC ERGO" || ddlchannelpartner.SelectedValue == "hdfc ergo" || ddlchannelpartner.SelectedValue == "HDFC Ergo")
                     {
-                       // asbainsurace.HdfcErgo(ddlchannelpartner.SelectedValue, ddlinproductcat.SelectedValue, ddlinprodsubcat.SelectedValue, txtpercentage.Text, "Insert");
+                        // asbainsurace.HdfcErgo(ddlchannelpartner.SelectedValue, ddlinproductcat.SelectedValue, ddlinprodsubcat.SelectedValue, txtpercentage.Text, "Insert");
                         asbainsurace.HdfcErgo(ddlchannelpartner.SelectedValue, ddlinproductcat.SelectedValue, txtpercentage.Text, "Insert");
 
                         lblMessage.ForeColor = System.Drawing.Color.Green;
@@ -1279,7 +1285,7 @@ namespace StarRECON
                     //SAVE
                     else if (ddlchannelpartner.SelectedValue == "HDFC" || ddlchannelpartner.SelectedValue == "hdfc" || ddlchannelpartner.SelectedValue == "Hdfc")
                     {
-                        asbainsurace.Hdfc(ddlchannelpartner.SelectedValue, ddlinproductname.Text, ddlinproductcode.Text,ddlinppt.Text,txtpercentage.Text, "Insert");
+                        asbainsurace.Hdfc(ddlchannelpartner.SelectedValue, ddlinproductname.Text, ddlinppt.Text, txtpercentage.Text, "Insert");
                         lblMessage.ForeColor = System.Drawing.Color.Green;
                         lblMessage.Text = "Saved Successfully";
                         IClear();
@@ -1291,20 +1297,20 @@ namespace StarRECON
                     //SAVE
                     else if (ddlchannelpartner.SelectedValue == "BALIC" || ddlchannelpartner.SelectedValue == "Balic" || ddlchannelpartner.SelectedValue == "balic")
                     {
-                        asbainsurace.Balic(ddlchannelpartner.SelectedValue,ddlinproductname.Text,ddlinproductcode.Text,ddlinppt.Text,txtpercentage.Text, "Insert");
+                        asbainsurace.Balic(ddlchannelpartner.SelectedValue, ddlinproductname.Text, ddlinproductcode.Text, ddlinppt.Text, txtpercentage.Text, "Insert");
                         lblMessage.ForeColor = System.Drawing.Color.Green;
                         lblMessage.Text = "Saved Successfully";
                         IClear();
                         asbainsurace.gridpopulated(grdinsurance);
                         lockboxinsurance();
-                       
+
 
 
                     }
                     //SAVE
                     else if (ddlchannelpartner.SelectedValue == "CHOLA" || ddlchannelpartner.SelectedValue == "chola" || ddlchannelpartner.SelectedValue == "Chola")
                     {
-                        asbainsurace.Chola(ddlchannelpartner.SelectedValue,ddlinproductcat.Text,txtpercentage.Text,"Insert");
+                        asbainsurace.Chola(ddlchannelpartner.SelectedValue, ddlinproductcat.Text, txtpercentage.Text, "Insert");
                         lblMessage.ForeColor = System.Drawing.Color.Green;
                         lblMessage.Text = "Saved Successfully";
                         IClear();
@@ -1317,7 +1323,7 @@ namespace StarRECON
                     //SAVE
                     else if (ddlchannelpartner.SelectedValue == "RELIANCE GENERAL" || ddlchannelpartner.SelectedValue == "reliance general" || ddlchannelpartner.SelectedValue == "Reliance General")
                     {
-                        asbainsurace.Reliance(ddlchannelpartner.SelectedValue,ddlinproductcat.Text, txtpercentage.Text, "Insert");
+                        asbainsurace.Reliance(ddlchannelpartner.SelectedValue, ddlinproductcat.Text, txtpercentage.Text, "Insert");
                         lblMessage.ForeColor = System.Drawing.Color.Green;
                         lblMessage.Text = "Saved Successfully";
                         IClear();
@@ -1330,7 +1336,7 @@ namespace StarRECON
                     //SAVE
                     else if (ddlchannelpartner.SelectedValue == "rs" || ddlchannelpartner.SelectedValue == "RS" || ddlchannelpartner.SelectedValue == "Rs")
                     {
-                        asbainsurace.Rs(ddlchannelpartner.SelectedValue,ddlinproductname.Text,txtpercentage.Text, "Insert");
+                        asbainsurace.Rs(ddlchannelpartner.SelectedValue, ddlinproductname.Text, txtpercentage.Text, "Insert");
                         lblMessage.ForeColor = System.Drawing.Color.Green;
                         lblMessage.Text = "Saved Successfully";
                         IClear();
@@ -1342,7 +1348,7 @@ namespace StarRECON
                     }
 
                 }
-                    //UPDATE
+                //UPDATE
                 else if (ViewState["Save_Flag"].ToString() == "Update")
                 {
                     lblMessage.Text = string.Empty;
@@ -1363,10 +1369,10 @@ namespace StarRECON
                         group_2.Visible = true;
                         group_3.Visible = true;
                         group_4.Visible = true;
-                       // group_6.Visible = true;
+                        // group_6.Visible = true;
                         group_5.Visible = true;
                         IClear();
-                        
+
 
 
                     }
@@ -1389,14 +1395,14 @@ namespace StarRECON
                         group_2.Visible = true;
                         group_3.Visible = true;
                         group_4.Visible = true;
-                     //   group_6.Visible = true;
+                        //   group_6.Visible = true;
                         group_5.Visible = true;
                         IClear();
-                       
+
 
 
                     }
-                        //upadate niva bupa
+                    //upadate niva bupa
                     else if (ddlchannelpartner.SelectedValue == "Niva Bupa" || ddlchannelpartner.SelectedValue == "niva bupa" || ddlchannelpartner.SelectedValue == "NIVA bupa")
                     {
                         //asbainsurace.HdfcErgo(ddlchannelpartner.SelectedValue, ddlinproductcat.SelectedValue, ddlinprodsubcat.SelectedValue, txtpercentage.Text, "Update");
@@ -1425,7 +1431,7 @@ namespace StarRECON
                     //UPDATE
                     else if (ddlchannelpartner.SelectedValue == "HDFC" || ddlchannelpartner.SelectedValue == "hdfc" || ddlchannelpartner.SelectedValue == "Hdfc")
                     {
-                        asbainsurace.Hdfc(ddlchannelpartner.SelectedValue, ddlinproductname.Text, ddlinproductcode.Text, ddlinppt.Text, txtpercentage.Text, "Update");
+                        asbainsurace.Hdfc(ddlchannelpartner.SelectedValue, ddlinproductname.Text, ddlinppt.Text, txtpercentage.Text, "Update");
                         lblMessage.ForeColor = System.Drawing.Color.Green;
                         lblMessage.Text = "Updated Successfully";
                         IClear();
@@ -1436,14 +1442,14 @@ namespace StarRECON
                         Btn_iDelete.Visible = false;
                         Btn_iCancle.Visible = false;
                         group_1.Visible = true;
-                        group_2.Visible = true;
+                        group_2.Visible = false;
                         group_3.Visible = true;
                         group_4.Visible = true;
-                       // group_6.Visible = true;
+                        // group_6.Visible = true;
                         group_5.Visible = true;
                         IClear();
-                        
-                       
+
+
 
                     }
                     //UPDATE
@@ -1467,7 +1473,7 @@ namespace StarRECON
                         //group_6.Visible = true;
                         group_5.Visible = true;
                         IClear();
-                        
+
 
                     }
                     //UPDATE
@@ -1487,10 +1493,10 @@ namespace StarRECON
                         group_2.Visible = true;
                         group_3.Visible = true;
                         group_4.Visible = true;
-                       // group_6.Visible = true;
+                        // group_6.Visible = true;
                         group_5.Visible = true;
                         IClear();
-                        
+
 
                     }
                     //UPDATE
@@ -1510,15 +1516,15 @@ namespace StarRECON
                         group_2.Visible = true;
                         group_3.Visible = true;
                         group_4.Visible = true;
-                       // group_6.Visible = true;
+                        // group_6.Visible = true;
                         group_5.Visible = true;
                         IClear();
-                        
+
                     }
                     //UPDATE
                     else if (ddlchannelpartner.SelectedValue == "rs" || ddlchannelpartner.SelectedValue == "RS" || ddlchannelpartner.SelectedValue == "Rs")
                     {
-                        asbainsurace.Rs(ddlchannelpartner.SelectedValue,ddlinproductname.Text, txtpercentage.Text, "Update");
+                        asbainsurace.Rs(ddlchannelpartner.SelectedValue, ddlinproductname.Text, txtpercentage.Text, "Update");
                         lblMessage.ForeColor = System.Drawing.Color.Green;
                         lblMessage.Text = "Updated Successfully";
                         IClear();
@@ -1532,16 +1538,16 @@ namespace StarRECON
                         group_2.Visible = true;
                         group_3.Visible = true;
                         group_4.Visible = true;
-                       // group_6.Visible = true;
+                        // group_6.Visible = true;
                         group_5.Visible = true;
                         IClear();
-                        
+
 
                     }
                     //UPDATE
                     else if (ddlchannelpartner.SelectedValue == "RELIANCE GENERAL" || ddlchannelpartner.SelectedValue == "Reliance General" || ddlchannelpartner.SelectedValue == "reliance general")
                     {
-                        asbainsurace.Reliance(ddlchannelpartner.SelectedValue,ddlinproductcat.Text, txtpercentage.Text, "Update");
+                        asbainsurace.Reliance(ddlchannelpartner.SelectedValue, ddlinproductcat.Text, txtpercentage.Text, "Update");
                         lblMessage.ForeColor = System.Drawing.Color.Green;
                         lblMessage.Text = "Updated Successfully";
                         IClear();
@@ -1555,10 +1561,10 @@ namespace StarRECON
                         group_2.Visible = true;
                         group_3.Visible = true;
                         group_4.Visible = true;
-                       // group_6.Visible = true;
+                        // group_6.Visible = true;
                         group_5.Visible = true;
                         IClear();
-                       
+
                     }
                     //UPDATE
                     else if (ddlchannelpartner.SelectedValue == "CHOLA" || ddlchannelpartner.SelectedValue == "chola" || ddlchannelpartner.SelectedValue == "Chola")
@@ -1577,11 +1583,11 @@ namespace StarRECON
                         group_2.Visible = true;
                         group_3.Visible = true;
                         group_4.Visible = true;
-                      //  group_6.Visible = true;
+                        //  group_6.Visible = true;
                         group_5.Visible = true;
                         IClear();
-                       
-                        
+
+
                     }
 
 
@@ -1592,19 +1598,19 @@ namespace StarRECON
             }
             catch (Exception ex)
             {
-                
+
                 lblMessage.Text = string.Empty;
                 lblMessage.ForeColor = System.Drawing.Color.Red;
                 lblMessage.Text = ex.Message;
             }
-            
+
 
         }
         protected void Btn_iDelete_Click(object sender, EventArgs e)
         {
             try
             {
-                lblMsg.Text = string.Empty;
+                lblMessage.Text = string.Empty;
                 ViewState["Save_Flag"] = "Delete";
 
                 if (ViewState["Save_Flag"].ToString() == "Delete")
@@ -1624,11 +1630,11 @@ namespace StarRECON
                     group_2.Visible = true;
                     group_3.Visible = true;
                     group_4.Visible = true;
-                   // group_6.Visible = true;
+                    // group_6.Visible = true;
                     group_5.Visible = true;
                     IClear();
-                  
-                  
+
+
                 }
 
 
@@ -1652,16 +1658,16 @@ namespace StarRECON
             group_2.Visible = true;
             group_3.Visible = true;
             group_4.Visible = true;
-           // group_6.Visible = true;
+            // group_6.Visible = true;
             group_5.Visible = true;
             IClear();
             ddlchannelpartner.SelectedIndex = 0;
 
-           
-                
+
+
         }
-        
     }
-        
-       
+
+
+
 }

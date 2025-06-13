@@ -34399,7 +34399,7 @@ namespace Recon_Configuration
                 DataTable dt = new DataTable();
                 if (HttpContext.Current.Session["General_DB"].ToString() == "1")
                 {
-                    Qry = "select distinct ac_num1 from Recon_insdump_upload_f2";
+                    Qry = "select distinct ac_num1 from Recon_insdump_MATCHED_f2";
                     OracleDAL DAL = new OracleDAL(HttpContext.Current.Session);
                     DAL.ReturnDataTable(Qry, CommandType.Text, dt);
                     return dt;
@@ -34433,7 +34433,7 @@ namespace Recon_Configuration
                 DataTable dt = new DataTable();
                 if (HttpContext.Current.Session["General_DB"].ToString() == "1")
                 {
-                    Qry = "SELECT DISTINCT REFNUM_3 FROM RECON_INSDUMP_upload_F2 WHERE AC_NUM1='" + channel_name + "'";
+                    Qry = "SELECT DISTINCT REFNUM_3 FROM RECON_INSDUMP_matched_F2 WHERE AC_NUM1='" + channel_name + "'";
                     OracleDAL DAL = new OracleDAL(HttpContext.Current.Session);
                     DAL.ReturnDataTable(Qry, CommandType.Text, dt);
                     return dt;
@@ -34466,7 +34466,7 @@ namespace Recon_Configuration
                 DataTable dt = new DataTable();
                 if (HttpContext.Current.Session["General_DB"].ToString() == "1")
                 {
-                    Qry = "SELECT DISTINCT REFNUM FROM RECON_INSDUMP_upload_F2 WHERE AC_NUM1='" + channel_name + "' and Refnum_3='" + product_name + "'";
+                    Qry = "SELECT DISTINCT REFNUM FROM RECON_INSDUMP_matched_F2 WHERE AC_NUM1='" + channel_name + "' and Refnum_3='" + product_name + "'";
                     OracleDAL DAL = new OracleDAL(HttpContext.Current.Session);
                     DAL.ReturnDataTable(Qry, CommandType.Text, dt);
                     return dt;
@@ -34488,7 +34488,7 @@ namespace Recon_Configuration
         }
 
         //GETPPT
-        public DataTable Getppt(string channel_name, string product_code)
+        public DataTable Getppt(string channel_name, string product_name)
         {
 
             string Qry = string.Empty;
@@ -34500,7 +34500,7 @@ namespace Recon_Configuration
                 DataTable dt = new DataTable();
                 if (HttpContext.Current.Session["General_DB"].ToString() == "1")
                 {
-                    Qry = "SELECT DISTINCT TRACE_NO FROM RECON_INSDUMP_UPLOAD_F2 WHERE AC_NUM1='" + channel_name + "' and Refnum='" + product_code + "'";
+                    Qry = "SELECT DISTINCT TRACE_NO FROM RECON_INSDUMP_matched_F2 WHERE AC_NUM1='" + channel_name + "' and Refnum_3='" + product_name + "'";
                     OracleDAL DAL = new OracleDAL(HttpContext.Current.Session);
                     DAL.ReturnDataTable(Qry, CommandType.Text, dt);
                     return dt;
@@ -34533,7 +34533,7 @@ namespace Recon_Configuration
                 DataTable dt = new DataTable();
                 if (HttpContext.Current.Session["General_DB"].ToString() == "1")
                 {
-                    Qry = "SELECT DISTINCT TERMINAL_ID FROM RECON_INSDUMP_UPLOAD_F2 WHERE AC_NUM1='" + channel_name + "'";
+                    Qry = "SELECT DISTINCT TERMINAL_ID FROM RECON_INSDUMP_matched_F2 WHERE AC_NUM1='" + channel_name + "'";
                     OracleDAL DAL = new OracleDAL(HttpContext.Current.Session);
                     DAL.ReturnDataTable(Qry, CommandType.Text, dt);
                     return dt;
@@ -34568,7 +34568,7 @@ namespace Recon_Configuration
                 {
 
 
-                    Qry = "SELECT DISTINCT PAN FROM RECON_INSDUMP_UPLOAD_F2 WHERE AC_NUM1='" + channel_name + "'and TERMINAL_ID='" + product_subcat + "'";
+                    Qry = "SELECT DISTINCT PAN FROM RECON_INSDUMP_matched_F2 WHERE AC_NUM1='" + channel_name + "'and TERMINAL_ID='" + product_subcat + "'";
                     OracleDAL DAL = new OracleDAL(HttpContext.Current.Session);
                     DAL.ReturnDataTable(Qry, CommandType.Text, dt);
                     return dt;
@@ -34846,21 +34846,21 @@ namespace Recon_Configuration
 
         }
         //hdfc
-        public void Hdfc(string channel_partner, string product_name, string product_code, string product_ppt, string percentage, String Type)
+        public void Hdfc(string channel_partner, string product_name, string product_ppt, string percentage, String Type)
         {
             OracleDAL DAL = new OracleDAL(HttpContext.Current.Session);
             try
             {
                 if (Type == "Insert")
                 {
-                    Qry = "INSERT INTO Insurance_config_details (CHANNEL_PARTNER,PRODUCT_NAME,PRODUCT_CODE,PPT,PERCENTAGE)VALUES('" + channel_partner + "','" + product_name + "','" + product_code + "','" + product_ppt + "','" + percentage + "')";
+                    Qry = "INSERT INTO Insurance_config_details (CHANNEL_PARTNER,PRODUCT_NAME,PPT,PERCENTAGE)VALUES('" + channel_partner + "','" + product_name + "','" + product_ppt + "','" + percentage + "')";
                     DAL.ExecuteDML(Qry, CommandType.Text);
 
 
                 }
                 else if (Type == "Update")
                 {
-                    Qry = "Update Insurance_config_details set PRODUCT_NAME='" + product_name + "',PRODUCT_CODE='" + product_code + "',PPT='" + product_ppt + "',PERCENTAGE='" + percentage + "' WHERE CHANNEL_PARTNER='" + channel_partner + "' AND PRODUCT_NAME='" + product_name + "'AND PRODUCT_CODE='" + product_code + "' AND PPT='" + product_ppt + "'";
+                    Qry = "Update Insurance_config_details set PRODUCT_NAME='" + product_name + "' ,PPT='" + product_ppt + "',PERCENTAGE='" + percentage + "' WHERE CHANNEL_PARTNER='" + channel_partner + "' AND PRODUCT_NAME='" + product_name + "'AND PPT='" + product_ppt + "'";
                     DAL.ExecuteDML(Qry, CommandType.Text);
                 }
 
@@ -35108,7 +35108,7 @@ namespace Recon_Configuration
                         else if (CHANNEL_PARTNER == "HDFC" || CHANNEL_PARTNER.ToLower() == "hdfc")
                         {
 
-                            string Qry = "delete from Insurance_config_Details WHERE CHANNEL_PARTNER='" + CHANNEL_PARTNER + "' AND PRODUCT_NAME='" + Product_name + "'AND PRODUCT_CODE='" + Product_code + "' AND PPT='" + ppt + "'";
+                            string Qry = "delete from Insurance_config_Details WHERE CHANNEL_PARTNER='" + CHANNEL_PARTNER + "' AND PRODUCT_NAME='" + Product_name + "' AND PPT='" + ppt + "'";
                             OracleDAL DAL = new OracleDAL(HttpContext.Current.Session);
                             DAL.ExecuteDML(Qry, CommandType.Text);
 
@@ -37701,6 +37701,18 @@ namespace Recon_Configuration
 
         }
 
+        public void Write(string messgeText)
+        {
+            if (HttpContext.Current.Session["LogFileName"] != null)
+                using (StreamWriter w = File.AppendText(HttpContext.Current.Session["LogFileName"].ToString().Trim()))
+                {
+                    w.WriteLine("{0} {1} : {2} ", DateTime.Now.ToLongTimeString(), DateTime.Now.ToLongDateString(), messgeText);
+                    w.Flush();
+                    w.Close();
+                }
+            else
+                HttpContext.Current.Response.Redirect("Default.aspx");
+        }
     }
 
 

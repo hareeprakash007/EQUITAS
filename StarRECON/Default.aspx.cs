@@ -264,6 +264,13 @@ namespace StarRecon
 
                 AssignFinDet(ddlFinancial.SelectedValue);
 
+                string dscount = login.checkuser(txtUserName.Text, txtPassword.Text, ddlFinancial.SelectedValue, "Y");
+                if (dscount == "0")
+                {
+                    ScriptManager.RegisterStartupScript(this, GetType(), "Information", "alert('" + MsgConfig.GetXMLValues("E_MSG_26") + "');", true);
+                    return;
+                }
+
                 string ValidationChk = login.ChkActiveStatus(txtUserName.Text.Trim().ToUpper());
                 if (ValidationChk.ToUpper() == "I")
                 {

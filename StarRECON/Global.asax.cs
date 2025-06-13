@@ -30,6 +30,24 @@ namespace StarRecon
         {
             _app = (HttpApplication)source;
             _ctx = _app.Context;
+            //TOUNCOMMET IMPLEMENT IN UAT
+            // Allow base URLs and expected query parameters while blocking malformed patterns
+            //if (Regex.IsMatch(requestUrl, @"\.aspx\/.+$"))
+            //{
+            //    HttpContext.Current.Response.StatusCode = 404; // Block malformed requests
+            //    HttpContext.Current.Response.End();
+            //}
+
+            //if (Request.QueryString["_method"] != null)
+            //{
+            //    Response.StatusCode = 403; // Forbidden
+            //    Response.End();
+            //}
+
+            //if (Request.Headers["X-HTTP-Method-Override"] != null)
+            //{
+            //    Response.StatusCode = 403; // Forbidden
+            //    Response.End();
 
         }
         void Application_End(object sender, EventArgs e)

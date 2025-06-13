@@ -1175,6 +1175,51 @@ namespace Recon_Common
 
             return Password;
         }
+
+        public string checkuser(string username, string password, string FinID, string logintype)
+        {
+            DataSet ds = new DataSet();
+            string id;
+            string outMsg = string.Empty;
+            // string Query = "Proc_Rollback_Engine";
+            // Write("PROCEDURE CALLED : PROC_USER_LOGIN");
+
+            if (HttpContext.Current.Session["General_DB"].ToString().Trim() == "1")
+            {
+                OracleDAL DAL = new OracleDAL(HttpContext.Current.Session);
+                try
+                {
+                    OracleParameter[] param = new OracleParameter[5];
+                    param[0] = new OracleParameter("P_Username", username.ToUpper());
+                    param[1] = new OracleParameter("P_Password", password);
+                    param[2] = new OracleParameter("P_Fin_id", FinID);
+                    param[3] = new OracleParameter("P_logintype", logintype);
+                    param[4] = new OracleParameter("P_DETAILSOUT", OracleType.Cursor, 7000);
+                    param[4].Size = 255;
+                    param[4].Direction = ParameterDirection.Output;
+                    DAL.ReturnDataSet("PROC_USER_LOGIN", CommandType.StoredProcedure, ds, param);
+
+
+                    id = ds.Tables[0].Rows[0]["USER_COUNT"].ToString();
+                    if (id == "0")
+                    {
+                        outMsg = "0";
+                    }
+                    else
+                    {
+                        outMsg = "1";
+                    }
+                }
+
+                catch (Exception ex)
+                {
+                    DAL.RollbackTransaction();
+                    //Write("Excetion in PROC_USER_LOGIN : " + ex.Message.ToString());
+                    return null;
+                }
+            }
+            return outMsg;
+        }
         public string ChkActiveStatus(string Name)
         {
        

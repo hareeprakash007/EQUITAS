@@ -193,7 +193,7 @@ namespace StarRECON.App_Class
             // Define the range of columns you want to format (6, 7, 8, etc.)
             int[] columnsToFormat = { 6, 7, 8 };
 
-            for (int row = 18; row <= sheet.LastRow; row++)
+            for (int row = 17; row <= sheet.LastRow; row++)
             {
                 foreach (int column in columnsToFormat)
                 {

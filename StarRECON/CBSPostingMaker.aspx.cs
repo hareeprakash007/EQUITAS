@@ -17,6 +17,7 @@ namespace StarRECON
     public partial class CBSPostingMaker : System.Web.UI.Page
     {
         RECON_CBS_POSTING_API ObjCbsPosting = new RECON_CBS_POSTING_API();
+        RECON_CBS_POSTING_API objTask = new RECON_CBS_POSTING_API();
         string PageName = "CBS Posting Maker";
         protected void Page_Load(object sender, EventArgs e)
         {
@@ -47,6 +48,17 @@ namespace StarRECON
 
                 }
             }
+        }
+        private void ShowMsgg(string Msg)
+        {
+            lblMsg.Visible = true;
+            if (Msg.Contains("^")) { lblMsg.ForeColor = System.Drawing.Color.Red; }
+            else { lblMsg.ForeColor = System.Drawing.Color.Green; }
+            lblMsg.Text = Msg.ToString().Replace("^", "");
+        }
+        private void ShowMsg(string Msg)
+        {
+            ScriptManager.RegisterStartupScript(this, GetType(), "MyAlert", "alert('" + Msg + "');", true);
         }
         private void DisableControl1()
         {
@@ -270,50 +282,50 @@ namespace StarRECON
 
         protected void btnSearch_Click(object sender, EventArgs e)
         {
+            objTask.Write("CBS POSTRING MAKER FILTER CLICK");
             DataTable dt = new DataTable();
+            int errorCount = 1;
             string errorMessage = "";
             lblMessage.Text = "";
             if (string.IsNullOrEmpty(ddlEntryType.SelectedItem.Value))
             {
-                errorMessage += "Please select an Transaction Type^.<br/>";
+                objTask.Write("CBS POSTRING MAKER FILTER CLICK Please select an Transaction Type");
+                errorMessage += errorCount++ + ") Please select a Transaction Type! \n";
+                //errorMessage += "Please select a Transaction Type!";
             }
             if (string.IsNullOrEmpty(txtTxnDate.Text))
             {
-                errorMessage += "Please enter a Transaction Date^.<br/>";
+                objTask.Write("CBS POSTRING MAKER FILTER CLICK Please enter a Transaction Date");
+                errorMessage += errorCount++ + ") Please enter a Transaction Date!";
+                //errorMessage += "   Please enter a Transaction Date!";
             }
             if (!string.IsNullOrEmpty(errorMessage))
             {
-                lblMsg.Text = errorMessage;
-                lblMsg.Visible = true;
+                ShowMsg(errorMessage);
+                //lblMsg.Visible = true;
             }
             else
             {
                 if (ddlTransactionStatus.SelectedItem.Value != "")
                 {
+                    objTask.Write("CBS POSTRING MAKER FILTER CLICK BASED ON TRANSACTION STATUS");
                     dt = ObjCbsPosting.gridPopulateTxnStatus(GridSearch, "F2", "", txtStartTxnDate.Text, txtTxnDate.Text, txtRefNUm.Text, txtAccNO.Text, ddlProductName.SelectedItem.Text, "", TxtIfscCode.Text, ddlEntryType.SelectedItem.Text, "", ddlTransactionStatus.SelectedItem.Value);
                     lblMsg.Text = "";
                 }
                 else
                 {
+                    objTask.Write("CBS POSTRING MAKER FILTER CLICK BIND GRID");
                     dt = ObjCbsPosting.gridPopulateFileGenMakerNew(GridSearch, "F2", "", txtStartTxnDate.Text, txtTxnDate.Text, txtRefNUm.Text, txtAccNO.Text, ddlProductName.SelectedItem.Text, "", TxtIfscCode.Text, ddlEntryType.SelectedItem.Text, "", ddlTransactionStatus.SelectedItem.Value);
                     lblMsg.Text = "";
                 }
             }
         }
-        private void ShowMsgg(string Msg)
-        {
-            lblMsg.Visible = true;
-            if (Msg.Contains("^")) { lblMsg.ForeColor = System.Drawing.Color.Red; }
-            else { lblMsg.ForeColor = System.Drawing.Color.Green; }
-            lblMsg.Text = Msg.ToString().Replace("^", "");
-        }
-        private void ShowMsg(string Msg)
-        {
-            ScriptManager.RegisterStartupScript(this, GetType(), "MyAlert", "alert('" + Msg + "');", true);
-        }
+        
 
         protected void btnCbsPosting_Click(object sender, EventArgs e)
         {
+
+            objTask.Write("CBS POSTRING MAKER POSTING INITIATED");
             string strMsg = "";
             string txnDate = "";
             lblMessage.Text = "";
@@ -334,12 +346,14 @@ namespace StarRECON
             }
             if (!isSelected)
             {
+                objTask.Write("CBS POSTRING MAKER POSTING INITIATED Please select at least one transaction to process");
                 ShowMsgg("Please select at least one transaction to process^.");
                 return; // Stop the execution here
             }
 
             if (TXN_TYPE == "MNSB")
             {
+                objTask.Write("CBS POSTRING MAKER MNSB TRANSACTIONS INITIATED");
                 foreach (GridViewRow row in GridSearch.Rows)
                 {
                     CheckBox chkSelect = (CheckBox)row.FindControl("chkRow1");
@@ -365,6 +379,17 @@ namespace StarRECON
                         string TxnDate = ((Label)row.FindControl("lblTxnDate")).Text;
                         string SettledDate = ((Label)row.FindControl("lblSettledDate")).Text;
                         string TxnAmount = ((Label)row.FindControl("lblTxnAmount")).Text;
+                        if (TxnDesc == "CA DIFF")
+                        {
+                            if (TxnAmount.Contains("-"))
+                            {
+                                Deb_Cre = "C";
+                            }
+                            else
+                            {
+                                Deb_Cre = "D";
+                            }
+                        }
                         string SfmsBNO = ((Label)row.FindControl("lblSfmsBatchNO")).Text;
                         string Status = ((Label)row.FindControl("lblStatus_CODE")).Text;
                         string Remarks = ((TextBox)row.FindControl("txtRemarks")).Text;
@@ -408,18 +433,20 @@ namespace StarRECON
                         {
                             if (string.IsNullOrEmpty(Debit_GL) || string.IsNullOrEmpty(Credit_GL))
                             {
+                                objTask.Write("CBS POSTRING MAKER POSTING INITIATED Please ensure Debit_GL and Credit_GL are provided for transactions 'SOD' or 'EOD'.");
                                 ShowMsg("Please ensure Debit_GL and Credit_GL are provided for transactions 'SOD' or 'EOD'.");
                                 return;
                             }
                             else
                             {
+                                objTask.Write("CBS POSTRING MAKER MNSB TRANSACTIONS SOD EOD ");
                                 ShowMsg(ObjCbsPosting.GridCBSPostingAuthorizeAdd_New(Product, TxnUniqueID, TxnDesc, TxnIdentifier, AccNO, TxnStatus, Acc_Iss, Deb_Cre, TxnDate, SettledDate, TxnAmount, SfmsBNO, Debit_GL, Credit_GL, "TO Be Authorize", "Insert", Status, Remarks, TxnDetailsType, "", CbsPostingUniqueID));
                                 lblMsg.Text = "";
                             }
                         }
                         else
                         {
-
+                            objTask.Write("CBS POSTRING MAKER MNSB TRANSACTIONS BIND GRID");
                             ShowMsg(ObjCbsPosting.GridCBSPostingAuthorizeAdd_New(Product, TxnUniqueID, TxnDesc, TxnIdentifier, AccNO, TxnStatus, Acc_Iss, Deb_Cre, TxnDate, SettledDate, TxnAmount, SfmsBNO, Debit_GL, Credit_GL, "TO Be Authorize", "Insert", Status, Remarks, TxnDetailsType, "", CbsPostingUniqueID));
                             lblMsg.Text = "";
 
@@ -431,6 +458,7 @@ namespace StarRECON
             }
             else if (TXN_TYPE == "NORMAL")
             {
+                objTask.Write("CBS POSTRING MAKER NORMAL TRANSACTIONS INITIATED");
                 foreach (GridViewRow row in GridSearch.Rows)
                 {
                     CheckBox chkSelect = (CheckBox)row.FindControl("chkRow1");
@@ -487,11 +515,13 @@ namespace StarRECON
 
                         if (string.IsNullOrEmpty(Debit_GL) || string.IsNullOrEmpty(Credit_GL) || string.IsNullOrEmpty(Remarks))
                         {
+                            objTask.Write("CBS POSTRING MAKER NORMAL TRANSACTIONS INITIATED Please ensure Debit_GL, Credit_GL and Remarks have values.");
                             ShowMsgg("Please ensure Debit_GL, Credit_GL and Remarks have values.^");
                             return;
                         }
                         else
                         {
+                            objTask.Write("CBS POSTRING MAKER NORMAL TRANSACTIONS BIND GRID");
                             ShowMsg(ObjCbsPosting.GridCBSPostingAuthorizeAdd_New(Product, TxnUniqueID, TxnDesc, TxnIdentifier, AccNO, TxnStatus, Acc_Iss, Deb_Cre, TxnDate, SettledDate, TxnAmount, SfmsBNO, Debit_GL, Credit_GL, "TO Be Authorize", "Insert", Status, Remarks, TxnDetailsType, "", CbsPostingUniqueID));
                             lblMsg.Text = "";
                         }
@@ -505,6 +535,7 @@ namespace StarRECON
 
         protected void btnDownload_Click(object sender, EventArgs e)
         {
+            objTask.Write("CBS POSTRING MAKER BUTTON DOWNLOAD CLICK INITIATED");
             DataTable dt = new DataTable();
             lblMessage.Text = "";
             try
@@ -595,6 +626,7 @@ namespace StarRECON
 
         private void ExportToExcel(DataTable dt, string fileName)
         {
+            objTask.Write("CBS POSTRING MAKER EXPORT TO EXCEL");
             using (XLWorkbook wb = new XLWorkbook())
             {
                 wb.Worksheets.Add(dt, "Sheet1");
@@ -619,6 +651,7 @@ namespace StarRECON
         }
         protected void btnUpload_Click(object sender, EventArgs e)
         {
+            objTask.Write("CBS POSTRING MAKER BUTTON UPLOAD CLICK INITIATED");
             if (fuExcelUpload.HasFile)
             {
                 string TXN_TYPE = ddlEntryType.Text;
@@ -747,6 +780,7 @@ namespace StarRECON
                         }
                     }
                     CheckGridRowsBasedOnDataTable(dtExcel);
+                    objTask.Write("CBS POSTRING MAKER BUTTON UPLOAD CLICK Grid updated successfully!");
                     lblMessage.Text = "Grid updated successfully!";
 
 
@@ -913,6 +947,7 @@ namespace StarRECON
                         }
                     }
                     CheckGridRowsBasedOnDataTable(dtExcel);
+                    objTask.Write("CBS POSTRING MAKER BUTTON UPLOAD CLICK MNSB TXNS Grid updated successfully!");
                     lblMessage.Text = "Grid updated successfully!";
 
 
@@ -995,13 +1030,17 @@ namespace StarRECON
         protected void BtnFileGenration_Click(object sender, EventArgs e)
         {
             List<string> txnUniqueIDList = new List<string>();
-            bool isSelected = false;
 
+            //GEFULIST obj = new GEFULIST();
+
+
+            //List<TransactionDetail> transactionDetails = new List<TransactionDetail>();
+            bool isSelected = false;
             foreach (GridViewRow row in GridSearch.Rows)
             {
-                CheckBox chkSelect = (CheckBox)row.FindControl("chkRow1");
+                CheckBox chkRow = (CheckBox)row.FindControl("chkRow1");
 
-                if (chkSelect != null && chkSelect.Checked)
+                if (chkRow != null && chkRow.Checked)
                 {
                     isSelected = true;
                     break;
@@ -1009,10 +1048,9 @@ namespace StarRECON
             }
             if (!isSelected)
             {
-                ShowMsgg("Please select at least one transaction to process^.");
-                return;
+                ShowMsg("Please select at least one transaction to process^.");
+                return; // Stop the execution here
             }
-
             if (ddlEntryType.SelectedItem.Text != "--Select--" && ddlEntryType.SelectedItem.Text != "")
             {
                 // Create a StringBuilder to store the GEFU file content
@@ -1136,7 +1174,7 @@ namespace StarRECON
                         // Body of the content
                         string TxnUniqueID = ((Label)row.FindControl("lblTxnUniqueID")).Text;
                         txnUniqueIDList.Add(TxnUniqueID);
-                        //ObjCbsPosting.InsertBatchNumberGefu(batchNumber, TxnUniqueID);
+                        //ObjCbsPosting.InsertBatchNumberGefu(batchNumber, TxnUniqueID, "GefuInitiated");
                         // Retrieve header fields and lengths from XML
                         bodyfields = XMLDom.SelectSingleNode("CONFIGURATION/BODYMSG/BODYMSG_MESSAGE_FIELD").InnerText.ToString();
                         string[] Bdy_fld_split = bodyfields.Split(',');
@@ -1170,6 +1208,17 @@ namespace StarRECON
                         B_input[7] = DateTime.Now.ToString("yyyyMMdd");
                         B_input[8] = "1";
                         B_input[9] = ((Label)row.FindControl("lblTxnAmount")).Text;
+                        //if (CA_DIFF_DESC == "CA DIFF")
+                        //{
+                        //    if (B_input[9].Contains("-"))
+                        //    {
+                        //        B_cod_drcr = "C";
+                        //    }
+                        //    else
+                        //    {
+                        //        B_cod_drcr = "D";
+                        //    }
+                        //}
                         B_input[10] = ((Label)row.FindControl("lblTxnAmount")).Text;
                         B_input[11] = "1";
 
@@ -1288,7 +1337,7 @@ namespace StarRECON
                             {
                                 if (CA_DIFF_DESC == "CA DIFF" || ddlEntryType.SelectedItem.Text == "MNSB")
                                 {
-                                    if (B_cod_drcr == "C")
+                                    if (B_input[6] == "C")
                                     {
                                         B_input[4] = "1460";
                                         item1 = Bdy_split[i] - B_input[4].Length;
@@ -1339,6 +1388,7 @@ namespace StarRECON
                                         item1 = Bdy_split[i] - B_input[9].Length;
                                         B_amt_txn_lcy = B_input[9] + new string(' ', item1);
                                         B_cod_drcr = "C";
+                                        //B_cod_txn = "1060";
                                     }
                                     else
                                     {
@@ -1348,6 +1398,7 @@ namespace StarRECON
                                         item1 = Bdy_split[i] - B_input[9].Length;
                                         B_amt_txn_lcy = B_input[9] + new string(' ', item1);
                                         B_cod_drcr = "D";
+                                        // B_cod_txn = "1460";
                                     }
                                 }
                                 else
@@ -1484,6 +1535,7 @@ namespace StarRECON
                                     if (DEBIT_GL != "")
                                     {
                                         B_cod_drcr = "D";
+                                        B_cod_txn = "1060 ";
                                         bodyLine = B_rec_type + B_typ_txn + B_EOS_DR_cod_acct_no + B_cod_cc_brn + B_cod_txn + B_dat_txn + B_cod_drcr + B_dat_value + B_txn_currency + B_amt_txn_lcy + B_amt_txn_tcy + B_conv_rate + B_reference_no + B_ref_doc_no + B_txt_txn_desc + B_benef_ic + B_benef_name + B_benef_add1 + B_benef_add2 + B_benef_add3 + B_benef_city + B_benef_state + B_benef_cntry + B_benef_zip + B_flg_option + B_cod_issuer + B_cod_pay_brn + B_flg_fdt + B_cod_mis_code;
 
                                         //Append the body line to the GEFU content
@@ -1495,6 +1547,7 @@ namespace StarRECON
                                     if (CREDIT_GL != "")
                                     {
                                         B_cod_drcr = "C";
+                                        B_cod_txn = "1040 ";
                                         bodyLine = B_rec_type + B_typ_txn + B_EOS_CR_cod_acct_no + B_cod_cc_brn + B_cod_txn + B_dat_txn + B_cod_drcr + B_dat_value + B_txn_currency + B_amt_txn_lcy + B_amt_txn_tcy + B_conv_rate + B_reference_no + B_ref_doc_no + B_txt_txn_desc + B_benef_ic + B_benef_name + B_benef_add1 + B_benef_add2 + B_benef_add3 + B_benef_city + B_benef_state + B_benef_cntry + B_benef_zip + B_flg_option + B_cod_issuer + B_cod_pay_brn + B_flg_fdt + B_cod_mis_code;
 
                                         //Append the body line to the GEFU content
@@ -1668,7 +1721,6 @@ namespace StarRECON
 
                 if (F_sumof_dr_amount == F_sumof_cr_amount)
                 {
-
                     foreach (var txnID in txnUniqueIDList)
                     {
                         string TransactionType = ddlEntryType.SelectedItem.Value;
@@ -1676,25 +1728,36 @@ namespace StarRECON
                         //ObjCbsPosting.InsertBatchNumberGefu(batchNumber, txnID, "");
                         ObjCbsPosting.UpdateApiResponse(txnID, "POSTED", "CBS GEFU POSTING SUCCESS", "", TransactionType, ProductType, batchNumber);
                     }
-
                     string fullFilePath = filePath + fileName;
                     System.IO.File.WriteAllText(fullFilePath, gefuContent.ToString());
-
-
-                    // Trigger file download in the browser
                     Response.Clear(); // Clear any previous content in the response
                     Response.ContentType = "application/octet-stream"; // This tells the browser to treat the file as a download
                     Response.AddHeader("Content-Disposition", "attachment; filename=" + fileName); // Set the filename for download
-                    Response.Write(gefuContent.ToString()); // Write the content of the file to the response
-                    Response.Flush(); // Ensures the response content is sent
+                    Response.Write(gefuContent.ToString());
+                    Response.Flush();
+                    Response.End();
+                    //// Complete the request (instead of Response.End())
+                    //HttpContext.Current.ApplicationInstance.CompleteRequest();
+
+                    //// Inject JavaScript to reload the page after file download
+                    //ClientScript.RegisterStartupScript(this.GetType(), "reloadPage", "setTimeout(function() { window.location.reload(); }, 2000);", true);
+                    ////Response.Flush(); // Ensures the response content is sent
                     //HttpContext.Current.Response.SuppressContent = true; // Prevent further content rendering
                     //System.Web.HttpContext.Current.ApplicationInstance.CompleteRequest();
-                    Response.End();
+                    //Session["ReloadGrid"] = true;
+                    //ClientScript.RegisterStartupScript(this.GetType(), "reloadPage", "window.location.href='" + Request.Url.AbsoluteUri + "?reloadGrid=true';", true);
 
-                    ShowMsg("Successfully generate the GEGU file ...!");
+                    ////ClientScript.RegisterStartupScript(this.GetType(), "reloadPage", "window.location.reload();", true);
+
+                    ////Response.End();
+
+                    ////ShowMsg("Successfully generate the GEGU file ...!");
                 }
                 else
                 {
+                    //string script = "rebindGrid('The Debit and Credit sum of amount is different. Please check before generating the GEFU file...!');";
+                    //ScriptManager.RegisterStartupScript(this, this.GetType(), "showAlert", script, true);
+                    //return;
                     ShowMsg("The Debit and Credit sum of amount is different. Please check before generate the GEFU file...!");
                 }
 
