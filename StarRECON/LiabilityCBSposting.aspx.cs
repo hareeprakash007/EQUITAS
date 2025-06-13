@@ -151,6 +151,7 @@ namespace StarRECON
         }
         protected void btnSearch_Click(object sender, EventArgs e)
         {
+            ObjCbsPosting.Write("CBS POSTRING CHECKER AUTHORIZE FILTER CLICK");
             btnDe_Authorize.Visible = true;
             DataTable dt = new DataTable();
             ObjCbsPosting.ToBeAuthorizedTxn(GridSearch, "F2", txtTxnDate.Text, txtAccNO.Text, ddlProductName.SelectedItem.Text, ddlIssAcq.SelectedItem.Value, ddlEntryType.SelectedItem.Value);
@@ -162,7 +163,7 @@ namespace StarRECON
         }
         protected void btnCbsPosting_Click(object sender, EventArgs e)
         {
-
+            ObjCbsPosting.Write("CBS POSTRING CHECKER AUTHORIZE CLICK INITIATED");
             bool isSelected = false;
 
             foreach (GridViewRow row in GridSearch.Rows)
@@ -177,10 +178,11 @@ namespace StarRECON
             }
             if (!isSelected)
             {
+                ObjCbsPosting.Write("CBS POSTRING CHECKER AUTHORIZE CLICK INITIATED Please select at least one transaction to process");
                 ShowMsg("Please select at least one transaction to process^.");
                 return;
             }
-            if (btnCbsPosting.Text == "CBS Posting")
+            if (btnCbsPosting.Text == "Authorize")
             {
                 string strMsg = "";
                 foreach (GridViewRow row in GridSearch.Rows)
@@ -203,17 +205,21 @@ namespace StarRECON
                         string Credit_GL = ((Label)row.FindControl("lblCreditGL")).Text;
                         //DateTime date1 = DateTime.ParseExact(txnDate1, "yyyyMMdd", CultureInfo.InvariantCulture);
                         //string txnDate = date.ToString("dd-MMM-yy", CultureInfo.InvariantCulture).ToUpper();
+                        ObjCbsPosting.Write("CBS POSTRING CHECKER AUTHORIZE CLICK INSERT DATA");
                         ShowMsg(ObjCbsPosting.GridCBSPostingAuthorizeAdd_New(product, txnUniqueID, TxnDesc, "", "", "", "", "", "", "", TxnAmount, "", "", "", "Authorized", "Update", "", "", "", "", "")); ;
 
                     }
                 }
+                ObjCbsPosting.Write("CBS POSTRING CHECKER AUTHORIZE CLICK INSERT OPERATION INITIATED");
                 ObjCbsPosting.ToBeAuthorizedTxn(GridSearch, "F2", txtTxnDate.Text, txtAccNO.Text, ddlProductName.SelectedItem.Text, ddlIssAcq.SelectedItem.Value, ddlEntryType.SelectedItem.Value);
+                ObjCbsPosting.Write("CBS POSTRING CHECKER AUTHORIZE CLICK INSERT OPERATION COMPLETED");
             }
 
 
         }
         protected void btnDe_Authorize_Click(object sender, EventArgs e)
         {
+            ObjCbsPosting.Write("CBS POSTRING CHECKER DE-AUTHORIZE CLICK INSERT OPERATION INITIATED");
             bool isSelected = false;
 
             foreach (GridViewRow row in GridSearch.Rows)
@@ -228,6 +234,7 @@ namespace StarRECON
             }
             if (!isSelected)
             {
+                ObjCbsPosting.Write("CBS POSTRING CHECKER DE-AUTHORIZE CLICK INSERT OPERATION INITIATED Please select at least one transaction to process");
                 ShowMsg("Please select at least one transaction to process^.");
                 return;
             }
@@ -254,14 +261,18 @@ namespace StarRECON
 
                     if (string.IsNullOrWhiteSpace(ChckrRemarks))
                     {
+                        ObjCbsPosting.Write("CBS POSTRING CHECKER DE-AUTHORIZE CLICK INSERT OPERATION INITIATED Checker Remarks are mandatory. To De_Authorize for the transaction ");
                         ShowMsg("Checker Remarks are mandatory. To De_Authorize for the transaction " + txnUniqueID);
                     }
                     else
                     {
+                        ObjCbsPosting.Write("CBS POSTRING CHECKER DE-AUTHORIZE CLICK ROLLBACK OPERATION INITIATED");
                         ShowMsg(ObjCbsPosting.GridCBSPostingAuthorizeAdd_New(product, txnUniqueID, TxnDesc, "", "", "", "", "", "", "", TxnAmount, "", "", "", "TO Be Authorize", "Delete", "", "", ddlEntryType.SelectedItem.Value, ChckrRemarks, ""));
+                        ObjCbsPosting.Write("CBS POSTRING CHECKER DE-AUTHORIZE CLICK ROLLBACK OPERATION COMPLETED");
                     }
                 }
             }
+            ObjCbsPosting.Write("CBS POSTRING CHECKER DE-AUTHORIZE CLICK COMPLETED REBIND GRID");
             ObjCbsPosting.ToBeAuthorizedTxn(GridSearch, "F2", txtTxnDate.Text, txtAccNO.Text, ddlProductName.SelectedItem.Text, ddlIssAcq.SelectedItem.Value, ddlEntryType.SelectedItem.Value);
 
         }
@@ -298,13 +309,16 @@ namespace StarRECON
 
         protected void btnSearch_Checker_Click(object sender, EventArgs e)
         {
+            ObjCbsPosting.Write("CBS POSTRING CHECKER POSTING CLICK INITIATED");
             if (ddlGefuCrtd.SelectedItem.Value == "")
             {
                 DataTable dt = new DataTable();
+                ObjCbsPosting.Write("CBS POSTRING CHECKER POSTING CLICK INITIATED BIND GRID");
                 dt = ObjCbsPosting.gridPopulateTxnStatus(GridViewFileGenn, "F2", ddlAcIs2.SelectedItem.Value, txtValudate2.Text, txtTxnDate2.Text, txtAcNo2.Text, "", ddlProname2.SelectedItem.Text, "", "", ddlEntryType2.SelectedItem.Value, "", "Authorized");
             }
             else
             {
+                ObjCbsPosting.Write("CBS POSTRING CHECKER POSTING CLICK INITIATED GRID BIND BASED ON GEFUID");
                 //ObjCbsPosting.gridPopulateGefuTxn(GridViewFileGenn, "F2", ddlAcIs2.SelectedItem.Value, txtValudate2.Text, txtTxnDate2.Text, txtAcNo2.Text, "", ddlProname2.SelectedItem.Text, "", "", ddlEntryType2.SelectedItem.Value, "", "Authorized");
                 ObjCbsPosting.PopulateGefuTxn(GridViewFileGenn, ddlGefuCrtd.SelectedItem.Value);
 
@@ -493,6 +507,17 @@ namespace StarRECON
                         B_input[7] = DateTime.Now.ToString("yyyyMMdd");
                         B_input[8] = "1";
                         B_input[9] = ((Label)row.FindControl("lblTxnAmount")).Text;
+                        //if (CA_DIFF_DESC == "CA DIFF")
+                        //{
+                        //    if (B_input[9].Contains("-"))
+                        //    {
+                        //        B_cod_drcr = "C";
+                        //    }
+                        //    else
+                        //    {
+                        //        B_cod_drcr = "D";
+                        //    }
+                        //}
                         B_input[10] = ((Label)row.FindControl("lblTxnAmount")).Text;
                         B_input[11] = "1";
 
@@ -611,7 +636,7 @@ namespace StarRECON
                             {
                                 if (CA_DIFF_DESC == "CA DIFF" || ddlEntryType2.SelectedItem.Text == "MNSB")
                                 {
-                                    if (B_cod_drcr == "C")
+                                    if (B_input[6] == "C")
                                     {
                                         B_input[4] = "1460";
                                         item1 = Bdy_split[i] - B_input[4].Length;
@@ -662,6 +687,7 @@ namespace StarRECON
                                         item1 = Bdy_split[i] - B_input[9].Length;
                                         B_amt_txn_lcy = B_input[9] + new string(' ', item1);
                                         B_cod_drcr = "C";
+                                        //B_cod_txn = "1060";
                                     }
                                     else
                                     {
@@ -671,6 +697,7 @@ namespace StarRECON
                                         item1 = Bdy_split[i] - B_input[9].Length;
                                         B_amt_txn_lcy = B_input[9] + new string(' ', item1);
                                         B_cod_drcr = "D";
+                                        // B_cod_txn = "1460";
                                     }
                                 }
                                 else
@@ -997,9 +1024,9 @@ namespace StarRECON
                         string ProductType = ddlProname2.SelectedItem.Value;
                         //ObjCbsPosting.InsertBatchNumberGefu(batchNumber, txnID, "");
                         ObjCbsPosting.UpdateApiResponse(txnID, "POSTED", "CBS GEFU POSTING SUCCESS", "", TransactionType, ProductType, batchNumber);
-                    }      
+                    }
                     string fullFilePath = filePath + fileName;
-                    System.IO.File.WriteAllText(fullFilePath, gefuContent.ToString());                    
+                    System.IO.File.WriteAllText(fullFilePath, gefuContent.ToString());
                     Response.Clear(); // Clear any previous content in the response
                     Response.ContentType = "application/octet-stream"; // This tells the browser to treat the file as a download
                     Response.AddHeader("Content-Disposition", "attachment; filename=" + fileName); // Set the filename for download
@@ -1030,7 +1057,7 @@ namespace StarRECON
                     //return;
                     ShowMsg("The Debit and Credit sum of amount is different. Please check before generate the GEFU file...!");
                 }
-               
+
             }
             else
             {
@@ -1393,7 +1420,7 @@ namespace StarRECON
 
         protected void btnApiCall_Click(object sender, EventArgs e)
         {
-
+            ObjCbsPosting.Write("CBS POSTRING CHECKER POSTING API CALL INITIATED");
             DataTable dt = new DataTable();
             string bearerToken = "";
             string ExpiryDate = "";
@@ -1406,9 +1433,10 @@ namespace StarRECON
             }
             DateTime expiryDate = Convert.ToDateTime(ExpiryDate);
 
-
+            ObjCbsPosting.Write("CBS POSTRING CHECKER POSTING API CALL VALIDATING TOKEN INITIATED");
             if (expiryDate < DateTime.Now)
             {
+                ObjCbsPosting.Write("CBS POSTRING CHECKER POSTING API CALL TOKEN EXPIRED SO TOKEN CALL INITIATED");
                 string tokenUrl = "https://10.107.10.207:9443/oauth2/token";
                 string postData = "grant_type=client_credentials";
                 string username = "VQfnljWC4flffWcO1_jfrapTssga";
@@ -1458,7 +1486,9 @@ namespace StarRECON
                         obj.Write("API RESPONSE: " + expIn, Session["LogFileName"].ToString());
                         obj.Write("API RESPONSE: " + ddlProname2.SelectedItem.Value, Session["LogFileName"].ToString());
                         obj.Write("API RESPONSE: " + Session["UserId"].ToString(), Session["LogFileName"].ToString());
+                        ObjCbsPosting.Write("CBS POSTRING CHECKER POSTING API CALL TOKEN VALUE UPDATE INITIATED");
                         string MESSAGE = ObjCbsPosting.StoreTokenValues(accessToken, scope, tokenType, expIn, ddlProname2.SelectedItem.Value, Session["UserId"].ToString());
+                        ObjCbsPosting.Write("CBS POSTRING CHECKER POSTING API CALL TOKEN VALUE UPDATE COMPLETED");
                         obj.Write("API RESPONSE: " + MESSAGE, Session["LogFileName"].ToString());
                     }
 
@@ -1488,6 +1518,7 @@ namespace StarRECON
             }
             else
             {
+                ObjCbsPosting.Write("CBS POSTRING CHECKER POSTING API CALL CBS POSTING INITIATED");
                 string msgHdrResult = string.Empty;
                 string msgBdyStatus = string.Empty;
                 string TransactionType = ddlEntryType2.SelectedItem.Value;
@@ -1602,12 +1633,12 @@ namespace StarRECON
                             webRequest.Method = "POST";
                             webRequest.ContentType = "application/json";
                             webRequest.PreAuthenticate = true;
-                            webRequest.Headers["Authorization"] = "Bearer " + bearerToken1;
+                            webRequest.Headers["Authorization"] = "Bearer " + bearerToken;
                             if (Session["LogFileName"] != null)
                             {
-                                string maskedToken = bearerToken1.Length > 4 ? bearerToken1.Substring(0, 4) + "****" : "****";
+                                string maskedToken = bearerToken.Length > 4 ? bearerToken.Substring(0, 4) + "****" : "****";
                                 obj.Write("AUTHORIZATION HEADER: Bearer " + maskedToken, Session["LogFileName"].ToString());
-                                obj.Write("AUTHORIZATION HEADER TOKEN: Bearer " + bearerToken1, Session["LogFileName"].ToString());
+                                obj.Write("AUTHORIZATION HEADER TOKEN: Bearer " + bearerToken, Session["LogFileName"].ToString());
                             }
 
                             webRequest.Timeout = 60000;

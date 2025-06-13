@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIGURATION>
+  <HEADER_MESSAGE>
+    <HEADER_MESSAGE_FIELD>rec_type,date_create</HEADER_MESSAGE_FIELD>
+    <VALIDLENGTH>1,8</VALIDLENGTH>
+  </HEADER_MESSAGE>
+
+  <BODYMSG>
+    <BODYMSG_MESSAGE_FIELD>rec_type,typ_txn,cod_acct_no,cod_cc_brn,cod_txn,dat_txn,cod_drcr,dat_value,txn_currency,amt_txn_lcy,amt_txn_tcy,conv_rate,reference_no,ref_doc_no,txt_txn_desc,benef_ic,benef_name,benef_add1,benef_add2,benef_add3,benef_city,benef_state,benef_cntry,benef_zip,flg_option,cod_issuer,cod_pay_brn,flg_fdt,cod_mis_code</BODYMSG_MESSAGE_FIELD>
+    <BDY_VALIDLENGTH>1,2,16,5,5,8,1,8,5,14,14,8,12,12,40,16,120,35,35,35,35,35,35,35,2,5,4,1,16</BDY_VALIDLENGTH>
+  </BODYMSG>
+
+  <FOOTER_MESSAGE>
+    <FOOTER_MESSAGE_FIELD>rec_type,no_of_dr,amt_dr,no_of_cr,amt_cr</FOOTER_MESSAGE_FIELD>
+    <FOOTER_VALIDLENGTH>1,9,15,9,15</FOOTER_VALIDLENGTH>
+  </FOOTER_MESSAGE>
+</CONFIGURATION>

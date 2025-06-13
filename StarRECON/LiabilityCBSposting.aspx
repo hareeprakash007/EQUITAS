@@ -535,7 +535,7 @@
                                             </tr>
                                             <tr class="add-gap">
                                                 <td class="button-container">
-                                                    <asp:Button ID="btnCbsPosting" runat="Server" Text="CBS Posting" CssClass="bluebtn135"
+                                                    <asp:Button ID="btnCbsPosting" runat="Server" Text="Authorize" CssClass="bluebtn135"
                                                         BackColor="Transparent" BorderStyle="None" OnClick="btnCbsPosting_Click" BorderColor="Transparent">
                                                     </asp:Button>
                                                     <asp:Button ID="btnDe_Authorize" runat="Server" Text="De Authorize" Visible="false"
@@ -878,8 +878,8 @@
                                                     <asp:Button ID="btnApiCall" runat="Server" Text="API POSTING" CssClass="bluebtn135"
                                                         BackColor="Transparent" OnClick="btnApiCall_Click" BorderStyle="None" BorderColor="Transparent" />
                                                     <asp:Button ID="btnAPITKN" runat="Server" Text="Token Call" CssClass="bluebtn135"
-                                                        BackColor="Transparent" OnClick="btnApiTokenCall_Click" BorderStyle="None" BorderColor="Transparent" />
-                                                    <asp:Button ID="btnAPIINT" runat="Server" Text="API POST" CssClass="bluebtn135" BackColor="Transparent"
+                                                        BackColor="Transparent" OnClick="btnApiTokenCall_Click" BorderStyle="None" Visible="false" BorderColor="Transparent" />
+                                                    <asp:Button ID="btnAPIINT" runat="Server" Text="API POST" CssClass="bluebtn135" Visible="false" BackColor="Transparent"
                                                         OnClick="btnApiIntCall_Click" BorderStyle="None" BorderColor="Transparent" />
                                                     <asp:UpdatePanel ID="UpdatePanel2" runat="server" UpdateMode="Always">
                                                         <ContentTemplate>

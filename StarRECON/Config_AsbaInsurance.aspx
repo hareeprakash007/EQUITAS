@@ -2,6 +2,7 @@
     CodeBehind="Config_AsbaInsurance.aspx.cs" Inherits="StarRECON.Config_AsbaInsurance" %>
 
 <asp:Content ID="Content1" ContentPlaceHolderID="ContentPlaceHolder1" runat="server">
+
     <script type="text/javascript">
         function pageLoad() {
             $(document).ready(function () {
@@ -37,7 +38,7 @@
                     var ChannelPartner = $("#<%= ddlchannelpartner.ClientID %>").val();
                     var productcode = $("#<%= ddlinproductcode.ClientID %>").val();
                     var productcat = $("#<%= ddlinproductcat.ClientID %>").val();
-                                
+
                     var productppt = $("#<%= ddlinppt.ClientID %>").val();
 
 
@@ -118,7 +119,7 @@
 
 
                         }
-                        
+
 
 
                         if ($("#<%= txtpercentage.ClientID %>").val().trim() == "") {
@@ -167,13 +168,8 @@
 
 
                         }
-                        if (productcode == "0") {
-
-                            Msg += Count + '. Select Product code .\n';
-                            Count++;
-
-
-                        }
+                      
+                        
                         if (productppt == "0") {
 
                             Msg += Count + '. Select Product PPT  .\n';
@@ -317,22 +313,100 @@
 			
     
     </script>
-  <script type="text/javascript">
-      function Numbers(event) {
-          var charCode = event.which ? event.which : event.keyCode;
-          // Allow numbers (48-57), dot (46), and backspace (8)
-          if (charCode > 31 && (charCode < 48 || charCode > 57) && charCode !== 46) {
-              event.preventDefault();
-          }
+    <script type="text/javascript">
+        function Numbers(event) {
+            var charCode = event.which ? event.which : event.keyCode;
+            // Allow numbers (48-57), dot (46), and backspace (8)
+            if (charCode > 31 && (charCode < 48 || charCode > 57) && charCode !== 46) {
+                event.preventDefault();
+            }
 
-          // Prevent more than one dot
-          var inputValue = event.target.value;
-          if (charCode === 46 && inputValue.includes('.')) {
-              event.preventDefault();
-          }
-      }
+            // Prevent more than one dot
+            var inputValue = event.target.value;
+            if (charCode === 46 && inputValue.includes('.')) {
+                event.preventDefault();
+            }
+        }
+    </script>
+    <script type="text/javascript" src="Scripts/jquery.searchabledropdown.js"></script>
+    <script type="text/javascript" language="javascript">
+
+        function filterFunction() {
+            $('#<%= ddlinproductname.ClientID %>').searchable();
+        }
+
+        function filterFunctionPPT() {
+            $('#<%= ddlinppt.ClientID %>').searchable();
+        }
+        
+    </script>
+    <script type="text/javascript" src="Scripts/jquery.searchabledropdown.js"></script>
+    <script type="text/javascript" language="javascript">
+
+
+
+        function filterFunctionPPT() {
+            $('#<%= ddlinppt.ClientID %>').searchable();
+        }
+        
+    </script>
+    <script type="text/javascript" language="javascript">
+function searchProductName() {
+    const searchTerm = document.getElementById("productSearch").value.trim().toUpperCase();
+    const grid = document.querySelector("table[id*='grdinsurance']");
+    const allRows = grid.querySelectorAll("tr");
+
+    // If search box is empty, show all rows
+    if (searchTerm === "") {
+        for (let i = 1; i < allRows.length; i++) {
+            allRows[i].style.display = "";
+        }
+        return;
+    }
+
+    // If searching, apply strict exact matching
+    for (let i = 1; i < allRows.length; i++) {
+        const row = allRows[i];
+        let found = false;
+        const cells = row.querySelectorAll("td");
+
+        for (let j = 0; j < cells.length; j++) {
+            const cellText = (cells[j].textContent || cells[j].innerText).trim().toUpperCase();
+
+            // Strict exact match (entire cell content must match)
+            if (cellText === searchTerm) {
+                found = true;
+                break;
+            }
+        }
+
+        row.style.display = found ? "" : "none";
+    }
+}
+    </script>
+     <script type="text/javascript" language="javascript">
+         document.getElementById("productSearch").addEventListener("input", function () {
+             this.value = this.value.trim();
+             searchProductName(); // Trigger search
+         });
 </script>
 
+<style type="text/css">
+
+    .mGrid th 
+    {
+        border-collapse: collapse; 
+        position: sticky;
+        top: -2px;
+        
+        z-index: 100;
+    }
+    .mGrid td, .mGrid th {
+        padding: 8px;
+        border: 1px solid #ddd;
+    }
+</style>
+   
     <asp:UpdatePanel ID="UpdatePanel1" runat="server" ChildrenAsTriggers="True">
         <ContentTemplate>
             <div style="left: 5px; overflow: auto; position: relative;" id="divMain">
@@ -399,7 +473,8 @@
                                                                                                             CssClass="lbl" ForeColor="Black"></asp:Label>
                                                                                                     </td>
                                                                                                     <td>
-                                                                                                        <asp:TextBox ID="txtPercent" runat="server" Width="166px" CssClass="txt" Height="14px" onkeypress="Numbers(event)"></asp:TextBox>
+                                                                                                        <asp:TextBox ID="txtPercent" runat="server" Width="166px" CssClass="txt" Height="14px"
+                                                                                                            onkeypress="Numbers(event)"></asp:TextBox>
                                                                                                     </td>
                                                                                                 </tr>
                                                                                             </tbody>
@@ -528,8 +603,8 @@
                                                                                                         <asp:Label ID="lblproductname" runat="server" Text="Product Name" CssClass="lbl"></asp:Label>
                                                                                                     </td>
                                                                                                     <td>
-                                                                                                        <asp:DropDownList ID="ddlinproductname" runat="server" OnSelectedIndexChanged="ddl_inproductname"
-                                                                                                            AutoPostBack="true" Style="width: 166px; font-size: 12px;" TabIndex="2">
+                                                                                                        <asp:DropDownList ID="ddlinproductname" runat="server" CssClass="ddl" OnSelectedIndexChanged="ddl_inproductname"
+                                                                                                            AutoPostBack="true" Style="width: 166px; font-size: 12px;" TabIndex="2" onclick="filterFunction()">
                                                                                                         </asp:DropDownList>
                                                                                                     </td>
                                                                                                 </tr>
@@ -568,8 +643,8 @@
                                                                                                         <asp:Label ID="lblproductppt" runat="server" Text="PPT" CssClass="lbl"></asp:Label>
                                                                                                     </td>
                                                                                                     <td>
-                                                                                                        <asp:DropDownList ID="ddlinppt" runat="server" OnSelectedIndexChanged="ddl_inppt"
-                                                                                                            AutoPostBack="true" Style="width: 166px; font-size: 12px;" TabIndex="2">
+                                                                                                        <asp:DropDownList ID="ddlinppt" runat="server" CssClass="ddl" OnSelectedIndexChanged="ddl_inppt"
+                                                                                                            AutoPostBack="true" Style="width: 166px; font-size: 12px;" TabIndex="2" onclick="filterFunctionPPT()">
                                                                                                         </asp:DropDownList>
                                                                                                     </td>
                                                                                                 </tr>
@@ -578,7 +653,8 @@
                                                                                                         <asp:Label ID="lblpercen" runat="server" Text="Percentage" CssClass="lbl"></asp:Label>
                                                                                                     </td>
                                                                                                     <td>
-                                                                                                        <asp:TextBox ID="txtpercentage" runat="server" Width="166px" CssClass="txt" Height="14px" onkeypress="Numbers(event)"></asp:TextBox>
+                                                                                                        <asp:TextBox ID="txtpercentage" runat="server" Width="166px" CssClass="txt" Height="14px"
+                                                                                                            onkeypress="Numbers(event)"></asp:TextBox>
                                                                                                     </td>
                                                                                                 </tr>
                                                                                             </tbody>
@@ -620,6 +696,14 @@
                                                                 </tr>
                                                             </table>
                                                         </td>
+                                                        <tr >
+                                                        
+                                                            <td align="center">
+                                                                <input type="text" id="productSearch" placeholder="Search Product Name..." autocomplete="off"
+                                                                    onkeyup="searchProductName()" />
+                                                            </td>
+                                                            
+                                                        </tr>
                                                     </tr>
                                                     <tr>
                                                         <td>
@@ -638,8 +722,8 @@
                                                                         <asp:BoundField DataField="PRODUCT_CATEGOERY" SortExpression="PRODUCT_CATEGOERY"
                                                                             HeaderText="PRODUCT_CATEGOERY"></asp:BoundField>
                                                                         <asp:BoundField DataField="PPT" SortExpression="PPT" HeaderText="PPT"></asp:BoundField>
-                                                                       <%-- <asp:BoundField DataField="PRODUCT_SUBCATEGOERY" SortExpression="PRODUCT_SUBCATEGOERY"
-                                                                            HeaderText="PRODUCT_SUBCATEGOERY"></asp:BoundField>--%>
+                                                                        <asp:BoundField DataField="PRODUCT_SUBCATEGOERY" SortExpression="PRODUCT_SUBCATEGOERY"
+                                                                            HeaderText="PRODUCT_SUBCATEGOERY"></asp:BoundField>
                                                                         <asp:BoundField DataField="PERCENTAGE" SortExpression="PERCENTAGE" HeaderText="PERCENTAGE">
                                                                         </asp:BoundField>
                                                                         <asp:CommandField ShowSelectButton="True" HeaderText="SELECT FOR EDIT/DELETE">

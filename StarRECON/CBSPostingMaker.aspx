@@ -103,22 +103,20 @@
             $("#<%= txtTxnDate.ClientID %>").keypress(function (event) { event.preventDefault(); });
         }
     </script>
+    <script type="text/javascript" language="javascript">
+        function rebindGrid() {
+            // Redirect to the file download handler
+            window.location.href = 'LiabilityCBSposting.aspx';
 
-     <script type="text/javascript" language="javascript">
-         function rebindGrid() {
-             // Redirect to the file download handler
-             window.location.href = 'LiabilityCBSposting.aspx';
+            // Reload the page after download (adjust timing if needed)
+            setTimeout(function () {
+                window.location.reload();
+            }, 2000);
 
-             // Reload the page after download (adjust timing if needed)
-             setTimeout(function () {
-                 window.location.reload();
-             }, 2000);
-
-             // Prevent postback since this is handled by JavaScript
-             return false;
-         }
+            // Prevent postback since this is handled by JavaScript
+            return false;
+        }
     </script>
-
     <script type="text/javascript" language="javascript">
 
         function SelectAll1(headerCheckbox) {
@@ -165,6 +163,7 @@
             }
         }
     </script>
+    
     <%--<script type="text/javascript" language="javascript">
         function SelectAll1(headerCheckbox) {
             var gridView = document.getElementById('<%= GridSearch.ClientID %>');
@@ -466,7 +465,12 @@
                                 <asp:Label ID="Lblsearch" CssClass="search" Font-Bold="true" Font-Size="Medium" ForeColor="Brown"
                                     Text="Search" runat="server"></asp:Label>
                                 <asp:TextBox ID="txtSearch" runat="server" AutoPostBack="false" onkeyup="filterGrid()"
-                                    placeholder="Search Transactions"></asp:TextBox><br />
+                                    placeholder="Search Transactions"></asp:TextBox>
+                                <%--<asp:Label ID="lblBtchSrch" CssClass="search" Font-Bold="true" Font-Size="Medium"
+                                    ForeColor="Brown" Text="Search Batch" runat="server"></asp:Label>
+                                <asp:TextBox ID="txtSearchBatchNo" runat="server" AutoPostBack="false" onkeyup="filterGridBatch()"
+                                    placeholder="Search Batch Number"></asp:TextBox>--%><br />
+                                <br />
                             </div>
                         </td>
                     </tr>
@@ -617,19 +621,6 @@
                         <td class="button-container">
                             <asp:Button ID="btnCbsPosting" runat="Server" Text="CBS Initiate" CssClass="bluebtn135"
                                 OnClick="btnCbsPosting_Click" BackColor="Transparent" BorderStyle="None" BorderColor="Transparent" />
-                            <asp:UpdatePanel ID="UpdatePanel3" runat="server" UpdateMode="Always">
-                                <ContentTemplate>
-                                    <asp:FileUpload ID="fuExcelUpload" runat="server" Style="width: 180px; height: 25px;
-                                        font-size: 12px; padding: 2px;" />
-                                    <asp:Button ID="btnUpload" runat="server" Text="Upload & Update Status" CssClass="bluebtn135"
-                                        BackColor="Transparent" OnClick="btnUpload_Click" OnClientClick="return validateFileUpload();"
-                                        BorderStyle="None" BorderColor="Transparent" />
-                                    <asp:Label ID="lblMessage" runat="server" ForeColor="Red"></asp:Label>
-                                </ContentTemplate>
-                                <Triggers>
-                                    <asp:PostBackTrigger ControlID="btnUpload" />
-                                </Triggers>
-                            </asp:UpdatePanel>
                             <asp:UpdatePanel ID="UpdatePanel2" runat="server" UpdateMode="Always">
                                 <ContentTemplate>
                                     <asp:Button ID="btnDwonload" runat="Server" Text="Download" CssClass="bluebtn135"
@@ -638,6 +629,19 @@
                                 </ContentTemplate>
                                 <Triggers>
                                     <asp:PostBackTrigger ControlID="btnDwonload" />
+                                </Triggers>
+                            </asp:UpdatePanel>
+                            <asp:UpdatePanel ID="UpdatePanel3" runat="server" UpdateMode="Always">
+                                <ContentTemplate>
+                                    <asp:Button ID="btnUpload" runat="server" Text="Upload & Update Status" CssClass="bluebtn135"
+                                        BackColor="Transparent" OnClick="btnUpload_Click" OnClientClick="return validateFileUpload();"
+                                        BorderStyle="None" BorderColor="Transparent" />
+                                    <asp:FileUpload ID="fuExcelUpload" runat="server" Style="width: 180px; height: 25px;
+                                        font-size: 12px; padding: 2px;" />
+                                    <asp:Label ID="lblMessage" runat="server" ForeColor="Red"></asp:Label>
+                                </ContentTemplate>
+                                <Triggers>
+                                    <asp:PostBackTrigger ControlID="btnUpload" />
                                 </Triggers>
                             </asp:UpdatePanel>
                             <%--OnClientClick="rebindGrid();" --%>
