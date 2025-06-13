@@ -2866,7 +2866,8 @@ namespace StarRecon
                     List<string> rjFiles = new List<string>();
                     string[] extensions = { "C_MATM_RPRT_AS_ON_", "ACQRPESF", "AEPS_CARD_PIN_DAILY_REPORT_", "EQT_MATM_TXN_REPORT_" };
                     list = Directory.GetFiles(extractionpath)
-                                    .Where(file => extensions.Any(ext => Path.GetFileNameWithoutExtension(file).EndsWith(ext)))
+                                    .Where(file => extensions.Any(ext => Path.GetFileNameWithoutExtension(file).Contains(ext)))
+                                    .Select(file => Path.GetFileName(file))
                                        .ToList();
 
                     DataTable dt = new DataTable();
@@ -2899,7 +2900,7 @@ namespace StarRecon
                     }
                     _items.Except(list).ToList();
 
-                    _items = _items.Where(f => !f.StartsWith("GL007_Report")).ToList();
+                    _items = _items.Where(f => !f.StartsWith("GL007_Report") && !f.Contains("NTSL")).ToList();
  
                     lstFiles = DoFileNameAndFileConversionAPI(_items);
 
