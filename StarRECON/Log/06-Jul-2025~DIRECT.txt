@@ -1,0 +1,1529 @@
+15:24:06 06 July 2025 : Default Page:- Check Password Expiry... 
+15:24:06 06 July 2025 : Default Page:- UpdateLoginDetails() Start... 
+15:24:06 06 July 2025 : Default Page:- UpdateLoginDetails() Completed... 
+15:24:06 06 July 2025 : Default PagePage Redirect to Recon page... 
+15:24:06 06 July 2025 : Default Page:- UpdateBrowserTab() Start... 
+15:24:06 06 July 2025 : Default Page:- UpdateBrowserTab() Completed... 
+15:24:07 06 July 2025 : Getting URL : /Recon.aspx 
+15:24:07 06 July 2025 : MyReferrer: http://localhost:56380/Default.aspx 
+15:24:07 06 July 2025 : Requested Menu Id : 5 
+15:24:07 06 July 2025 : Requested Menu Name : Manage Profile 
+15:24:07 06 July 2025 : GenerateMenu Ended Successfully 
+15:24:07 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+15:24:12 06 July 2025 : Page Load Extraction & Upload Page 
+15:24:12 06 July 2025 : Page Load Extraction & Upload Page Completed 
+15:24:12 06 July 2025 : Getting URL : /ExtractANDUpload.aspx 
+15:24:12 06 July 2025 : MyReferrer: http://localhost:56380/Recon.aspx 
+15:24:12 06 July 2025 : Requested Menu Id : 7 
+15:24:12 06 July 2025 : Requested Menu Name : Extraction and Upload 
+15:24:12 06 July 2025 : GenerateMenu Ended Successfully 
+15:24:12 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+15:24:26 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+15:24:26 06 July 2025 : btnBrowseClick_Click for Getting files 
+15:24:26 06 July 2025 : Files Name & Path : D:\Equitassource\StarRecon\Files\ExcelUpload\direct\1C_WORLDLINE_25-06-2025.XLSX 
+15:24:26 06 July 2025 : Files Name & Path : D:\Equitassource\StarRecon\Files\Extraction\Files\direct\1C_WORLDLINE_25-06-2025.XLSX 
+15:24:26 06 July 2025 : Files Name & Path : D:\Equitassource\StarRecon\Files\ExcelUpload\direct\2C_WORLDLINE_25-06-2025.XLSX 
+15:24:26 06 July 2025 : Files Name & Path : D:\Equitassource\StarRecon\Files\Extraction\Files\direct\2C_WORLDLINE_25-06-2025.XLSX 
+15:24:26 06 July 2025 : Files Name & Path : D:\Equitassource\StarRecon\Files\ExcelUpload\direct\3C_WORLDLINE_25-06-2025.XLSX 
+15:24:26 06 July 2025 : Files Name & Path : D:\Equitassource\StarRecon\Files\Extraction\Files\direct\3C_WORLDLINE_25-06-2025.XLSX 
+15:24:26 06 July 2025 : Browse File->FileValidation->Identifier in FileName->Start 
+15:24:26 06 July 2025 : Files Name & Path : D:\Equitassource\StarRecon\Files\Extraction\Files\direct\ENCOLLECT_DAILY_REPORT_RETAIL_25-06-2025.CSV 
+15:24:26 06 July 2025 : Browse File->FileValidation->Identifier in FileName->Start 
+15:24:26 06 July 2025 : Files Name & Path : D:\Equitassource\StarRecon\Files\Extraction\Files\direct\ENCOLLECT_DAILY_REPORT_VF_25-06-2025.CSV 
+15:24:26 06 July 2025 : Browse File->FileValidation->Identifier in FileName->Start 
+15:24:26 06 July 2025 : Files Name & Path : D:\Equitassource\StarRecon\Files\Extraction\Files\direct\ESFB_BANK_STATEMENT_25-JUN-2025.CSV 
+15:24:26 06 July 2025 : Browse File->FileValidation->Identifier in FileName->Start 
+15:24:26 06 July 2025 : Files Name & Path : D:\Equitassource\StarRecon\Files\Extraction\Files\direct\GL_DUMP_NEW_RPRT_25-JUN-2025.CSV 
+15:24:27 06 July 2025 : Browse File->FileValidation->Identifier in FileName->Start 
+15:24:27 06 July 2025 : Files Name & Path : D:\Equitassource\StarRecon\Files\Extraction\Files\direct\NEFT_DAILY_REPORT_25-06-2025.CSV 
+15:24:27 06 July 2025 : btnBrowseClick_Click Files saved Successfully 
+15:24:32 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+15:24:32 06 July 2025 : btnExtract_Click button clicked Extraction Process Started 
+15:24:32 06 July 2025 : Files Name & Path : 1C_WORLDLINE_25-06-2025.XLSX 
+15:24:33 06 July 2025 : Files Name & Path : 2C_WORLDLINE_25-06-2025.XLSX 
+15:24:34 06 July 2025 : Files Name & Path : 3C_WORLDLINE_25-06-2025.XLSX 
+15:24:34 06 July 2025 : Extraction->BL->Button Click Start 
+15:24:34 06 July 2025 : Extraction->BL->FileValidation->Start 
+15:24:34 06 July 2025 : Extraction->FileValidation->Query->Select A.FIN_ID, A.IP_CHECK_CYCLE,A.IP_CYCLE_STARTPOS,A.IP_CYCLE_END, ENTITY_ID,SOURCE_ID,DT_FILENAME_IN,DT_INPUT_FORMAT,DT_OUTPUT_FORMAT,DT_STARTPOS,DT_FLDPLACE,DT_DELIMETER,DT_REC_DESC,DT_IDENTIFIER,DT_CONTAIN_LINE,DT_READLINES_LIMIT,IP_FILENAME_IN,IP_FILE_IDENTIFIER,IP_STARTPOS,IP_LEN,IP_FLDPLACE,IP_DELIMETER,IP_REC_DESC,IP_CONTAIN_LINE,IP_READLINES_LIMIT,UPPER(REPLACE(IP_EXTENSION,'.','')) AS IP_EXTENSION,IP_CHECK_DB,IP_DB_NAME,IP_DB_FLD,UPPER(OP_FILE_IDENTIFIER) AS OP_FILE_IDENTIFIER,OP_STARTPOS,UPPER(REPLACE(OP_EXTENSION,'.','')) AS OP_EXTENSION,(Select TXN_VIEWER_FLAG from recon_entity where entity_id=a.entity_id and FIN_ID IN (SELECT FIN_ID FROM RECON_FINANCIAL WHERE FIN_ID='F2' OR PFIN_ID='F2')) as TXN_VIEWER_FLAG from RECON_ENTITY_FILE_CONFIG A WHERE A.FIN_ID IN (SELECT FIN_ID FROM RECON_FINANCIAL WHERE FIN_ID='F2' OR PFIN_ID='F2') GROUP BY A.FIN_ID,A.IP_CHECK_CYCLE,A.IP_CYCLE_STARTPOS,A.IP_CYCLE_END, ENTITY_ID,SOURCE_ID,DT_FILENAME_IN,DT_INPUT_FORMAT,DT_OUTPUT_FORMAT,DT_STARTPOS,DT_FLDPLACE,DT_DELIMETER,DT_REC_DESC,DT_IDENTIFIER,DT_CONTAIN_LINE,DT_READLINES_LIMIT,IP_FILENAME_IN,IP_FILE_IDENTIFIER,IP_STARTPOS,IP_LEN,IP_FLDPLACE,IP_DELIMETER,IP_REC_DESC,IP_CONTAIN_LINE,IP_READLINES_LIMIT, IP_EXTENSION,IP_CHECK_DB,IP_DB_NAME,IP_DB_FLD,OP_FILE_IDENTIFIER,OP_STARTPOS,OP_EXTENSION,entity_id 
+15:24:34 06 July 2025 : Extraction->FileValidation->Identifier in FileName->Start 
+15:24:51 06 July 2025 : Extraction->FileValidation->Identifier in FileContent->Start 
+15:24:54 06 July 2025 : Extraction: Button Click End 
+15:25:09 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+15:25:09 06 July 2025 : rblExtractUpload_SelectedIndexChanged button clicked :  
+15:25:12 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+15:25:12 06 July 2025 : btnUpload_Click button clicked Upload Process Started 
+15:25:37 06 July 2025 : Upload Process Completed 
+15:25:46 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+15:25:46 06 July 2025 : rblExtractUpload_SelectedIndexChanged button clicked :  
+15:25:48 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+15:25:48 06 July 2025 : rblExtractUpload_SelectedIndexChanged button clicked :  
+15:28:54 06 July 2025 : Default Page:- Check Password Expiry... 
+15:28:54 06 July 2025 : Default Page:- UpdateLoginDetails() Start... 
+15:28:54 06 July 2025 : Default Page:- UpdateLoginDetails() Completed... 
+15:28:54 06 July 2025 : Default PagePage Redirect to Recon page... 
+15:28:54 06 July 2025 : Default Page:- UpdateBrowserTab() Start... 
+15:28:54 06 July 2025 : Default Page:- UpdateBrowserTab() Completed... 
+15:29:05 06 July 2025 : Getting URL : /Recon.aspx 
+15:29:05 06 July 2025 : MyReferrer: http://localhost:50912/ 
+15:29:05 06 July 2025 : Requested Menu Id : 5 
+15:29:05 06 July 2025 : Requested Menu Name : Manage Profile 
+15:29:05 06 July 2025 : GenerateMenu Ended Successfully 
+15:29:05 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+15:29:29 06 July 2025 : Page Load Extraction & Upload Page 
+15:29:29 06 July 2025 : Page Load Extraction & Upload Page Completed 
+15:29:29 06 July 2025 : Getting URL : /ExtractANDUpload.aspx 
+15:29:29 06 July 2025 : MyReferrer: http://localhost:50912/Recon.aspx 
+15:29:29 06 July 2025 : Requested Menu Id : 7 
+15:29:29 06 July 2025 : Requested Menu Name : Extraction and Upload 
+15:29:29 06 July 2025 : GenerateMenu Ended Successfully 
+15:29:29 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+15:29:38 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+15:29:38 06 July 2025 : btnBrowseClick_Click for Getting files 
+15:29:38 06 July 2025 : Files Name & Path : C:\Equitassource\Equitassource\StarRecon\Files\ExcelUpload\direct\1C_WORLDLINE_25-06-2025.XLSX 
+15:29:38 06 July 2025 : Files Name & Path : C:\Equitassource\Equitassource\StarRecon\Files\Extraction\Files\direct\1C_WORLDLINE_25-06-2025.XLSX 
+15:29:38 06 July 2025 : Files Name & Path : C:\Equitassource\Equitassource\StarRecon\Files\ExcelUpload\direct\2C_WORLDLINE_25-06-2025.XLSX 
+15:29:38 06 July 2025 : Files Name & Path : C:\Equitassource\Equitassource\StarRecon\Files\Extraction\Files\direct\2C_WORLDLINE_25-06-2025.XLSX 
+15:29:38 06 July 2025 : Files Name & Path : C:\Equitassource\Equitassource\StarRecon\Files\ExcelUpload\direct\3C_WORLDLINE_25-06-2025.XLSX 
+15:29:38 06 July 2025 : Files Name & Path : C:\Equitassource\Equitassource\StarRecon\Files\Extraction\Files\direct\3C_WORLDLINE_25-06-2025.XLSX 
+15:29:38 06 July 2025 : Browse File->FileValidation->Identifier in FileName->Start 
+15:29:38 06 July 2025 : Files Name & Path : C:\Equitassource\Equitassource\StarRecon\Files\Extraction\Files\direct\ESFB_BANK_STATEMENT_25-JUN-2025.CSV 
+15:29:38 06 July 2025 : btnBrowseClick_Click Files saved Successfully 
+15:29:43 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+15:29:43 06 July 2025 : btnExtract_Click button clicked Extraction Process Started 
+15:29:43 06 July 2025 : Files Name & Path : 1C_WORLDLINE_25-06-2025.XLSX 
+15:29:44 06 July 2025 : Files Name & Path : 2C_WORLDLINE_25-06-2025.XLSX 
+15:29:44 06 July 2025 : Files Name & Path : 3C_WORLDLINE_25-06-2025.XLSX 
+15:29:44 06 July 2025 : Extraction->BL->Button Click Start 
+15:29:44 06 July 2025 : Extraction->BL->FileValidation->Start 
+15:29:44 06 July 2025 : Extraction->FileValidation->Query->Select A.FIN_ID, A.IP_CHECK_CYCLE,A.IP_CYCLE_STARTPOS,A.IP_CYCLE_END, ENTITY_ID,SOURCE_ID,DT_FILENAME_IN,DT_INPUT_FORMAT,DT_OUTPUT_FORMAT,DT_STARTPOS,DT_FLDPLACE,DT_DELIMETER,DT_REC_DESC,DT_IDENTIFIER,DT_CONTAIN_LINE,DT_READLINES_LIMIT,IP_FILENAME_IN,IP_FILE_IDENTIFIER,IP_STARTPOS,IP_LEN,IP_FLDPLACE,IP_DELIMETER,IP_REC_DESC,IP_CONTAIN_LINE,IP_READLINES_LIMIT,UPPER(REPLACE(IP_EXTENSION,'.','')) AS IP_EXTENSION,IP_CHECK_DB,IP_DB_NAME,IP_DB_FLD,UPPER(OP_FILE_IDENTIFIER) AS OP_FILE_IDENTIFIER,OP_STARTPOS,UPPER(REPLACE(OP_EXTENSION,'.','')) AS OP_EXTENSION,(Select TXN_VIEWER_FLAG from recon_entity where entity_id=a.entity_id and FIN_ID IN (SELECT FIN_ID FROM RECON_FINANCIAL WHERE FIN_ID='F2' OR PFIN_ID='F2')) as TXN_VIEWER_FLAG from RECON_ENTITY_FILE_CONFIG A WHERE A.FIN_ID IN (SELECT FIN_ID FROM RECON_FINANCIAL WHERE FIN_ID='F2' OR PFIN_ID='F2') GROUP BY A.FIN_ID,A.IP_CHECK_CYCLE,A.IP_CYCLE_STARTPOS,A.IP_CYCLE_END, ENTITY_ID,SOURCE_ID,DT_FILENAME_IN,DT_INPUT_FORMAT,DT_OUTPUT_FORMAT,DT_STARTPOS,DT_FLDPLACE,DT_DELIMETER,DT_REC_DESC,DT_IDENTIFIER,DT_CONTAIN_LINE,DT_READLINES_LIMIT,IP_FILENAME_IN,IP_FILE_IDENTIFIER,IP_STARTPOS,IP_LEN,IP_FLDPLACE,IP_DELIMETER,IP_REC_DESC,IP_CONTAIN_LINE,IP_READLINES_LIMIT, IP_EXTENSION,IP_CHECK_DB,IP_DB_NAME,IP_DB_FLD,OP_FILE_IDENTIFIER,OP_STARTPOS,OP_EXTENSION,entity_id 
+15:29:44 06 July 2025 : Extraction->FileValidation->Identifier in FileName->Start 
+15:29:53 06 July 2025 : Extraction->FileValidation->Identifier in FileContent->Start 
+15:29:54 06 July 2025 : Extraction: Button Click End 
+15:43:14 06 July 2025 : Default Page:- Check Password Expiry... 
+15:43:14 06 July 2025 : Default Page:- UpdateLoginDetails() Start... 
+15:43:14 06 July 2025 : Default Page:- UpdateLoginDetails() Completed... 
+15:43:14 06 July 2025 : Default PagePage Redirect to Recon page... 
+15:43:14 06 July 2025 : Default Page:- UpdateBrowserTab() Start... 
+15:43:14 06 July 2025 : Default Page:- UpdateBrowserTab() Completed... 
+15:43:14 06 July 2025 : Getting URL : /Recon.aspx 
+15:43:14 06 July 2025 : MyReferrer: http://localhost:50912/Default.aspx 
+15:43:14 06 July 2025 : Requested Menu Id : 5 
+15:43:14 06 July 2025 : Requested Menu Name : Manage Profile 
+15:43:14 06 July 2025 : GenerateMenu Ended Successfully 
+15:43:14 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+15:43:43 06 July 2025 : Getting URL : /BRManualEntryTXN.aspx 
+15:43:43 06 July 2025 : MyReferrer: http://localhost:50912/Recon.aspx 
+15:43:43 06 July 2025 : Requested Menu Id : 344 
+15:43:43 06 July 2025 : Requested Menu Name : BR Manual Entry 
+15:43:43 06 July 2025 : GenerateMenu Ended Successfully 
+15:43:43 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+15:43:55 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+15:43:58 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+15:43:58 06 July 2025 : Manual EntryCalling BindEntityMergedNetwork():Query[SELECT DISTINCT FULL_FNAME as FULL_FNAME FROM RECON_RADIANT_TEMP_F2 WHERE FILE_IDENTIFIER='WORLDLI' and (status is null or status='Rejected') ORDER BY FULL_FNAME] 
+15:43:58 06 July 2025 : Manual Entry:- WORLDLINE() Query=SELECT DISTINCT FULL_FNAME as FULL_FNAME FROM RECON_RADIANT_TEMP_F2 WHERE FILE_IDENTIFIER='WORLDLI' and (status is null or status='Rejected') ORDER BY FULL_FNAME 
+15:43:58 06 July 2025 : Manual Entry:- WORLDLINE() in Datatable Completed... 
+15:44:07 06 July 2025 : Page Load Extraction & Upload Page 
+15:44:07 06 July 2025 : Page Load Extraction & Upload Page Completed 
+15:44:07 06 July 2025 : Getting URL : /ExtractANDUpload.aspx 
+15:44:07 06 July 2025 : MyReferrer: http://localhost:50912/BRManualEntryTXN.aspx 
+15:44:07 06 July 2025 : Requested Menu Id : 7 
+15:44:07 06 July 2025 : Requested Menu Name : Extraction and Upload 
+15:44:07 06 July 2025 : GenerateMenu Ended Successfully 
+15:44:07 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+15:44:12 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+15:44:12 06 July 2025 : rblExtractUpload_SelectedIndexChanged button clicked :  
+15:44:19 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+15:44:19 06 July 2025 : btnUpload_Click button clicked Upload Process Started 
+15:44:26 06 July 2025 : Upload Process Completed 
+15:47:42 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+15:47:42 06 July 2025 : rblExtractUpload_SelectedIndexChanged button clicked :  
+15:47:43 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+15:47:43 06 July 2025 : rblExtractUpload_SelectedIndexChanged button clicked :  
+15:47:44 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+15:47:44 06 July 2025 : gvFiles_RowCommand start to View files for Extraction & Upload 
+15:47:44 06 July 2025 : Button Delete Click event. File Name : 1C_RADIANT_VF_25-JUN-25.TXT 
+15:47:44 06 July 2025 : Button Delete Click event. File Name : C:\Equitassource\Equitassource\StarRecon\Files\Upload\Files\\direct\1C_RADIANT_VF_25-JUN-25.TXT 
+15:47:44 06 July 2025 : Button Delete Click event. File Name : 1C_RADIANT_VF_25-JUN-25.TXThas been Deleted Successfully...! 
+15:47:45 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+15:47:45 06 July 2025 : gvFiles_RowCommand start to View files for Extraction & Upload 
+15:47:45 06 July 2025 : Button Delete Click event. File Name : 1C_RADIANT_SME_25-JUN-25.TXT 
+15:47:45 06 July 2025 : Button Delete Click event. File Name : C:\Equitassource\Equitassource\StarRecon\Files\Upload\Files\\direct\1C_RADIANT_SME_25-JUN-25.TXT 
+15:47:45 06 July 2025 : Button Delete Click event. File Name : 1C_RADIANT_SME_25-JUN-25.TXThas been Deleted Successfully...! 
+15:47:46 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+15:47:46 06 July 2025 : rblExtractUpload_SelectedIndexChanged button clicked :  
+15:47:56 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+15:47:56 06 July 2025 : btnBrowseClick_Click for Getting files 
+15:47:56 06 July 2025 : Files Name & Path : C:\Equitassource\Equitassource\StarRecon\Files\ExcelUpload\direct\1C_WORLDLINE_25-06-2025.XLSX 
+15:47:56 06 July 2025 : Files Name & Path : C:\Equitassource\Equitassource\StarRecon\Files\Extraction\Files\direct\1C_WORLDLINE_25-06-2025.XLSX 
+15:47:56 06 July 2025 : Browse File->FileValidation->Identifier in FileName->Start 
+15:47:56 06 July 2025 : Files Name & Path : C:\Equitassource\Equitassource\StarRecon\Files\Extraction\Files\direct\ESFB_BANK_STATEMENT_25-JUN-2025.CSV 
+15:47:56 06 July 2025 : btnBrowseClick_Click Files saved Successfully 
+15:48:01 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+15:48:01 06 July 2025 : btnExtract_Click button clicked Extraction Process Started 
+15:48:01 06 July 2025 : Files Name & Path : 1C_WORLDLINE_25-06-2025.XLSX 
+15:48:02 06 July 2025 : Extraction->BL->Button Click Start 
+15:48:02 06 July 2025 : Extraction->BL->FileValidation->Start 
+15:48:02 06 July 2025 : Extraction->FileValidation->Query->Select A.FIN_ID, A.IP_CHECK_CYCLE,A.IP_CYCLE_STARTPOS,A.IP_CYCLE_END, ENTITY_ID,SOURCE_ID,DT_FILENAME_IN,DT_INPUT_FORMAT,DT_OUTPUT_FORMAT,DT_STARTPOS,DT_FLDPLACE,DT_DELIMETER,DT_REC_DESC,DT_IDENTIFIER,DT_CONTAIN_LINE,DT_READLINES_LIMIT,IP_FILENAME_IN,IP_FILE_IDENTIFIER,IP_STARTPOS,IP_LEN,IP_FLDPLACE,IP_DELIMETER,IP_REC_DESC,IP_CONTAIN_LINE,IP_READLINES_LIMIT,UPPER(REPLACE(IP_EXTENSION,'.','')) AS IP_EXTENSION,IP_CHECK_DB,IP_DB_NAME,IP_DB_FLD,UPPER(OP_FILE_IDENTIFIER) AS OP_FILE_IDENTIFIER,OP_STARTPOS,UPPER(REPLACE(OP_EXTENSION,'.','')) AS OP_EXTENSION,(Select TXN_VIEWER_FLAG from recon_entity where entity_id=a.entity_id and FIN_ID IN (SELECT FIN_ID FROM RECON_FINANCIAL WHERE FIN_ID='F2' OR PFIN_ID='F2')) as TXN_VIEWER_FLAG from RECON_ENTITY_FILE_CONFIG A WHERE A.FIN_ID IN (SELECT FIN_ID FROM RECON_FINANCIAL WHERE FIN_ID='F2' OR PFIN_ID='F2') GROUP BY A.FIN_ID,A.IP_CHECK_CYCLE,A.IP_CYCLE_STARTPOS,A.IP_CYCLE_END, ENTITY_ID,SOURCE_ID,DT_FILENAME_IN,DT_INPUT_FORMAT,DT_OUTPUT_FORMAT,DT_STARTPOS,DT_FLDPLACE,DT_DELIMETER,DT_REC_DESC,DT_IDENTIFIER,DT_CONTAIN_LINE,DT_READLINES_LIMIT,IP_FILENAME_IN,IP_FILE_IDENTIFIER,IP_STARTPOS,IP_LEN,IP_FLDPLACE,IP_DELIMETER,IP_REC_DESC,IP_CONTAIN_LINE,IP_READLINES_LIMIT, IP_EXTENSION,IP_CHECK_DB,IP_DB_NAME,IP_DB_FLD,OP_FILE_IDENTIFIER,OP_STARTPOS,OP_EXTENSION,entity_id 
+15:48:02 06 July 2025 : Extraction->FileValidation->Identifier in FileName->Start 
+15:48:05 06 July 2025 : Extraction->FileValidation->Identifier in FileContent->Start 
+15:48:06 06 July 2025 : Extraction: Button Click End 
+15:48:25 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+15:48:25 06 July 2025 : rblExtractUpload_SelectedIndexChanged button clicked :  
+15:48:28 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+15:48:28 06 July 2025 : btnUpload_Click button clicked Upload Process Started 
+15:48:32 06 July 2025 : Upload Process Completed 
+15:49:03 06 July 2025 : Getting URL : /BRManualEntryTXN.aspx 
+15:49:03 06 July 2025 : MyReferrer: http://localhost:50912/ExtractANDUpload.aspx 
+15:49:03 06 July 2025 : Requested Menu Id : 344 
+15:49:03 06 July 2025 : Requested Menu Name : BR Manual Entry 
+15:49:03 06 July 2025 : GenerateMenu Ended Successfully 
+15:49:03 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+15:49:05 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+15:49:09 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+15:49:09 06 July 2025 : Manual EntryCalling BindEntityMergedNetwork():Query[SELECT DISTINCT FULL_FNAME as FULL_FNAME FROM RECON_RADIANT_TEMP_F2 WHERE FILE_IDENTIFIER='WORLDLI' and (status is null or status='Rejected') ORDER BY FULL_FNAME] 
+15:49:09 06 July 2025 : Manual Entry:- WORLDLINE() Query=SELECT DISTINCT FULL_FNAME as FULL_FNAME FROM RECON_RADIANT_TEMP_F2 WHERE FILE_IDENTIFIER='WORLDLI' and (status is null or status='Rejected') ORDER BY FULL_FNAME 
+15:49:09 06 July 2025 : Manual Entry:- WORLDLINE() in Datatable Completed... 
+15:49:10 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+15:49:10 06 July 2025 : Manual EntryCalling BindEntityMergedNetwork():Query[SELECT DISTINCT AC_NUM1 FROM RECON_RADIANT_TEMP_F2 WHERE FILE_IDENTIFIER='WORLDLI' AND FULL_FNAME='1C_WORLDLINE_25-06-2025.CSV' and status is null] 
+15:49:10 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query=SELECT DISTINCT AC_NUM1 FROM RECON_RADIANT_TEMP_F2 WHERE FILE_IDENTIFIER='WORLDLI' AND FULL_FNAME='1C_WORLDLINE_25-06-2025.CSV' and status is null 
+15:49:10 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+15:49:12 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+15:49:12 06 July 2025 : PROC_RADIANT_WL_CR_DATE is execution started  
+15:49:14 06 July 2025 : PROC_RADIANT_WL_CR_DATE is execution Completed  
+15:49:14 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+15:49:14 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+15:49:14 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+15:49:14 06 July 2025 : Manual EntryCalling BindEntityMergedNetwork():Query[] 
+15:49:14 06 July 2025 : Manual Entry:- BindStmtcreditdate() Query= 
+15:49:14 06 July 2025 : Manual Entry:- BindStmtcreditdate() in Datatable Completed... 
+15:49:17 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+15:49:17 06 July 2025 : Manual EntryCalling BindEntityMergedNetwork():Query[SELECT distinct case WHEN PAYMENT_MODE='UPI' THEN 'UPI' ELSE 'DEBIT AND OTHERS' END as PAYMENT_MODE FROM RECON_RADIANT_TEMP_F2 WHERE FILE_IDENTIFIER='WORLDLI' AND FULL_FNAME='1C_WORLDLINE_25-06-2025.CSV'] 
+15:49:17 06 July 2025 : Manual Entry:- RADIANT() Query=SELECT distinct case WHEN PAYMENT_MODE='UPI' THEN 'UPI' ELSE 'DEBIT AND OTHERS' END as PAYMENT_MODE FROM RECON_RADIANT_TEMP_F2 WHERE FILE_IDENTIFIER='WORLDLI' AND FULL_FNAME='1C_WORLDLINE_25-06-2025.CSV' 
+15:49:17 06 July 2025 : Manual Entry:- RADIANT() in Datatable Completed... 
+15:49:19 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+15:49:19 06 July 2025 : PROC_RADIANT_WL_CR_UNIQUEID is execution started  
+15:49:19 06 July 2025 : PROC_RADIANT_WL_CR_UNIQUEID is execution Completed  
+15:49:19 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+15:49:19 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+15:49:19 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+15:49:19 06 July 2025 : Manual EntryCalling BindEntityMergedNetwork():Query[] 
+15:49:19 06 July 2025 : Manual Entry:- BindStmtcreditdate() Query= 
+15:49:19 06 July 2025 : Manual Entry:- BindStmtcreditdate() in Datatable Completed... 
+15:49:38 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+15:49:38 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution started  
+15:49:38 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution Completed  
+15:49:38 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+15:49:38 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+15:49:38 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+15:49:38 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+15:49:38 06 July 2025 : Manual Entry:- Bindradiantamt() Query= 
+15:49:38 06 July 2025 : Manual Entry:- Bindradiantamt() in Datatable Completed... 
+15:49:38 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution started  
+15:49:38 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution Completed  
+15:49:38 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+15:49:38 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+15:49:38 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+15:49:38 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+15:49:38 06 July 2025 : Manual Entry:- Bindradiantamt() Query= 
+15:49:38 06 July 2025 : Manual Entry:- Bindradiantamt() in Datatable Completed... 
+15:49:38 06 July 2025 : PROC_RADIANT_WL_DIFFERENCE is execution started  
+15:49:39 06 July 2025 : PROC_RADIANT_WL_DIFFERENCE is execution Completed  
+15:49:39 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+15:49:39 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+15:49:39 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+15:49:44 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+15:49:44 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution started  
+15:49:44 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution Completed  
+15:49:44 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+15:49:44 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+15:49:44 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+15:49:44 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+15:49:44 06 July 2025 : Manual Entry:- Bindradiantamt() Query= 
+15:49:44 06 July 2025 : Manual Entry:- Bindradiantamt() in Datatable Completed... 
+15:49:44 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution started  
+15:49:44 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution Completed  
+15:49:44 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+15:49:44 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+15:49:44 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+15:49:44 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+15:49:44 06 July 2025 : Manual Entry:- Bindradiantamt() Query= 
+15:49:44 06 July 2025 : Manual Entry:- Bindradiantamt() in Datatable Completed... 
+15:49:44 06 July 2025 : PROC_RADIANT_WL_DIFFERENCE is execution started  
+15:49:44 06 July 2025 : PROC_RADIANT_WL_DIFFERENCE is execution Completed  
+15:49:44 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+15:49:44 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+15:49:44 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+15:51:28 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+16:02:00 06 July 2025 : PROC_RADIANT_WL_DIFFERENCE is execution started  
+16:02:03 06 July 2025 : PROC_RADIANT_WL_DIFFERENCE is execution Completed  
+16:02:05 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+16:02:05 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+16:02:06 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+16:19:06 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+16:19:12 06 July 2025 : Default Page:- Check Password Expiry... 
+16:19:12 06 July 2025 : Default Page:- UpdateLoginDetails() Start... 
+16:19:12 06 July 2025 : Default Page:- UpdateLoginDetails() Completed... 
+16:19:12 06 July 2025 : Default PagePage Redirect to Recon page... 
+16:19:12 06 July 2025 : Default Page:- UpdateBrowserTab() Start... 
+16:19:12 06 July 2025 : Default Page:- UpdateBrowserTab() Completed... 
+16:19:12 06 July 2025 : Getting URL : /Recon.aspx 
+16:19:12 06 July 2025 : MyReferrer: http://localhost:50912/Default.aspx 
+16:19:12 06 July 2025 : Requested Menu Id : 5 
+16:19:12 06 July 2025 : Requested Menu Name : Manage Profile 
+16:19:12 06 July 2025 : GenerateMenu Ended Successfully 
+16:19:12 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+16:22:39 06 July 2025 : Getting URL : /BRManualEntryTXN.aspx 
+16:22:39 06 July 2025 : MyReferrer: http://localhost:50912/Recon.aspx 
+16:22:39 06 July 2025 : Requested Menu Id : 344 
+16:22:39 06 July 2025 : Requested Menu Name : BR Manual Entry 
+16:22:39 06 July 2025 : GenerateMenu Ended Successfully 
+16:22:39 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+16:22:42 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+16:22:44 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+16:22:44 06 July 2025 : Manual EntryCalling BindEntityMergedNetwork():Query[SELECT DISTINCT FULL_FNAME as FULL_FNAME FROM RECON_RADIANT_TEMP_F2 WHERE FILE_IDENTIFIER='WORLDLI' and (status is null or status='Rejected') ORDER BY FULL_FNAME] 
+16:22:44 06 July 2025 : Manual Entry:- WORLDLINE() Query=SELECT DISTINCT FULL_FNAME as FULL_FNAME FROM RECON_RADIANT_TEMP_F2 WHERE FILE_IDENTIFIER='WORLDLI' and (status is null or status='Rejected') ORDER BY FULL_FNAME 
+16:22:44 06 July 2025 : Manual Entry:- WORLDLINE() in Datatable Completed... 
+16:22:45 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+16:22:45 06 July 2025 : Manual EntryCalling BindEntityMergedNetwork():Query[SELECT DISTINCT AC_NUM1 FROM RECON_RADIANT_TEMP_F2 WHERE FILE_IDENTIFIER='WORLDLI' AND FULL_FNAME='1C_WORLDLINE_25-06-2025.CSV' and status is null] 
+16:22:45 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query=SELECT DISTINCT AC_NUM1 FROM RECON_RADIANT_TEMP_F2 WHERE FILE_IDENTIFIER='WORLDLI' AND FULL_FNAME='1C_WORLDLINE_25-06-2025.CSV' and status is null 
+16:22:45 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+16:22:47 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+16:22:47 06 July 2025 : PROC_RADIANT_WL_CR_DATE is execution started  
+16:22:47 06 July 2025 : PROC_RADIANT_WL_CR_DATE is execution Completed  
+16:22:47 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+16:22:47 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+16:22:47 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+16:22:47 06 July 2025 : Manual EntryCalling BindEntityMergedNetwork():Query[] 
+16:22:47 06 July 2025 : Manual Entry:- BindStmtcreditdate() Query= 
+16:22:47 06 July 2025 : Manual Entry:- BindStmtcreditdate() in Datatable Completed... 
+16:22:49 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+16:22:49 06 July 2025 : Manual EntryCalling BindEntityMergedNetwork():Query[SELECT distinct case WHEN PAYMENT_MODE='UPI' THEN 'UPI' ELSE 'DEBIT AND OTHERS' END as PAYMENT_MODE FROM RECON_RADIANT_TEMP_F2 WHERE FILE_IDENTIFIER='WORLDLI' AND FULL_FNAME='1C_WORLDLINE_25-06-2025.CSV'] 
+16:22:49 06 July 2025 : Manual Entry:- RADIANT() Query=SELECT distinct case WHEN PAYMENT_MODE='UPI' THEN 'UPI' ELSE 'DEBIT AND OTHERS' END as PAYMENT_MODE FROM RECON_RADIANT_TEMP_F2 WHERE FILE_IDENTIFIER='WORLDLI' AND FULL_FNAME='1C_WORLDLINE_25-06-2025.CSV' 
+16:22:49 06 July 2025 : Manual Entry:- RADIANT() in Datatable Completed... 
+16:22:51 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+16:22:51 06 July 2025 : PROC_RADIANT_WL_CR_UNIQUEID is execution started  
+16:22:51 06 July 2025 : PROC_RADIANT_WL_CR_UNIQUEID is execution Completed  
+16:22:51 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+16:22:51 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+16:22:51 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+16:22:51 06 July 2025 : Manual EntryCalling BindEntityMergedNetwork():Query[] 
+16:22:51 06 July 2025 : Manual Entry:- BindStmtcreditdate() Query= 
+16:22:51 06 July 2025 : Manual Entry:- BindStmtcreditdate() in Datatable Completed... 
+16:22:59 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+16:23:47 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution started  
+16:23:50 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution Completed  
+16:23:52 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+16:24:02 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+16:24:03 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+16:24:06 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+16:24:27 06 July 2025 : Manual Entry:- Bindradiantamt() Query= 
+16:24:27 06 July 2025 : Manual Entry:- Bindradiantamt() in Datatable Completed... 
+16:24:49 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution started  
+16:24:49 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution Completed  
+16:24:50 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+16:24:50 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+16:24:51 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+16:24:52 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+16:24:53 06 July 2025 : Manual Entry:- Bindradiantamt() Query= 
+16:24:53 06 July 2025 : Manual Entry:- Bindradiantamt() in Datatable Completed... 
+16:25:11 06 July 2025 : PROC_RADIANT_WL_DIFFERENCE is execution started  
+16:25:12 06 July 2025 : PROC_RADIANT_WL_DIFFERENCE is execution Completed  
+16:25:13 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+16:25:13 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+16:25:14 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+16:27:12 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+16:27:12 06 July 2025 : PROC_RADIANT_WL_DIFFERENCE is execution started  
+16:27:12 06 July 2025 : PROC_RADIANT_WL_DIFFERENCE is execution Completed  
+16:27:12 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+16:27:12 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+16:27:12 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+16:27:28 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution started  
+16:27:28 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution Completed  
+16:27:29 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[INSERT INTO RECON_UPLOAD_MANUAL (TXN_UNIQUE_ID,FIN_ID,ENTITY_ID,TRANSACTION_ID,MANUAL_FILE_ID,MANUAL_STATUS,PAN,EPAN,HPAN,TXN_SETTLED_DATE,RESERVE_1,RESERVE_2,RESERVE_3,RESERVE_4,RESERVE_11,AC_NUM1,RESERVE_6,AMOUNT_SOURCE,TXN_DATE,RESERVE_10,NETWORK_NAME,REFNUM_2,REFNUM,RESERVE_5,RESERVE_9,RESERVE_7,RESERVE_8) VALUES (SEQ_TXN_UNIQUE_ID.NEXTVAL,'F2','E25','TRUPIUA134FD2D944SUCCESS-87608620000001235224-JUN-251736https://epayments.in.worldline.com/invoice/ed011cdd-f75b-40ad-8d5e-080FEE','124','A','TRUPIUA134FD2D944','PAID',NULL,'24-JUN-25','1736',NULL,'https://epayments.in.worldline.com/invoice/ed011cdd-f75b-40ad-8d5e-080','FEE','SACHIN_KHANDU_JADHAV','200000012352','sachin7312jadhav@gmail.com','-876086','24-JUN-25','UPI','Unified_Payment','FEE','SUCCESS','paid','1C_WORLDLINE_25-06-2025.CSV','1C_WORLDLINE_25-06-2025.CSV','1C_WORLDLINE_25-06-2025.CSV')] 
+16:27:30 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query=INSERT INTO RECON_UPLOAD_MANUAL (TXN_UNIQUE_ID,FIN_ID,ENTITY_ID,TRANSACTION_ID,MANUAL_FILE_ID,MANUAL_STATUS,PAN,EPAN,HPAN,TXN_SETTLED_DATE,RESERVE_1,RESERVE_2,RESERVE_3,RESERVE_4,RESERVE_11,AC_NUM1,RESERVE_6,AMOUNT_SOURCE,TXN_DATE,RESERVE_10,NETWORK_NAME,REFNUM_2,REFNUM,RESERVE_5,RESERVE_9,RESERVE_7,RESERVE_8) VALUES (SEQ_TXN_UNIQUE_ID.NEXTVAL,'F2','E25','TRUPIUA134FD2D944SUCCESS-87608620000001235224-JUN-251736https://epayments.in.worldline.com/invoice/ed011cdd-f75b-40ad-8d5e-080FEE','124','A','TRUPIUA134FD2D944','PAID',NULL,'24-JUN-25','1736',NULL,'https://epayments.in.worldline.com/invoice/ed011cdd-f75b-40ad-8d5e-080','FEE','SACHIN_KHANDU_JADHAV','200000012352','sachin7312jadhav@gmail.com','-876086','24-JUN-25','UPI','Unified_Payment','FEE','SUCCESS','paid','1C_WORLDLINE_25-06-2025.CSV','1C_WORLDLINE_25-06-2025.CSV','1C_WORLDLINE_25-06-2025.CSV') 
+16:27:30 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+16:28:18 06 July 2025 : PROC_RADIANT_WL_MANUAL_ENTRY is execution started  
+16:28:24 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution Completed  
+16:29:23 06 July 2025 : Master PageException GenerateMenu here --> Object reference not set to an instance of an object. 
+16:29:23 06 July 2025 : Master Page Exception LogSystem.Threading.ThreadAbortException: Thread was being aborted.
+   at System.Threading.Thread.AbortInternal()
+   at System.Threading.Thread.Abort(Object stateInfo)
+   at System.Web.HttpResponse.AbortCurrentThread()
+   at System.Web.HttpResponse.End()
+   at System.Web.HttpResponse.Redirect(String url, Boolean endResponse, Boolean permanent)
+   at System.Web.HttpResponse.Redirect(String url)
+   at StarRecon.MasterPage.GenerateMenu(DataTable dt) in C:\Equitassource\Equitassource\StarRecon\MasterPage.Master.cs:line 633
+   at StarRecon.MasterPage.Page_Load(Object sender, EventArgs e) in C:\Equitassource\Equitassource\StarRecon\MasterPage.Master.cs:line 123 
+16:29:23 06 July 2025 : MasterPage->PageLoad->Exception->Thread was being aborted. 
+16:29:30 06 July 2025 : Default Page:- Check Password Expiry... 
+16:29:30 06 July 2025 : Default Page:- UpdateLoginDetails() Start... 
+16:29:30 06 July 2025 : Default Page:- UpdateLoginDetails() Completed... 
+16:29:30 06 July 2025 : Default PagePage Redirect to Recon page... 
+16:29:30 06 July 2025 : Default Page:- UpdateBrowserTab() Start... 
+16:29:30 06 July 2025 : Default Page:- UpdateBrowserTab() Completed... 
+16:29:30 06 July 2025 : Getting URL : /Recon.aspx 
+16:29:30 06 July 2025 : MyReferrer: http://localhost:50912/Default.aspx 
+16:29:30 06 July 2025 : Requested Menu Id : 5 
+16:29:30 06 July 2025 : Requested Menu Name : Manage Profile 
+16:29:30 06 July 2025 : GenerateMenu Ended Successfully 
+16:29:30 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+16:29:38 06 July 2025 : Getting URL : /BRManualEntryTXN.aspx 
+16:29:38 06 July 2025 : MyReferrer: http://localhost:50912/Recon.aspx 
+16:29:38 06 July 2025 : Requested Menu Id : 344 
+16:29:38 06 July 2025 : Requested Menu Name : BR Manual Entry 
+16:29:38 06 July 2025 : GenerateMenu Ended Successfully 
+16:29:38 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+16:29:40 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+16:29:42 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+16:29:42 06 July 2025 : Manual EntryCalling BindEntityMergedNetwork():Query[SELECT DISTINCT FULL_FNAME as FULL_FNAME FROM RECON_RADIANT_TEMP_F2 WHERE FILE_IDENTIFIER='WORLDLI' and (status is null or status='Rejected') ORDER BY FULL_FNAME] 
+16:29:42 06 July 2025 : Manual Entry:- WORLDLINE() Query=SELECT DISTINCT FULL_FNAME as FULL_FNAME FROM RECON_RADIANT_TEMP_F2 WHERE FILE_IDENTIFIER='WORLDLI' and (status is null or status='Rejected') ORDER BY FULL_FNAME 
+16:29:42 06 July 2025 : Manual Entry:- WORLDLINE() in Datatable Completed... 
+16:30:13 06 July 2025 : Page Load Extraction & Upload Page 
+16:30:13 06 July 2025 : Page Load Extraction & Upload Page Completed 
+16:30:13 06 July 2025 : Getting URL : /ExtractANDUpload.aspx 
+16:30:13 06 July 2025 : MyReferrer: http://localhost:50912/BRManualEntryTXN.aspx 
+16:30:13 06 July 2025 : Requested Menu Id : 7 
+16:30:13 06 July 2025 : Requested Menu Name : Extraction and Upload 
+16:30:13 06 July 2025 : GenerateMenu Ended Successfully 
+16:30:13 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+16:30:21 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+16:30:21 06 July 2025 : btnBrowseClick_Click for Getting files 
+16:30:21 06 July 2025 : Files Name & Path : C:\Equitassource\Equitassource\StarRecon\Files\ExcelUpload\direct\1C_WORLDLINE_25-06-2025.XLSX 
+16:30:21 06 July 2025 : Files Name & Path : C:\Equitassource\Equitassource\StarRecon\Files\Extraction\Files\direct\1C_WORLDLINE_25-06-2025.XLSX 
+16:30:21 06 July 2025 : Browse File->FileValidation->Identifier in FileName->Start 
+16:30:21 06 July 2025 : Files Name & Path : C:\Equitassource\Equitassource\StarRecon\Files\Extraction\Files\direct\ESFB_BANK_STATEMENT_25-JUN-2025.CSV 
+16:30:21 06 July 2025 : btnBrowseClick_Click Files saved Successfully 
+16:30:26 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+16:30:26 06 July 2025 : btnExtract_Click button clicked Extraction Process Started 
+16:30:26 06 July 2025 : Files Name & Path : 1C_WORLDLINE_25-06-2025.XLSX 
+16:30:27 06 July 2025 : Extraction->BL->Button Click Start 
+16:30:27 06 July 2025 : Extraction->BL->FileValidation->Start 
+16:30:27 06 July 2025 : Extraction->FileValidation->Query->Select A.FIN_ID, A.IP_CHECK_CYCLE,A.IP_CYCLE_STARTPOS,A.IP_CYCLE_END, ENTITY_ID,SOURCE_ID,DT_FILENAME_IN,DT_INPUT_FORMAT,DT_OUTPUT_FORMAT,DT_STARTPOS,DT_FLDPLACE,DT_DELIMETER,DT_REC_DESC,DT_IDENTIFIER,DT_CONTAIN_LINE,DT_READLINES_LIMIT,IP_FILENAME_IN,IP_FILE_IDENTIFIER,IP_STARTPOS,IP_LEN,IP_FLDPLACE,IP_DELIMETER,IP_REC_DESC,IP_CONTAIN_LINE,IP_READLINES_LIMIT,UPPER(REPLACE(IP_EXTENSION,'.','')) AS IP_EXTENSION,IP_CHECK_DB,IP_DB_NAME,IP_DB_FLD,UPPER(OP_FILE_IDENTIFIER) AS OP_FILE_IDENTIFIER,OP_STARTPOS,UPPER(REPLACE(OP_EXTENSION,'.','')) AS OP_EXTENSION,(Select TXN_VIEWER_FLAG from recon_entity where entity_id=a.entity_id and FIN_ID IN (SELECT FIN_ID FROM RECON_FINANCIAL WHERE FIN_ID='F2' OR PFIN_ID='F2')) as TXN_VIEWER_FLAG from RECON_ENTITY_FILE_CONFIG A WHERE A.FIN_ID IN (SELECT FIN_ID FROM RECON_FINANCIAL WHERE FIN_ID='F2' OR PFIN_ID='F2') GROUP BY A.FIN_ID,A.IP_CHECK_CYCLE,A.IP_CYCLE_STARTPOS,A.IP_CYCLE_END, ENTITY_ID,SOURCE_ID,DT_FILENAME_IN,DT_INPUT_FORMAT,DT_OUTPUT_FORMAT,DT_STARTPOS,DT_FLDPLACE,DT_DELIMETER,DT_REC_DESC,DT_IDENTIFIER,DT_CONTAIN_LINE,DT_READLINES_LIMIT,IP_FILENAME_IN,IP_FILE_IDENTIFIER,IP_STARTPOS,IP_LEN,IP_FLDPLACE,IP_DELIMETER,IP_REC_DESC,IP_CONTAIN_LINE,IP_READLINES_LIMIT, IP_EXTENSION,IP_CHECK_DB,IP_DB_NAME,IP_DB_FLD,OP_FILE_IDENTIFIER,OP_STARTPOS,OP_EXTENSION,entity_id 
+16:30:27 06 July 2025 : Extraction->FileValidation->Identifier in FileName->Start 
+16:30:32 06 July 2025 : Extraction->FileValidation->Identifier in FileContent->Start 
+16:30:33 06 July 2025 : Extraction: Button Click End 
+16:31:51 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+16:31:51 06 July 2025 : rblExtractUpload_SelectedIndexChanged button clicked :  
+16:31:54 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+16:31:54 06 July 2025 : btnUpload_Click button clicked Upload Process Started 
+16:32:01 06 July 2025 : Upload Process Completed 
+17:07:50 06 July 2025 : Getting URL : /BRManualEntryTXN.aspx 
+17:07:50 06 July 2025 : MyReferrer: http://localhost:50912/ExtractANDUpload.aspx 
+17:07:50 06 July 2025 : Requested Menu Id : 344 
+17:07:50 06 July 2025 : Requested Menu Name : BR Manual Entry 
+17:07:50 06 July 2025 : GenerateMenu Ended Successfully 
+17:07:50 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+17:07:51 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+17:07:53 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+17:07:53 06 July 2025 : Manual EntryCalling BindEntityMergedNetwork():Query[SELECT DISTINCT FULL_FNAME as FULL_FNAME FROM RECON_RADIANT_TEMP_F2 WHERE FILE_IDENTIFIER='WORLDLI' and (status is null or status='Rejected') ORDER BY FULL_FNAME] 
+17:07:53 06 July 2025 : Manual Entry:- WORLDLINE() Query=SELECT DISTINCT FULL_FNAME as FULL_FNAME FROM RECON_RADIANT_TEMP_F2 WHERE FILE_IDENTIFIER='WORLDLI' and (status is null or status='Rejected') ORDER BY FULL_FNAME 
+17:07:53 06 July 2025 : Manual Entry:- WORLDLINE() in Datatable Completed... 
+17:07:55 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+17:07:55 06 July 2025 : Manual EntryCalling BindEntityMergedNetwork():Query[SELECT DISTINCT AC_NUM1 FROM RECON_RADIANT_TEMP_F2 WHERE FILE_IDENTIFIER='WORLDLI' AND FULL_FNAME='1C_WORLDLINE_25-06-2025.CSV' and status is null] 
+17:07:55 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query=SELECT DISTINCT AC_NUM1 FROM RECON_RADIANT_TEMP_F2 WHERE FILE_IDENTIFIER='WORLDLI' AND FULL_FNAME='1C_WORLDLINE_25-06-2025.CSV' and status is null 
+17:07:55 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+17:07:56 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+17:07:56 06 July 2025 : PROC_RADIANT_WL_CR_DATE is execution started  
+17:07:56 06 July 2025 : PROC_RADIANT_WL_CR_DATE is execution Completed  
+17:07:56 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+17:07:56 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+17:07:56 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+17:07:56 06 July 2025 : Manual EntryCalling BindEntityMergedNetwork():Query[] 
+17:07:56 06 July 2025 : Manual Entry:- BindStmtcreditdate() Query= 
+17:07:56 06 July 2025 : Manual Entry:- BindStmtcreditdate() in Datatable Completed... 
+17:07:58 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+17:07:58 06 July 2025 : Manual EntryCalling BindEntityMergedNetwork():Query[SELECT distinct case WHEN PAYMENT_MODE='UPI' THEN 'UPI' ELSE 'DEBIT AND OTHERS' END as PAYMENT_MODE FROM RECON_RADIANT_TEMP_F2 WHERE FILE_IDENTIFIER='WORLDLI' AND FULL_FNAME='1C_WORLDLINE_25-06-2025.CSV'] 
+17:07:58 06 July 2025 : Manual Entry:- RADIANT() Query=SELECT distinct case WHEN PAYMENT_MODE='UPI' THEN 'UPI' ELSE 'DEBIT AND OTHERS' END as PAYMENT_MODE FROM RECON_RADIANT_TEMP_F2 WHERE FILE_IDENTIFIER='WORLDLI' AND FULL_FNAME='1C_WORLDLINE_25-06-2025.CSV' 
+17:07:58 06 July 2025 : Manual Entry:- RADIANT() in Datatable Completed... 
+17:07:59 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+17:07:59 06 July 2025 : PROC_RADIANT_WL_CR_UNIQUEID is execution started  
+17:07:59 06 July 2025 : PROC_RADIANT_WL_CR_UNIQUEID is execution Completed  
+17:07:59 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+17:07:59 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+17:07:59 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+17:07:59 06 July 2025 : Manual EntryCalling BindEntityMergedNetwork():Query[] 
+17:07:59 06 July 2025 : Manual Entry:- BindStmtcreditdate() Query= 
+17:07:59 06 July 2025 : Manual Entry:- BindStmtcreditdate() in Datatable Completed... 
+17:08:07 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+17:08:07 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution started  
+17:08:07 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution Completed  
+17:08:07 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+17:08:07 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+17:08:07 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+17:08:07 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+17:08:07 06 July 2025 : Manual Entry:- Bindradiantamt() Query= 
+17:08:07 06 July 2025 : Manual Entry:- Bindradiantamt() in Datatable Completed... 
+17:08:07 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution started  
+17:08:07 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution Completed  
+17:08:07 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+17:08:07 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+17:08:07 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+17:08:07 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+17:08:07 06 July 2025 : Manual Entry:- Bindradiantamt() Query= 
+17:08:07 06 July 2025 : Manual Entry:- Bindradiantamt() in Datatable Completed... 
+17:08:07 06 July 2025 : PROC_RADIANT_WL_DIFFERENCE is execution started  
+17:08:07 06 July 2025 : PROC_RADIANT_WL_DIFFERENCE is execution Completed  
+17:08:07 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+17:08:07 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+17:08:07 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+17:08:10 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+17:08:10 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution started  
+17:08:10 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution Completed  
+17:08:10 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+17:08:10 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+17:08:10 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+17:08:10 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+17:08:10 06 July 2025 : Manual Entry:- Bindradiantamt() Query= 
+17:08:10 06 July 2025 : Manual Entry:- Bindradiantamt() in Datatable Completed... 
+17:08:10 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution started  
+17:08:10 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution Completed  
+17:08:10 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+17:08:10 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+17:08:10 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+17:08:10 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+17:08:10 06 July 2025 : Manual Entry:- Bindradiantamt() Query= 
+17:08:10 06 July 2025 : Manual Entry:- Bindradiantamt() in Datatable Completed... 
+17:08:10 06 July 2025 : PROC_RADIANT_WL_DIFFERENCE is execution started  
+17:08:10 06 July 2025 : PROC_RADIANT_WL_DIFFERENCE is execution Completed  
+17:08:10 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+17:08:10 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+17:08:10 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+17:08:14 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+17:08:14 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution started  
+17:08:14 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution Completed  
+17:08:14 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+17:08:14 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+17:08:14 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+17:08:14 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+17:08:14 06 July 2025 : Manual Entry:- Bindradiantamt() Query= 
+17:08:14 06 July 2025 : Manual Entry:- Bindradiantamt() in Datatable Completed... 
+17:08:14 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution started  
+17:08:14 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution Completed  
+17:08:14 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+17:08:14 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+17:08:14 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+17:08:14 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+17:08:14 06 July 2025 : Manual Entry:- Bindradiantamt() Query= 
+17:08:14 06 July 2025 : Manual Entry:- Bindradiantamt() in Datatable Completed... 
+17:08:14 06 July 2025 : PROC_RADIANT_WL_DIFFERENCE is execution started  
+17:08:14 06 July 2025 : PROC_RADIANT_WL_DIFFERENCE is execution Completed  
+17:08:14 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+17:08:14 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+17:08:14 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+17:08:17 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+17:08:17 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution started  
+17:08:17 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution Completed  
+17:08:17 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+17:08:17 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+17:08:17 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+17:08:17 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+17:08:17 06 July 2025 : Manual Entry:- Bindradiantamt() Query= 
+17:08:17 06 July 2025 : Manual Entry:- Bindradiantamt() in Datatable Completed... 
+17:08:17 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution started  
+17:08:17 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution Completed  
+17:08:17 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+17:08:17 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+17:08:17 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+17:08:17 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+17:08:17 06 July 2025 : Manual Entry:- Bindradiantamt() Query= 
+17:08:17 06 July 2025 : Manual Entry:- Bindradiantamt() in Datatable Completed... 
+17:08:17 06 July 2025 : PROC_RADIANT_WL_DIFFERENCE is execution started  
+17:08:17 06 July 2025 : PROC_RADIANT_WL_DIFFERENCE is execution Completed  
+17:08:17 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+17:08:17 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+17:08:17 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+17:10:19 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+17:10:44 06 July 2025 : PROC_RADIANT_WL_DIFFERENCE is execution started  
+17:10:45 06 July 2025 : PROC_RADIANT_WL_DIFFERENCE is execution Completed  
+17:10:47 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+17:10:48 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+17:10:48 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+17:18:03 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution started  
+17:18:03 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution Completed  
+17:18:03 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[INSERT INTO RECON_UPLOAD_MANUAL (TXN_UNIQUE_ID,FIN_ID,ENTITY_ID,TRANSACTION_ID,MANUAL_FILE_ID,MANUAL_STATUS,PAN,EPAN,HPAN,TXN_SETTLED_DATE,RESERVE_1,RESERVE_2,RESERVE_3,RESERVE_4,RESERVE_11,AC_NUM1,RESERVE_6,AMOUNT_SOURCE,TXN_DATE,RESERVE_10,NETWORK_NAME,REFNUM_2,REFNUM,RESERVE_5,RESERVE_9,RESERVE_7,RESERVE_8) VALUES (SEQ_TXN_UNIQUE_ID.NEXTVAL,'F2','E25','TRUPIU7D81CD19003SUCCESS-87608620000001235224-JUN-2520017https://epayments.in.worldline.com/invoice/dea5c90d-9da9-41a5-ba48-3bbFEE','124','A','TRUPIU7D81CD19003','PAID',NULL,'24-JUN-25','20017',NULL,'https://epayments.in.worldline.com/invoice/dea5c90d-9da9-41a5-ba48-3bb','FEE','ROSHAN_MAHAVIR_WANJARI','200000012352','wanjarirosha@gmail.com','-876086','24-JUN-25','UPI','Unified_Payment','FEE','SUCCESS','paid','1C_WORLDLINE_25-06-2025.CSV','1C_WORLDLINE_25-06-2025.CSV','1C_WORLDLINE_25-06-2025.CSV')] 
+17:18:03 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query=INSERT INTO RECON_UPLOAD_MANUAL (TXN_UNIQUE_ID,FIN_ID,ENTITY_ID,TRANSACTION_ID,MANUAL_FILE_ID,MANUAL_STATUS,PAN,EPAN,HPAN,TXN_SETTLED_DATE,RESERVE_1,RESERVE_2,RESERVE_3,RESERVE_4,RESERVE_11,AC_NUM1,RESERVE_6,AMOUNT_SOURCE,TXN_DATE,RESERVE_10,NETWORK_NAME,REFNUM_2,REFNUM,RESERVE_5,RESERVE_9,RESERVE_7,RESERVE_8) VALUES (SEQ_TXN_UNIQUE_ID.NEXTVAL,'F2','E25','TRUPIU7D81CD19003SUCCESS-87608620000001235224-JUN-2520017https://epayments.in.worldline.com/invoice/dea5c90d-9da9-41a5-ba48-3bbFEE','124','A','TRUPIU7D81CD19003','PAID',NULL,'24-JUN-25','20017',NULL,'https://epayments.in.worldline.com/invoice/dea5c90d-9da9-41a5-ba48-3bb','FEE','ROSHAN_MAHAVIR_WANJARI','200000012352','wanjarirosha@gmail.com','-876086','24-JUN-25','UPI','Unified_Payment','FEE','SUCCESS','paid','1C_WORLDLINE_25-06-2025.CSV','1C_WORLDLINE_25-06-2025.CSV','1C_WORLDLINE_25-06-2025.CSV') 
+17:18:03 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+17:18:27 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution started  
+17:18:35 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution Completed  
+17:18:36 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[INSERT INTO RECON_UPLOAD_MANUAL (TXN_UNIQUE_ID,FIN_ID,ENTITY_ID,TRANSACTION_ID,MANUAL_FILE_ID,MANUAL_STATUS,PAN,EPAN,HPAN,TXN_SETTLED_DATE,RESERVE_1,RESERVE_2,RESERVE_3,RESERVE_4,RESERVE_11,AC_NUM1,RESERVE_6,AMOUNT_SOURCE,TXN_DATE,RESERVE_10,NETWORK_NAME,REFNUM_2,REFNUM,RESERVE_5,RESERVE_9,RESERVE_7,RESERVE_8) VALUES (SEQ_TXN_UNIQUE_ID.NEXTVAL,'F2','E25','TRUPIU7D81CD19003SUCCESS-87608620000001235224-JUN-2520017https://epayments.in.worldline.com/invoice/dea5c90d-9da9-41a5-ba48-3bbFEE','124','A','TRUPIU7D81CD19003','PAID',NULL,'24-JUN-25','20017',NULL,'https://epayments.in.worldline.com/invoice/dea5c90d-9da9-41a5-ba48-3bb','FEE','ROSHAN_MAHAVIR_WANJARI','200000012352','wanjarirosha@gmail.com','-876086','24-JUN-25','UPI','Unified_Payment','FEE','SUCCESS','paid','1C_WORLDLINE_25-06-2025.CSV','1C_WORLDLINE_25-06-2025.CSV','1C_WORLDLINE_25-06-2025.CSV')] 
+17:18:37 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query=INSERT INTO RECON_UPLOAD_MANUAL (TXN_UNIQUE_ID,FIN_ID,ENTITY_ID,TRANSACTION_ID,MANUAL_FILE_ID,MANUAL_STATUS,PAN,EPAN,HPAN,TXN_SETTLED_DATE,RESERVE_1,RESERVE_2,RESERVE_3,RESERVE_4,RESERVE_11,AC_NUM1,RESERVE_6,AMOUNT_SOURCE,TXN_DATE,RESERVE_10,NETWORK_NAME,REFNUM_2,REFNUM,RESERVE_5,RESERVE_9,RESERVE_7,RESERVE_8) VALUES (SEQ_TXN_UNIQUE_ID.NEXTVAL,'F2','E25','TRUPIU7D81CD19003SUCCESS-87608620000001235224-JUN-2520017https://epayments.in.worldline.com/invoice/dea5c90d-9da9-41a5-ba48-3bbFEE','124','A','TRUPIU7D81CD19003','PAID',NULL,'24-JUN-25','20017',NULL,'https://epayments.in.worldline.com/invoice/dea5c90d-9da9-41a5-ba48-3bb','FEE','ROSHAN_MAHAVIR_WANJARI','200000012352','wanjarirosha@gmail.com','-876086','24-JUN-25','UPI','Unified_Payment','FEE','SUCCESS','paid','1C_WORLDLINE_25-06-2025.CSV','1C_WORLDLINE_25-06-2025.CSV','1C_WORLDLINE_25-06-2025.CSV') 
+17:18:37 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+17:20:42 06 July 2025 : PROC_RADIANT_WL_MANUAL_ENTRY is execution started  
+17:23:09 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution Completed  
+17:30:52 06 July 2025 : Page Load Extraction & Upload Page 
+17:30:52 06 July 2025 : Page Load Extraction & Upload Page Completed 
+17:30:52 06 July 2025 : Getting URL : /ExtractANDUpload.aspx 
+17:30:52 06 July 2025 : MyReferrer: http://localhost:50912/BRManualEntryTXN.aspx 
+17:30:52 06 July 2025 : Requested Menu Id : 7 
+17:30:52 06 July 2025 : Requested Menu Name : Extraction and Upload 
+17:30:52 06 July 2025 : GenerateMenu Ended Successfully 
+17:30:52 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+17:31:01 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+17:31:01 06 July 2025 : btnBrowseClick_Click for Getting files 
+17:31:01 06 July 2025 : Files Name & Path : C:\Equitassource\Equitassource\StarRecon\Files\ExcelUpload\direct\1C_WORLDLINE_25-06-2025.XLSX 
+17:31:01 06 July 2025 : Files Name & Path : C:\Equitassource\Equitassource\StarRecon\Files\Extraction\Files\direct\1C_WORLDLINE_25-06-2025.XLSX 
+17:31:01 06 July 2025 : Browse File->FileValidation->Identifier in FileName->Start 
+17:31:01 06 July 2025 : Files Name & Path : C:\Equitassource\Equitassource\StarRecon\Files\Extraction\Files\direct\ESFB_BANK_STATEMENT_25-JUN-2025.CSV 
+17:31:01 06 July 2025 : btnBrowseClick_Click Files saved Successfully 
+17:31:13 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+17:31:13 06 July 2025 : btnExtract_Click button clicked Extraction Process Started 
+17:31:13 06 July 2025 : Files Name & Path : 1C_WORLDLINE_25-06-2025.XLSX 
+17:31:13 06 July 2025 : Extraction->BL->Button Click Start 
+17:31:13 06 July 2025 : Extraction->BL->FileValidation->Start 
+17:31:13 06 July 2025 : Extraction->FileValidation->Query->Select A.FIN_ID, A.IP_CHECK_CYCLE,A.IP_CYCLE_STARTPOS,A.IP_CYCLE_END, ENTITY_ID,SOURCE_ID,DT_FILENAME_IN,DT_INPUT_FORMAT,DT_OUTPUT_FORMAT,DT_STARTPOS,DT_FLDPLACE,DT_DELIMETER,DT_REC_DESC,DT_IDENTIFIER,DT_CONTAIN_LINE,DT_READLINES_LIMIT,IP_FILENAME_IN,IP_FILE_IDENTIFIER,IP_STARTPOS,IP_LEN,IP_FLDPLACE,IP_DELIMETER,IP_REC_DESC,IP_CONTAIN_LINE,IP_READLINES_LIMIT,UPPER(REPLACE(IP_EXTENSION,'.','')) AS IP_EXTENSION,IP_CHECK_DB,IP_DB_NAME,IP_DB_FLD,UPPER(OP_FILE_IDENTIFIER) AS OP_FILE_IDENTIFIER,OP_STARTPOS,UPPER(REPLACE(OP_EXTENSION,'.','')) AS OP_EXTENSION,(Select TXN_VIEWER_FLAG from recon_entity where entity_id=a.entity_id and FIN_ID IN (SELECT FIN_ID FROM RECON_FINANCIAL WHERE FIN_ID='F2' OR PFIN_ID='F2')) as TXN_VIEWER_FLAG from RECON_ENTITY_FILE_CONFIG A WHERE A.FIN_ID IN (SELECT FIN_ID FROM RECON_FINANCIAL WHERE FIN_ID='F2' OR PFIN_ID='F2') GROUP BY A.FIN_ID,A.IP_CHECK_CYCLE,A.IP_CYCLE_STARTPOS,A.IP_CYCLE_END, ENTITY_ID,SOURCE_ID,DT_FILENAME_IN,DT_INPUT_FORMAT,DT_OUTPUT_FORMAT,DT_STARTPOS,DT_FLDPLACE,DT_DELIMETER,DT_REC_DESC,DT_IDENTIFIER,DT_CONTAIN_LINE,DT_READLINES_LIMIT,IP_FILENAME_IN,IP_FILE_IDENTIFIER,IP_STARTPOS,IP_LEN,IP_FLDPLACE,IP_DELIMETER,IP_REC_DESC,IP_CONTAIN_LINE,IP_READLINES_LIMIT, IP_EXTENSION,IP_CHECK_DB,IP_DB_NAME,IP_DB_FLD,OP_FILE_IDENTIFIER,OP_STARTPOS,OP_EXTENSION,entity_id 
+17:31:13 06 July 2025 : Extraction->FileValidation->Identifier in FileName->Start 
+17:31:20 06 July 2025 : Extraction->FileValidation->Identifier in FileContent->Start 
+17:31:20 06 July 2025 : Extraction: Button Click End 
+17:42:46 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+17:46:54 06 July 2025 : Default Page:- Check Password Expiry... 
+17:46:54 06 July 2025 : Default Page:- UpdateLoginDetails() Start... 
+17:46:54 06 July 2025 : Default Page:- UpdateLoginDetails() Completed... 
+17:46:54 06 July 2025 : Default PagePage Redirect to Recon page... 
+17:46:54 06 July 2025 : Default Page:- UpdateBrowserTab() Start... 
+17:46:54 06 July 2025 : Default Page:- UpdateBrowserTab() Completed... 
+17:46:54 06 July 2025 : Getting URL : /Recon.aspx 
+17:46:54 06 July 2025 : MyReferrer: http://localhost:50912/Default.aspx 
+17:46:54 06 July 2025 : Requested Menu Id : 5 
+17:46:54 06 July 2025 : Requested Menu Name : Manage Profile 
+17:46:54 06 July 2025 : GenerateMenu Ended Successfully 
+17:46:54 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+17:46:57 06 July 2025 : Page Load Extraction & Upload Page 
+17:46:57 06 July 2025 : Page Load Extraction & Upload Page Completed 
+17:46:57 06 July 2025 : Getting URL : /ExtractANDUpload.aspx 
+17:46:57 06 July 2025 : MyReferrer: http://localhost:50912/Recon.aspx 
+17:46:57 06 July 2025 : Requested Menu Id : 7 
+17:46:57 06 July 2025 : Requested Menu Name : Extraction and Upload 
+17:46:57 06 July 2025 : GenerateMenu Ended Successfully 
+17:46:57 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+17:46:58 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+17:46:58 06 July 2025 : rblExtractUpload_SelectedIndexChanged button clicked :  
+17:47:01 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+17:47:01 06 July 2025 : btnUpload_Click button clicked Upload Process Started 
+17:47:05 06 July 2025 : Upload Process Completed 
+17:47:25 06 July 2025 : Getting URL : /BRManualEntryTXN.aspx 
+17:47:25 06 July 2025 : MyReferrer: http://localhost:50912/ExtractANDUpload.aspx 
+17:47:25 06 July 2025 : Requested Menu Id : 344 
+17:47:25 06 July 2025 : Requested Menu Name : BR Manual Entry 
+17:47:25 06 July 2025 : GenerateMenu Ended Successfully 
+17:47:25 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+17:47:26 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+17:47:30 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+17:47:30 06 July 2025 : Manual EntryCalling BindEntityMergedNetwork():Query[SELECT DISTINCT FULL_FNAME as FULL_FNAME FROM RECON_RADIANT_TEMP_F2 WHERE FILE_IDENTIFIER='WORLDLI' and (status is null or status='Rejected') ORDER BY FULL_FNAME] 
+17:47:30 06 July 2025 : Manual Entry:- WORLDLINE() Query=SELECT DISTINCT FULL_FNAME as FULL_FNAME FROM RECON_RADIANT_TEMP_F2 WHERE FILE_IDENTIFIER='WORLDLI' and (status is null or status='Rejected') ORDER BY FULL_FNAME 
+17:47:30 06 July 2025 : Manual Entry:- WORLDLINE() in Datatable Completed... 
+17:47:32 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+17:47:32 06 July 2025 : Manual EntryCalling BindEntityMergedNetwork():Query[SELECT DISTINCT AC_NUM1 FROM RECON_RADIANT_TEMP_F2 WHERE FILE_IDENTIFIER='WORLDLI' AND FULL_FNAME='1C_WORLDLINE_25-06-2025.CSV' and status is null] 
+17:47:32 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query=SELECT DISTINCT AC_NUM1 FROM RECON_RADIANT_TEMP_F2 WHERE FILE_IDENTIFIER='WORLDLI' AND FULL_FNAME='1C_WORLDLINE_25-06-2025.CSV' and status is null 
+17:47:32 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+17:47:33 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+17:47:33 06 July 2025 : PROC_RADIANT_WL_CR_DATE is execution started  
+17:47:33 06 July 2025 : PROC_RADIANT_WL_CR_DATE is execution Completed  
+17:47:33 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+17:47:33 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+17:47:33 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+17:47:33 06 July 2025 : Manual EntryCalling BindEntityMergedNetwork():Query[] 
+17:47:33 06 July 2025 : Manual Entry:- BindStmtcreditdate() Query= 
+17:47:33 06 July 2025 : Manual Entry:- BindStmtcreditdate() in Datatable Completed... 
+17:47:34 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+17:47:34 06 July 2025 : Manual EntryCalling BindEntityMergedNetwork():Query[SELECT distinct case WHEN PAYMENT_MODE='UPI' THEN 'UPI' ELSE 'DEBIT AND OTHERS' END as PAYMENT_MODE FROM RECON_RADIANT_TEMP_F2 WHERE FILE_IDENTIFIER='WORLDLI' AND FULL_FNAME='1C_WORLDLINE_25-06-2025.CSV'] 
+17:47:34 06 July 2025 : Manual Entry:- RADIANT() Query=SELECT distinct case WHEN PAYMENT_MODE='UPI' THEN 'UPI' ELSE 'DEBIT AND OTHERS' END as PAYMENT_MODE FROM RECON_RADIANT_TEMP_F2 WHERE FILE_IDENTIFIER='WORLDLI' AND FULL_FNAME='1C_WORLDLINE_25-06-2025.CSV' 
+17:47:34 06 July 2025 : Manual Entry:- RADIANT() in Datatable Completed... 
+17:47:34 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+17:47:34 06 July 2025 : PROC_RADIANT_WL_CR_UNIQUEID is execution started  
+17:47:34 06 July 2025 : PROC_RADIANT_WL_CR_UNIQUEID is execution Completed  
+17:47:34 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+17:47:34 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+17:47:34 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+17:47:34 06 July 2025 : Manual EntryCalling BindEntityMergedNetwork():Query[] 
+17:47:34 06 July 2025 : Manual Entry:- BindStmtcreditdate() Query= 
+17:47:34 06 July 2025 : Manual Entry:- BindStmtcreditdate() in Datatable Completed... 
+17:47:36 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+17:47:36 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution started  
+17:47:36 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution Completed  
+17:47:36 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+17:47:36 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+17:47:36 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+17:47:36 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+17:47:36 06 July 2025 : Manual Entry:- Bindradiantamt() Query= 
+17:47:36 06 July 2025 : Manual Entry:- Bindradiantamt() in Datatable Completed... 
+17:47:36 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution started  
+17:47:36 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution Completed  
+17:47:36 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+17:47:36 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+17:47:36 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+17:47:36 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+17:47:36 06 July 2025 : Manual Entry:- Bindradiantamt() Query= 
+17:47:36 06 July 2025 : Manual Entry:- Bindradiantamt() in Datatable Completed... 
+17:47:36 06 July 2025 : PROC_RADIANT_WL_DIFFERENCE is execution started  
+17:47:36 06 July 2025 : PROC_RADIANT_WL_DIFFERENCE is execution Completed  
+17:47:36 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+17:47:36 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+17:47:36 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+17:47:46 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+17:47:46 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution started  
+17:47:46 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution Completed  
+17:47:46 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+17:47:46 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+17:47:46 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+17:47:46 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+17:47:46 06 July 2025 : Manual Entry:- Bindradiantamt() Query= 
+17:47:46 06 July 2025 : Manual Entry:- Bindradiantamt() in Datatable Completed... 
+17:47:46 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution started  
+17:47:46 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution Completed  
+17:47:46 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+17:47:46 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+17:47:46 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+17:47:46 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+17:47:46 06 July 2025 : Manual Entry:- Bindradiantamt() Query= 
+17:47:46 06 July 2025 : Manual Entry:- Bindradiantamt() in Datatable Completed... 
+17:47:46 06 July 2025 : PROC_RADIANT_WL_DIFFERENCE is execution started  
+17:47:46 06 July 2025 : PROC_RADIANT_WL_DIFFERENCE is execution Completed  
+17:47:46 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+17:47:46 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+17:47:46 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+17:47:50 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+17:47:50 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution started  
+17:47:50 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution Completed  
+17:47:50 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+17:47:50 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+17:47:50 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+17:47:50 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+17:47:50 06 July 2025 : Manual Entry:- Bindradiantamt() Query= 
+17:47:50 06 July 2025 : Manual Entry:- Bindradiantamt() in Datatable Completed... 
+17:47:50 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution started  
+17:47:50 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution Completed  
+17:47:50 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+17:47:50 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+17:47:50 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+17:47:50 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+17:47:50 06 July 2025 : Manual Entry:- Bindradiantamt() Query= 
+17:47:50 06 July 2025 : Manual Entry:- Bindradiantamt() in Datatable Completed... 
+17:47:50 06 July 2025 : PROC_RADIANT_WL_DIFFERENCE is execution started  
+17:47:50 06 July 2025 : PROC_RADIANT_WL_DIFFERENCE is execution Completed  
+17:47:50 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+17:47:50 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+17:47:50 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+17:48:01 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+17:48:01 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution started  
+17:48:01 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution Completed  
+17:48:01 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+17:48:01 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+17:48:01 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+17:48:01 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+17:48:01 06 July 2025 : Manual Entry:- Bindradiantamt() Query= 
+17:48:01 06 July 2025 : Manual Entry:- Bindradiantamt() in Datatable Completed... 
+17:48:01 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution started  
+17:48:01 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution Completed  
+17:48:01 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+17:48:01 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+17:48:01 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+17:48:01 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+17:48:01 06 July 2025 : Manual Entry:- Bindradiantamt() Query= 
+17:48:01 06 July 2025 : Manual Entry:- Bindradiantamt() in Datatable Completed... 
+17:48:01 06 July 2025 : PROC_RADIANT_WL_DIFFERENCE is execution started  
+17:48:01 06 July 2025 : PROC_RADIANT_WL_DIFFERENCE is execution Completed  
+17:48:01 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+17:48:01 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+17:48:01 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+17:48:40 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+17:49:02 06 July 2025 : PROC_RADIANT_WL_DIFFERENCE is execution started  
+17:49:03 06 July 2025 : PROC_RADIANT_WL_DIFFERENCE is execution Completed  
+17:49:03 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+17:49:05 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+17:49:05 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+17:53:11 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution started  
+17:53:11 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution Completed  
+17:53:11 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[INSERT INTO RECON_UPLOAD_MANUAL (TXN_UNIQUE_ID,FIN_ID,ENTITY_ID,TRANSACTION_ID,MANUAL_FILE_ID,MANUAL_STATUS,PAN,EPAN,HPAN,TXN_SETTLED_DATE,RESERVE_1,RESERVE_2,RESERVE_3,RESERVE_4,RESERVE_11,AC_NUM1,RESERVE_6,AMOUNT_SOURCE,TXN_DATE,RESERVE_10,NETWORK_NAME,REFNUM_2,REFNUM,RESERVE_5,RESERVE_9,RESERVE_7,RESERVE_8) VALUES (SEQ_TXN_UNIQUE_ID.NEXTVAL,'F2','E25','TRUPIU81F4E7BB37ASUCCESS-87608620000001235224-JUN-2512500https://epayments.in.worldline.com/invoice/1273a8b2-8734-476f-b2f1-1f2FEE','124','A','TRUPIU81F4E7BB37A','PAID',NULL,'24-JUN-25','12500',NULL,'https://epayments.in.worldline.com/invoice/1273a8b2-8734-476f-b2f1-1f2','FEE','SRIDHAR','200000012352','dummyuser@example.com','-876086','24-JUN-25','UPI','Unified_Payment','FEE','SUCCESS','paid','1C_WORLDLINE_25-06-2025.CSV','1C_WORLDLINE_25-06-2025.CSV','1C_WORLDLINE_25-06-2025.CSV')] 
+17:53:11 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query=INSERT INTO RECON_UPLOAD_MANUAL (TXN_UNIQUE_ID,FIN_ID,ENTITY_ID,TRANSACTION_ID,MANUAL_FILE_ID,MANUAL_STATUS,PAN,EPAN,HPAN,TXN_SETTLED_DATE,RESERVE_1,RESERVE_2,RESERVE_3,RESERVE_4,RESERVE_11,AC_NUM1,RESERVE_6,AMOUNT_SOURCE,TXN_DATE,RESERVE_10,NETWORK_NAME,REFNUM_2,REFNUM,RESERVE_5,RESERVE_9,RESERVE_7,RESERVE_8) VALUES (SEQ_TXN_UNIQUE_ID.NEXTVAL,'F2','E25','TRUPIU81F4E7BB37ASUCCESS-87608620000001235224-JUN-2512500https://epayments.in.worldline.com/invoice/1273a8b2-8734-476f-b2f1-1f2FEE','124','A','TRUPIU81F4E7BB37A','PAID',NULL,'24-JUN-25','12500',NULL,'https://epayments.in.worldline.com/invoice/1273a8b2-8734-476f-b2f1-1f2','FEE','SRIDHAR','200000012352','dummyuser@example.com','-876086','24-JUN-25','UPI','Unified_Payment','FEE','SUCCESS','paid','1C_WORLDLINE_25-06-2025.CSV','1C_WORLDLINE_25-06-2025.CSV','1C_WORLDLINE_25-06-2025.CSV') 
+17:53:11 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+17:53:30 06 July 2025 : PROC_RADIANT_WL_MANUAL_ENTRY is execution started  
+17:53:43 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution Completed  
+18:13:34 06 July 2025 : Page Load Extraction & Upload Page 
+18:13:34 06 July 2025 : Page Load Extraction & Upload Page Completed 
+18:13:34 06 July 2025 : Getting URL : /ExtractANDUpload.aspx 
+18:13:34 06 July 2025 : MyReferrer: http://localhost:50912/BRManualEntryTXN.aspx 
+18:13:34 06 July 2025 : Requested Menu Id : 7 
+18:13:34 06 July 2025 : Requested Menu Name : Extraction and Upload 
+18:13:34 06 July 2025 : GenerateMenu Ended Successfully 
+18:13:34 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+18:13:42 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+18:13:42 06 July 2025 : btnBrowseClick_Click for Getting files 
+18:13:42 06 July 2025 : Files Name & Path : C:\Equitassource\Equitassource\StarRecon\Files\ExcelUpload\direct\1C_WORLDLINE_25-06-2025.XLSX 
+18:13:42 06 July 2025 : Files Name & Path : C:\Equitassource\Equitassource\StarRecon\Files\Extraction\Files\direct\1C_WORLDLINE_25-06-2025.XLSX 
+18:13:42 06 July 2025 : Browse File->FileValidation->Identifier in FileName->Start 
+18:13:42 06 July 2025 : Files Name & Path : C:\Equitassource\Equitassource\StarRecon\Files\Extraction\Files\direct\ESFB_BANK_STATEMENT_25-JUN-2025.CSV 
+18:13:42 06 July 2025 : btnBrowseClick_Click Files saved Successfully 
+18:13:46 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+18:13:46 06 July 2025 : btnExtract_Click button clicked Extraction Process Started 
+18:13:46 06 July 2025 : Files Name & Path : 1C_WORLDLINE_25-06-2025.XLSX 
+18:13:46 06 July 2025 : Extraction->BL->Button Click Start 
+18:13:46 06 July 2025 : Extraction->BL->FileValidation->Start 
+18:13:46 06 July 2025 : Extraction->FileValidation->Query->Select A.FIN_ID, A.IP_CHECK_CYCLE,A.IP_CYCLE_STARTPOS,A.IP_CYCLE_END, ENTITY_ID,SOURCE_ID,DT_FILENAME_IN,DT_INPUT_FORMAT,DT_OUTPUT_FORMAT,DT_STARTPOS,DT_FLDPLACE,DT_DELIMETER,DT_REC_DESC,DT_IDENTIFIER,DT_CONTAIN_LINE,DT_READLINES_LIMIT,IP_FILENAME_IN,IP_FILE_IDENTIFIER,IP_STARTPOS,IP_LEN,IP_FLDPLACE,IP_DELIMETER,IP_REC_DESC,IP_CONTAIN_LINE,IP_READLINES_LIMIT,UPPER(REPLACE(IP_EXTENSION,'.','')) AS IP_EXTENSION,IP_CHECK_DB,IP_DB_NAME,IP_DB_FLD,UPPER(OP_FILE_IDENTIFIER) AS OP_FILE_IDENTIFIER,OP_STARTPOS,UPPER(REPLACE(OP_EXTENSION,'.','')) AS OP_EXTENSION,(Select TXN_VIEWER_FLAG from recon_entity where entity_id=a.entity_id and FIN_ID IN (SELECT FIN_ID FROM RECON_FINANCIAL WHERE FIN_ID='F2' OR PFIN_ID='F2')) as TXN_VIEWER_FLAG from RECON_ENTITY_FILE_CONFIG A WHERE A.FIN_ID IN (SELECT FIN_ID FROM RECON_FINANCIAL WHERE FIN_ID='F2' OR PFIN_ID='F2') GROUP BY A.FIN_ID,A.IP_CHECK_CYCLE,A.IP_CYCLE_STARTPOS,A.IP_CYCLE_END, ENTITY_ID,SOURCE_ID,DT_FILENAME_IN,DT_INPUT_FORMAT,DT_OUTPUT_FORMAT,DT_STARTPOS,DT_FLDPLACE,DT_DELIMETER,DT_REC_DESC,DT_IDENTIFIER,DT_CONTAIN_LINE,DT_READLINES_LIMIT,IP_FILENAME_IN,IP_FILE_IDENTIFIER,IP_STARTPOS,IP_LEN,IP_FLDPLACE,IP_DELIMETER,IP_REC_DESC,IP_CONTAIN_LINE,IP_READLINES_LIMIT, IP_EXTENSION,IP_CHECK_DB,IP_DB_NAME,IP_DB_FLD,OP_FILE_IDENTIFIER,OP_STARTPOS,OP_EXTENSION,entity_id 
+18:13:47 06 July 2025 : Extraction->FileValidation->Identifier in FileName->Start 
+18:13:50 06 July 2025 : Extraction->FileValidation->Identifier in FileContent->Start 
+18:13:50 06 July 2025 : Extraction: Button Click End 
+18:13:59 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+18:13:59 06 July 2025 : rblExtractUpload_SelectedIndexChanged button clicked :  
+18:14:02 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+18:14:02 06 July 2025 : btnUpload_Click button clicked Upload Process Started 
+18:14:08 06 July 2025 : Upload Process Completed 
+18:14:38 06 July 2025 : Getting URL : /BRManualEntryTXN.aspx 
+18:14:38 06 July 2025 : MyReferrer: http://localhost:50912/ExtractANDUpload.aspx 
+18:14:38 06 July 2025 : Requested Menu Id : 344 
+18:14:38 06 July 2025 : Requested Menu Name : BR Manual Entry 
+18:14:38 06 July 2025 : GenerateMenu Ended Successfully 
+18:14:38 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+18:14:39 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+18:14:41 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+18:14:41 06 July 2025 : Manual EntryCalling BindEntityMergedNetwork():Query[SELECT DISTINCT FULL_FNAME as FULL_FNAME FROM RECON_RADIANT_TEMP_F2 WHERE FILE_IDENTIFIER='WORLDLI' and (status is null or status='Rejected') ORDER BY FULL_FNAME] 
+18:14:41 06 July 2025 : Manual Entry:- WORLDLINE() Query=SELECT DISTINCT FULL_FNAME as FULL_FNAME FROM RECON_RADIANT_TEMP_F2 WHERE FILE_IDENTIFIER='WORLDLI' and (status is null or status='Rejected') ORDER BY FULL_FNAME 
+18:14:41 06 July 2025 : Manual Entry:- WORLDLINE() in Datatable Completed... 
+18:14:42 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+18:14:42 06 July 2025 : Manual EntryCalling BindEntityMergedNetwork():Query[SELECT DISTINCT AC_NUM1 FROM RECON_RADIANT_TEMP_F2 WHERE FILE_IDENTIFIER='WORLDLI' AND FULL_FNAME='1C_WORLDLINE_25-06-2025.CSV' and status is null] 
+18:14:42 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query=SELECT DISTINCT AC_NUM1 FROM RECON_RADIANT_TEMP_F2 WHERE FILE_IDENTIFIER='WORLDLI' AND FULL_FNAME='1C_WORLDLINE_25-06-2025.CSV' and status is null 
+18:14:42 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+18:14:43 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+18:14:43 06 July 2025 : PROC_RADIANT_WL_CR_DATE is execution started  
+18:14:43 06 July 2025 : PROC_RADIANT_WL_CR_DATE is execution Completed  
+18:14:43 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+18:14:43 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+18:14:43 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+18:14:43 06 July 2025 : Manual EntryCalling BindEntityMergedNetwork():Query[] 
+18:14:43 06 July 2025 : Manual Entry:- BindStmtcreditdate() Query= 
+18:14:43 06 July 2025 : Manual Entry:- BindStmtcreditdate() in Datatable Completed... 
+18:14:44 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+18:14:44 06 July 2025 : Manual EntryCalling BindEntityMergedNetwork():Query[SELECT distinct case WHEN PAYMENT_MODE='UPI' THEN 'UPI' ELSE 'DEBIT AND OTHERS' END as PAYMENT_MODE FROM RECON_RADIANT_TEMP_F2 WHERE FILE_IDENTIFIER='WORLDLI' AND FULL_FNAME='1C_WORLDLINE_25-06-2025.CSV'] 
+18:14:44 06 July 2025 : Manual Entry:- RADIANT() Query=SELECT distinct case WHEN PAYMENT_MODE='UPI' THEN 'UPI' ELSE 'DEBIT AND OTHERS' END as PAYMENT_MODE FROM RECON_RADIANT_TEMP_F2 WHERE FILE_IDENTIFIER='WORLDLI' AND FULL_FNAME='1C_WORLDLINE_25-06-2025.CSV' 
+18:14:44 06 July 2025 : Manual Entry:- RADIANT() in Datatable Completed... 
+18:14:46 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+18:14:46 06 July 2025 : PROC_RADIANT_WL_CR_UNIQUEID is execution started  
+18:14:46 06 July 2025 : PROC_RADIANT_WL_CR_UNIQUEID is execution Completed  
+18:14:46 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+18:14:46 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+18:14:46 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+18:14:46 06 July 2025 : Manual EntryCalling BindEntityMergedNetwork():Query[] 
+18:14:46 06 July 2025 : Manual Entry:- BindStmtcreditdate() Query= 
+18:14:46 06 July 2025 : Manual Entry:- BindStmtcreditdate() in Datatable Completed... 
+18:14:59 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+18:14:59 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution started  
+18:14:59 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution Completed  
+18:14:59 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+18:14:59 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+18:14:59 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+18:14:59 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+18:14:59 06 July 2025 : Manual Entry:- Bindradiantamt() Query= 
+18:14:59 06 July 2025 : Manual Entry:- Bindradiantamt() in Datatable Completed... 
+18:14:59 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution started  
+18:14:59 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution Completed  
+18:14:59 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+18:14:59 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+18:14:59 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+18:14:59 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+18:14:59 06 July 2025 : Manual Entry:- Bindradiantamt() Query= 
+18:14:59 06 July 2025 : Manual Entry:- Bindradiantamt() in Datatable Completed... 
+18:14:59 06 July 2025 : PROC_RADIANT_WL_DIFFERENCE is execution started  
+18:14:59 06 July 2025 : PROC_RADIANT_WL_DIFFERENCE is execution Completed  
+18:14:59 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+18:14:59 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+18:14:59 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+18:15:02 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+18:15:02 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution started  
+18:15:02 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution Completed  
+18:15:02 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+18:15:02 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+18:15:02 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+18:15:02 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+18:15:02 06 July 2025 : Manual Entry:- Bindradiantamt() Query= 
+18:15:02 06 July 2025 : Manual Entry:- Bindradiantamt() in Datatable Completed... 
+18:15:02 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution started  
+18:15:02 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution Completed  
+18:15:02 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+18:15:02 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+18:15:02 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+18:15:02 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+18:15:02 06 July 2025 : Manual Entry:- Bindradiantamt() Query= 
+18:15:02 06 July 2025 : Manual Entry:- Bindradiantamt() in Datatable Completed... 
+18:15:02 06 July 2025 : PROC_RADIANT_WL_DIFFERENCE is execution started  
+18:15:02 06 July 2025 : PROC_RADIANT_WL_DIFFERENCE is execution Completed  
+18:15:02 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+18:15:02 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+18:15:02 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+18:15:47 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+18:15:49 06 July 2025 : PROC_RADIANT_WL_DIFFERENCE is execution started  
+18:15:49 06 July 2025 : PROC_RADIANT_WL_DIFFERENCE is execution Completed  
+18:15:49 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+18:15:49 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+18:15:49 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+18:15:52 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution started  
+18:15:52 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution Completed  
+18:15:52 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[INSERT INTO RECON_UPLOAD_MANUAL (TXN_UNIQUE_ID,FIN_ID,ENTITY_ID,TRANSACTION_ID,MANUAL_FILE_ID,MANUAL_STATUS,PAN,EPAN,HPAN,TXN_SETTLED_DATE,RESERVE_1,RESERVE_2,RESERVE_3,RESERVE_4,RESERVE_11,AC_NUM1,RESERVE_6,AMOUNT_SOURCE,TXN_DATE,RESERVE_10,NETWORK_NAME,REFNUM_2,REFNUM,RESERVE_5,RESERVE_9,RESERVE_7,RESERVE_8) VALUES (SEQ_TXN_UNIQUE_ID.NEXTVAL,'F2','E25','TRUPIUCCBC1A0F043SUCCESS-87608620000001235224-JUN-2515047https://epayments.in.worldline.com/invoice/ea6b001a-adfc-489c-9b2f-8e7FEE','124','A','TRUPIUCCBC1A0F043','PAID',NULL,'24-JUN-25','15047',NULL,'https://epayments.in.worldline.com/invoice/ea6b001a-adfc-489c-9b2f-8e7','FEE','KUMAR_TANAJI_SALUNKHE','200000012352','KUMAR@GMAIL.COM','-876086','24-JUN-25','UPI','Unified_Payment','FEE','SUCCESS','paid','1C_WORLDLINE_25-06-2025.CSV','1C_WORLDLINE_25-06-2025.CSV','1C_WORLDLINE_25-06-2025.CSV')] 
+18:15:52 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query=INSERT INTO RECON_UPLOAD_MANUAL (TXN_UNIQUE_ID,FIN_ID,ENTITY_ID,TRANSACTION_ID,MANUAL_FILE_ID,MANUAL_STATUS,PAN,EPAN,HPAN,TXN_SETTLED_DATE,RESERVE_1,RESERVE_2,RESERVE_3,RESERVE_4,RESERVE_11,AC_NUM1,RESERVE_6,AMOUNT_SOURCE,TXN_DATE,RESERVE_10,NETWORK_NAME,REFNUM_2,REFNUM,RESERVE_5,RESERVE_9,RESERVE_7,RESERVE_8) VALUES (SEQ_TXN_UNIQUE_ID.NEXTVAL,'F2','E25','TRUPIUCCBC1A0F043SUCCESS-87608620000001235224-JUN-2515047https://epayments.in.worldline.com/invoice/ea6b001a-adfc-489c-9b2f-8e7FEE','124','A','TRUPIUCCBC1A0F043','PAID',NULL,'24-JUN-25','15047',NULL,'https://epayments.in.worldline.com/invoice/ea6b001a-adfc-489c-9b2f-8e7','FEE','KUMAR_TANAJI_SALUNKHE','200000012352','KUMAR@GMAIL.COM','-876086','24-JUN-25','UPI','Unified_Payment','FEE','SUCCESS','paid','1C_WORLDLINE_25-06-2025.CSV','1C_WORLDLINE_25-06-2025.CSV','1C_WORLDLINE_25-06-2025.CSV') 
+18:15:52 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+18:15:52 06 July 2025 : PROC_RADIANT_WL_MANUAL_ENTRY is execution started  
+18:15:57 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution Completed  
+18:37:36 06 July 2025 : Page Load Extraction & Upload Page 
+18:37:36 06 July 2025 : Page Load Extraction & Upload Page Completed 
+18:37:36 06 July 2025 : Getting URL : /ExtractANDUpload.aspx 
+18:37:36 06 July 2025 : MyReferrer: http://localhost:50912/BRManualEntryTXN.aspx 
+18:37:36 06 July 2025 : Requested Menu Id : 7 
+18:37:36 06 July 2025 : Requested Menu Name : Extraction and Upload 
+18:37:36 06 July 2025 : GenerateMenu Ended Successfully 
+18:37:36 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+18:37:46 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+18:37:46 06 July 2025 : btnBrowseClick_Click for Getting files 
+18:37:46 06 July 2025 : Files Name & Path : C:\Equitassource\Equitassource\StarRecon\Files\ExcelUpload\direct\1C_WORLDLINE_25-06-2025.XLSX 
+18:37:46 06 July 2025 : Files Name & Path : C:\Equitassource\Equitassource\StarRecon\Files\Extraction\Files\direct\1C_WORLDLINE_25-06-2025.XLSX 
+18:37:46 06 July 2025 : Browse File->FileValidation->Identifier in FileName->Start 
+18:37:46 06 July 2025 : Files Name & Path : C:\Equitassource\Equitassource\StarRecon\Files\Extraction\Files\direct\ESFB_BANK_STATEMENT_25-JUN-2025.CSV 
+18:37:46 06 July 2025 : btnBrowseClick_Click Files saved Successfully 
+18:37:51 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+18:37:51 06 July 2025 : btnExtract_Click button clicked Extraction Process Started 
+18:37:51 06 July 2025 : Files Name & Path : 1C_WORLDLINE_25-06-2025.XLSX 
+18:37:51 06 July 2025 : Extraction->BL->Button Click Start 
+18:37:51 06 July 2025 : Extraction->BL->FileValidation->Start 
+18:37:51 06 July 2025 : Extraction->FileValidation->Query->Select A.FIN_ID, A.IP_CHECK_CYCLE,A.IP_CYCLE_STARTPOS,A.IP_CYCLE_END, ENTITY_ID,SOURCE_ID,DT_FILENAME_IN,DT_INPUT_FORMAT,DT_OUTPUT_FORMAT,DT_STARTPOS,DT_FLDPLACE,DT_DELIMETER,DT_REC_DESC,DT_IDENTIFIER,DT_CONTAIN_LINE,DT_READLINES_LIMIT,IP_FILENAME_IN,IP_FILE_IDENTIFIER,IP_STARTPOS,IP_LEN,IP_FLDPLACE,IP_DELIMETER,IP_REC_DESC,IP_CONTAIN_LINE,IP_READLINES_LIMIT,UPPER(REPLACE(IP_EXTENSION,'.','')) AS IP_EXTENSION,IP_CHECK_DB,IP_DB_NAME,IP_DB_FLD,UPPER(OP_FILE_IDENTIFIER) AS OP_FILE_IDENTIFIER,OP_STARTPOS,UPPER(REPLACE(OP_EXTENSION,'.','')) AS OP_EXTENSION,(Select TXN_VIEWER_FLAG from recon_entity where entity_id=a.entity_id and FIN_ID IN (SELECT FIN_ID FROM RECON_FINANCIAL WHERE FIN_ID='F2' OR PFIN_ID='F2')) as TXN_VIEWER_FLAG from RECON_ENTITY_FILE_CONFIG A WHERE A.FIN_ID IN (SELECT FIN_ID FROM RECON_FINANCIAL WHERE FIN_ID='F2' OR PFIN_ID='F2') GROUP BY A.FIN_ID,A.IP_CHECK_CYCLE,A.IP_CYCLE_STARTPOS,A.IP_CYCLE_END, ENTITY_ID,SOURCE_ID,DT_FILENAME_IN,DT_INPUT_FORMAT,DT_OUTPUT_FORMAT,DT_STARTPOS,DT_FLDPLACE,DT_DELIMETER,DT_REC_DESC,DT_IDENTIFIER,DT_CONTAIN_LINE,DT_READLINES_LIMIT,IP_FILENAME_IN,IP_FILE_IDENTIFIER,IP_STARTPOS,IP_LEN,IP_FLDPLACE,IP_DELIMETER,IP_REC_DESC,IP_CONTAIN_LINE,IP_READLINES_LIMIT, IP_EXTENSION,IP_CHECK_DB,IP_DB_NAME,IP_DB_FLD,OP_FILE_IDENTIFIER,OP_STARTPOS,OP_EXTENSION,entity_id 
+18:37:51 06 July 2025 : Extraction->FileValidation->Identifier in FileName->Start 
+18:37:57 06 July 2025 : Extraction->FileValidation->Identifier in FileContent->Start 
+18:37:58 06 July 2025 : Extraction: Button Click End 
+18:38:54 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+18:38:54 06 July 2025 : rblExtractUpload_SelectedIndexChanged button clicked :  
+18:38:56 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+18:38:56 06 July 2025 : btnUpload_Click button clicked Upload Process Started 
+18:39:04 06 July 2025 : Upload Process Completed 
+18:39:29 06 July 2025 : Getting URL : /BRManualEntryTXN.aspx 
+18:39:29 06 July 2025 : MyReferrer: http://localhost:50912/ExtractANDUpload.aspx 
+18:39:29 06 July 2025 : Requested Menu Id : 344 
+18:39:29 06 July 2025 : Requested Menu Name : BR Manual Entry 
+18:39:29 06 July 2025 : GenerateMenu Ended Successfully 
+18:39:29 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+18:39:31 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+18:39:34 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+18:39:34 06 July 2025 : Manual EntryCalling BindEntityMergedNetwork():Query[SELECT DISTINCT FULL_FNAME as FULL_FNAME FROM RECON_RADIANT_TEMP_F2 WHERE FILE_IDENTIFIER='WORLDLI' and (status is null or status='Rejected') ORDER BY FULL_FNAME] 
+18:39:34 06 July 2025 : Manual Entry:- WORLDLINE() Query=SELECT DISTINCT FULL_FNAME as FULL_FNAME FROM RECON_RADIANT_TEMP_F2 WHERE FILE_IDENTIFIER='WORLDLI' and (status is null or status='Rejected') ORDER BY FULL_FNAME 
+18:39:34 06 July 2025 : Manual Entry:- WORLDLINE() in Datatable Completed... 
+18:39:35 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+18:39:35 06 July 2025 : Manual EntryCalling BindEntityMergedNetwork():Query[SELECT DISTINCT AC_NUM1 FROM RECON_RADIANT_TEMP_F2 WHERE FILE_IDENTIFIER='WORLDLI' AND FULL_FNAME='1C_WORLDLINE_25-06-2025.CSV' and status is null] 
+18:39:35 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query=SELECT DISTINCT AC_NUM1 FROM RECON_RADIANT_TEMP_F2 WHERE FILE_IDENTIFIER='WORLDLI' AND FULL_FNAME='1C_WORLDLINE_25-06-2025.CSV' and status is null 
+18:39:35 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+18:39:37 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+18:39:37 06 July 2025 : PROC_RADIANT_WL_CR_DATE is execution started  
+18:39:37 06 July 2025 : PROC_RADIANT_WL_CR_DATE is execution Completed  
+18:39:37 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+18:39:37 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+18:39:37 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+18:39:37 06 July 2025 : Manual EntryCalling BindEntityMergedNetwork():Query[] 
+18:39:37 06 July 2025 : Manual Entry:- BindStmtcreditdate() Query= 
+18:39:37 06 July 2025 : Manual Entry:- BindStmtcreditdate() in Datatable Completed... 
+18:39:38 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+18:39:38 06 July 2025 : Manual EntryCalling BindEntityMergedNetwork():Query[SELECT distinct case WHEN PAYMENT_MODE='UPI' THEN 'UPI' ELSE 'DEBIT AND OTHERS' END as PAYMENT_MODE FROM RECON_RADIANT_TEMP_F2 WHERE FILE_IDENTIFIER='WORLDLI' AND FULL_FNAME='1C_WORLDLINE_25-06-2025.CSV'] 
+18:39:38 06 July 2025 : Manual Entry:- RADIANT() Query=SELECT distinct case WHEN PAYMENT_MODE='UPI' THEN 'UPI' ELSE 'DEBIT AND OTHERS' END as PAYMENT_MODE FROM RECON_RADIANT_TEMP_F2 WHERE FILE_IDENTIFIER='WORLDLI' AND FULL_FNAME='1C_WORLDLINE_25-06-2025.CSV' 
+18:39:38 06 July 2025 : Manual Entry:- RADIANT() in Datatable Completed... 
+18:39:39 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+18:39:39 06 July 2025 : PROC_RADIANT_WL_CR_UNIQUEID is execution started  
+18:39:39 06 July 2025 : PROC_RADIANT_WL_CR_UNIQUEID is execution Completed  
+18:39:39 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+18:39:39 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+18:39:39 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+18:39:39 06 July 2025 : Manual EntryCalling BindEntityMergedNetwork():Query[] 
+18:39:39 06 July 2025 : Manual Entry:- BindStmtcreditdate() Query= 
+18:39:39 06 July 2025 : Manual Entry:- BindStmtcreditdate() in Datatable Completed... 
+18:39:41 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+18:39:41 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution started  
+18:39:41 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution Completed  
+18:39:41 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+18:39:41 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+18:39:41 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+18:39:41 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+18:39:41 06 July 2025 : Manual Entry:- Bindradiantamt() Query= 
+18:39:41 06 July 2025 : Manual Entry:- Bindradiantamt() in Datatable Completed... 
+18:39:41 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution started  
+18:39:41 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution Completed  
+18:39:41 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+18:39:41 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+18:39:41 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+18:39:41 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+18:39:41 06 July 2025 : Manual Entry:- Bindradiantamt() Query= 
+18:39:41 06 July 2025 : Manual Entry:- Bindradiantamt() in Datatable Completed... 
+18:39:41 06 July 2025 : PROC_RADIANT_WL_DIFFERENCE is execution started  
+18:39:41 06 July 2025 : PROC_RADIANT_WL_DIFFERENCE is execution Completed  
+18:39:41 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+18:39:41 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+18:39:41 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+18:42:32 06 July 2025 : Page Load Extraction & Upload Page 
+18:42:32 06 July 2025 : Page Load Extraction & Upload Page Completed 
+18:42:32 06 July 2025 : Getting URL : /ExtractANDUpload.aspx 
+18:42:32 06 July 2025 : MyReferrer: http://localhost:50912/BRManualEntryTXN.aspx 
+18:42:32 06 July 2025 : Requested Menu Id : 7 
+18:42:32 06 July 2025 : Requested Menu Name : Extraction and Upload 
+18:42:32 06 July 2025 : GenerateMenu Ended Successfully 
+18:42:32 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+18:42:41 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+18:42:41 06 July 2025 : btnBrowseClick_Click for Getting files 
+18:42:41 06 July 2025 : Files Name & Path : C:\Equitassource\Equitassource\StarRecon\Files\ExcelUpload\direct\1C_WORLDLINE_25-06-2025.XLSX 
+18:42:41 06 July 2025 : Files Name & Path : C:\Equitassource\Equitassource\StarRecon\Files\Extraction\Files\direct\1C_WORLDLINE_25-06-2025.XLSX 
+18:42:41 06 July 2025 : Files Name & Path : C:\Equitassource\Equitassource\StarRecon\Files\ExcelUpload\direct\2C_WORLDLINE_25-06-2025.XLSX 
+18:42:41 06 July 2025 : Files Name & Path : C:\Equitassource\Equitassource\StarRecon\Files\Extraction\Files\direct\2C_WORLDLINE_25-06-2025.XLSX 
+18:42:41 06 July 2025 : Files Name & Path : C:\Equitassource\Equitassource\StarRecon\Files\ExcelUpload\direct\3C_WORLDLINE_25-06-2025.XLSX 
+18:42:41 06 July 2025 : Files Name & Path : C:\Equitassource\Equitassource\StarRecon\Files\Extraction\Files\direct\3C_WORLDLINE_25-06-2025.XLSX 
+18:42:41 06 July 2025 : Browse File->FileValidation->Identifier in FileName->Start 
+18:42:41 06 July 2025 : Files Name & Path : C:\Equitassource\Equitassource\StarRecon\Files\Extraction\Files\direct\ESFB_BANK_STATEMENT_25-JUN-2025.CSV 
+18:42:41 06 July 2025 : btnBrowseClick_Click Files saved Successfully 
+18:42:46 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+18:42:46 06 July 2025 : btnExtract_Click button clicked Extraction Process Started 
+18:42:46 06 July 2025 : Files Name & Path : 1C_WORLDLINE_25-06-2025.XLSX 
+18:42:46 06 July 2025 : Files Name & Path : 2C_WORLDLINE_25-06-2025.XLSX 
+18:42:46 06 July 2025 : Files Name & Path : 3C_WORLDLINE_25-06-2025.XLSX 
+18:42:47 06 July 2025 : Extraction->BL->Button Click Start 
+18:42:47 06 July 2025 : Extraction->BL->FileValidation->Start 
+18:42:47 06 July 2025 : Extraction->FileValidation->Query->Select A.FIN_ID, A.IP_CHECK_CYCLE,A.IP_CYCLE_STARTPOS,A.IP_CYCLE_END, ENTITY_ID,SOURCE_ID,DT_FILENAME_IN,DT_INPUT_FORMAT,DT_OUTPUT_FORMAT,DT_STARTPOS,DT_FLDPLACE,DT_DELIMETER,DT_REC_DESC,DT_IDENTIFIER,DT_CONTAIN_LINE,DT_READLINES_LIMIT,IP_FILENAME_IN,IP_FILE_IDENTIFIER,IP_STARTPOS,IP_LEN,IP_FLDPLACE,IP_DELIMETER,IP_REC_DESC,IP_CONTAIN_LINE,IP_READLINES_LIMIT,UPPER(REPLACE(IP_EXTENSION,'.','')) AS IP_EXTENSION,IP_CHECK_DB,IP_DB_NAME,IP_DB_FLD,UPPER(OP_FILE_IDENTIFIER) AS OP_FILE_IDENTIFIER,OP_STARTPOS,UPPER(REPLACE(OP_EXTENSION,'.','')) AS OP_EXTENSION,(Select TXN_VIEWER_FLAG from recon_entity where entity_id=a.entity_id and FIN_ID IN (SELECT FIN_ID FROM RECON_FINANCIAL WHERE FIN_ID='F2' OR PFIN_ID='F2')) as TXN_VIEWER_FLAG from RECON_ENTITY_FILE_CONFIG A WHERE A.FIN_ID IN (SELECT FIN_ID FROM RECON_FINANCIAL WHERE FIN_ID='F2' OR PFIN_ID='F2') GROUP BY A.FIN_ID,A.IP_CHECK_CYCLE,A.IP_CYCLE_STARTPOS,A.IP_CYCLE_END, ENTITY_ID,SOURCE_ID,DT_FILENAME_IN,DT_INPUT_FORMAT,DT_OUTPUT_FORMAT,DT_STARTPOS,DT_FLDPLACE,DT_DELIMETER,DT_REC_DESC,DT_IDENTIFIER,DT_CONTAIN_LINE,DT_READLINES_LIMIT,IP_FILENAME_IN,IP_FILE_IDENTIFIER,IP_STARTPOS,IP_LEN,IP_FLDPLACE,IP_DELIMETER,IP_REC_DESC,IP_CONTAIN_LINE,IP_READLINES_LIMIT, IP_EXTENSION,IP_CHECK_DB,IP_DB_NAME,IP_DB_FLD,OP_FILE_IDENTIFIER,OP_STARTPOS,OP_EXTENSION,entity_id 
+18:42:47 06 July 2025 : Extraction->FileValidation->Identifier in FileName->Start 
+18:43:01 06 July 2025 : Extraction->FileValidation->Identifier in FileContent->Start 
+18:43:02 06 July 2025 : Extraction: Button Click End 
+18:43:03 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+18:43:03 06 July 2025 : rblExtractUpload_SelectedIndexChanged button clicked :  
+18:43:05 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+18:43:05 06 July 2025 : btnUpload_Click button clicked Upload Process Started 
+18:43:12 06 July 2025 : Upload Process Completed 
+18:44:14 06 July 2025 : Default Page:- Check Password Expiry... 
+18:44:14 06 July 2025 : Default Page:- UpdateLoginDetails() Start... 
+18:44:14 06 July 2025 : Default Page:- UpdateLoginDetails() Completed... 
+18:44:14 06 July 2025 : Default PagePage Redirect to Recon page... 
+18:44:14 06 July 2025 : Default Page:- UpdateBrowserTab() Start... 
+18:44:14 06 July 2025 : Default Page:- UpdateBrowserTab() Completed... 
+18:44:15 06 July 2025 : Getting URL : /Recon.aspx 
+18:44:15 06 July 2025 : MyReferrer: http://localhost:50912/ 
+18:44:15 06 July 2025 : Requested Menu Id : 5 
+18:44:15 06 July 2025 : Requested Menu Name : Manage Profile 
+18:44:15 06 July 2025 : GenerateMenu Ended Successfully 
+18:44:15 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+18:44:20 06 July 2025 : Page Load Extraction & Upload Page 
+18:44:20 06 July 2025 : Page Load Extraction & Upload Page Completed 
+18:44:20 06 July 2025 : Getting URL : /ExtractANDUpload.aspx 
+18:44:20 06 July 2025 : MyReferrer: http://localhost:50912/Recon.aspx 
+18:44:20 06 July 2025 : Requested Menu Id : 7 
+18:44:20 06 July 2025 : Requested Menu Name : Extraction and Upload 
+18:44:20 06 July 2025 : GenerateMenu Ended Successfully 
+18:44:20 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+18:44:21 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+18:44:21 06 July 2025 : rblExtractUpload_SelectedIndexChanged button clicked :  
+18:44:31 06 July 2025 : Getting URL : /BRManualEntryTXN.aspx 
+18:44:31 06 July 2025 : MyReferrer: http://localhost:50912/ExtractANDUpload.aspx 
+18:44:31 06 July 2025 : Requested Menu Id : 344 
+18:44:31 06 July 2025 : Requested Menu Name : BR Manual Entry 
+18:44:31 06 July 2025 : GenerateMenu Ended Successfully 
+18:44:31 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+18:44:32 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+18:44:34 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+18:44:34 06 July 2025 : Manual EntryCalling BindEntityMergedNetwork():Query[SELECT DISTINCT FULL_FNAME as FULL_FNAME FROM RECON_RADIANT_TEMP_F2 WHERE FILE_IDENTIFIER='WORLDLI' and (status is null or status='Rejected') ORDER BY FULL_FNAME] 
+18:44:34 06 July 2025 : Manual Entry:- WORLDLINE() Query=SELECT DISTINCT FULL_FNAME as FULL_FNAME FROM RECON_RADIANT_TEMP_F2 WHERE FILE_IDENTIFIER='WORLDLI' and (status is null or status='Rejected') ORDER BY FULL_FNAME 
+18:44:34 06 July 2025 : Manual Entry:- WORLDLINE() in Datatable Completed... 
+18:44:36 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+18:44:36 06 July 2025 : Manual EntryCalling BindEntityMergedNetwork():Query[SELECT DISTINCT AC_NUM1 FROM RECON_RADIANT_TEMP_F2 WHERE FILE_IDENTIFIER='WORLDLI' AND FULL_FNAME='1C_WORLDLINE_25-06-2025.CSV' and status is null] 
+18:44:36 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query=SELECT DISTINCT AC_NUM1 FROM RECON_RADIANT_TEMP_F2 WHERE FILE_IDENTIFIER='WORLDLI' AND FULL_FNAME='1C_WORLDLINE_25-06-2025.CSV' and status is null 
+18:44:36 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+18:44:37 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+18:44:37 06 July 2025 : PROC_RADIANT_WL_CR_DATE is execution started  
+18:44:37 06 July 2025 : PROC_RADIANT_WL_CR_DATE is execution Completed  
+18:44:37 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+18:44:37 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+18:44:37 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+18:44:37 06 July 2025 : Manual EntryCalling BindEntityMergedNetwork():Query[] 
+18:44:37 06 July 2025 : Manual Entry:- BindStmtcreditdate() Query= 
+18:44:37 06 July 2025 : Manual Entry:- BindStmtcreditdate() in Datatable Completed... 
+18:44:38 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+18:44:38 06 July 2025 : Manual EntryCalling BindEntityMergedNetwork():Query[SELECT distinct case WHEN PAYMENT_MODE='UPI' THEN 'UPI' ELSE 'DEBIT AND OTHERS' END as PAYMENT_MODE FROM RECON_RADIANT_TEMP_F2 WHERE FILE_IDENTIFIER='WORLDLI' AND FULL_FNAME='1C_WORLDLINE_25-06-2025.CSV'] 
+18:44:38 06 July 2025 : Manual Entry:- RADIANT() Query=SELECT distinct case WHEN PAYMENT_MODE='UPI' THEN 'UPI' ELSE 'DEBIT AND OTHERS' END as PAYMENT_MODE FROM RECON_RADIANT_TEMP_F2 WHERE FILE_IDENTIFIER='WORLDLI' AND FULL_FNAME='1C_WORLDLINE_25-06-2025.CSV' 
+18:44:38 06 July 2025 : Manual Entry:- RADIANT() in Datatable Completed... 
+18:44:40 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+18:44:40 06 July 2025 : PROC_RADIANT_WL_CR_UNIQUEID is execution started  
+18:44:40 06 July 2025 : PROC_RADIANT_WL_CR_UNIQUEID is execution Completed  
+18:44:40 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+18:44:40 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+18:44:40 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+18:44:40 06 July 2025 : Manual EntryCalling BindEntityMergedNetwork():Query[] 
+18:44:40 06 July 2025 : Manual Entry:- BindStmtcreditdate() Query= 
+18:44:40 06 July 2025 : Manual Entry:- BindStmtcreditdate() in Datatable Completed... 
+18:44:42 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+18:44:42 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution started  
+18:44:42 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution Completed  
+18:44:42 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+18:44:42 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+18:44:42 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+18:44:42 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+18:44:42 06 July 2025 : Manual Entry:- Bindradiantamt() Query= 
+18:44:42 06 July 2025 : Manual Entry:- Bindradiantamt() in Datatable Completed... 
+18:44:42 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution started  
+18:44:42 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution Completed  
+18:44:42 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+18:44:42 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+18:44:42 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+18:44:42 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+18:44:42 06 July 2025 : Manual Entry:- Bindradiantamt() Query= 
+18:44:42 06 July 2025 : Manual Entry:- Bindradiantamt() in Datatable Completed... 
+18:44:42 06 July 2025 : PROC_RADIANT_WL_DIFFERENCE is execution started  
+18:44:42 06 July 2025 : PROC_RADIANT_WL_DIFFERENCE is execution Completed  
+18:44:42 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+18:44:42 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+18:44:42 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+18:45:25 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+18:45:25 06 July 2025 : PROC_RADIANT_WL_DIFFERENCE is execution started  
+18:45:25 06 July 2025 : PROC_RADIANT_WL_DIFFERENCE is execution Completed  
+18:45:25 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+18:45:25 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+18:45:25 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+18:45:25 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution started  
+18:45:25 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution Completed  
+18:45:25 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[INSERT INTO RECON_UPLOAD_MANUAL (TXN_UNIQUE_ID,FIN_ID,ENTITY_ID,TRANSACTION_ID,MANUAL_FILE_ID,MANUAL_STATUS,PAN,EPAN,HPAN,TXN_SETTLED_DATE,RESERVE_1,RESERVE_2,RESERVE_3,RESERVE_4,RESERVE_11,AC_NUM1,RESERVE_6,AMOUNT_SOURCE,TXN_DATE,RESERVE_10,NETWORK_NAME,REFNUM_2,REFNUM,RESERVE_5,RESERVE_9,RESERVE_7,RESERVE_8) VALUES (SEQ_TXN_UNIQUE_ID.NEXTVAL,'F2','E25','TRUPIUC9AC31CE172SUCCESS-87608620000001235224-JUN-2537886https://epayments.in.worldline.com/invoice/1ccb440f-bebc-4a03-b4af-7f3FEE','124','A','TRUPIUC9AC31CE172','PAID',NULL,'24-JUN-25','37886',NULL,'https://epayments.in.worldline.com/invoice/1ccb440f-bebc-4a03-b4af-7f3','FEE','DEVENDRA_BAGHEL','200000012352','dummyuser@example.com','-876086','24-JUN-25','UPI','Unified_Payment','FEE','SUCCESS','paid','1C_WORLDLINE_25-06-2025.CSV','1C_WORLDLINE_25-06-2025.CSV','1C_WORLDLINE_25-06-2025.CSV')] 
+18:45:25 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query=INSERT INTO RECON_UPLOAD_MANUAL (TXN_UNIQUE_ID,FIN_ID,ENTITY_ID,TRANSACTION_ID,MANUAL_FILE_ID,MANUAL_STATUS,PAN,EPAN,HPAN,TXN_SETTLED_DATE,RESERVE_1,RESERVE_2,RESERVE_3,RESERVE_4,RESERVE_11,AC_NUM1,RESERVE_6,AMOUNT_SOURCE,TXN_DATE,RESERVE_10,NETWORK_NAME,REFNUM_2,REFNUM,RESERVE_5,RESERVE_9,RESERVE_7,RESERVE_8) VALUES (SEQ_TXN_UNIQUE_ID.NEXTVAL,'F2','E25','TRUPIUC9AC31CE172SUCCESS-87608620000001235224-JUN-2537886https://epayments.in.worldline.com/invoice/1ccb440f-bebc-4a03-b4af-7f3FEE','124','A','TRUPIUC9AC31CE172','PAID',NULL,'24-JUN-25','37886',NULL,'https://epayments.in.worldline.com/invoice/1ccb440f-bebc-4a03-b4af-7f3','FEE','DEVENDRA_BAGHEL','200000012352','dummyuser@example.com','-876086','24-JUN-25','UPI','Unified_Payment','FEE','SUCCESS','paid','1C_WORLDLINE_25-06-2025.CSV','1C_WORLDLINE_25-06-2025.CSV','1C_WORLDLINE_25-06-2025.CSV') 
+18:45:25 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+20:37:50 06 July 2025 : PROC_RADIANT_WL_MANUAL_ENTRY is execution started  
+20:38:36 06 July 2025 : Default Page:- Check Password Expiry... 
+20:38:36 06 July 2025 : Default Page:- UpdateLoginDetails() Start... 
+20:38:36 06 July 2025 : Default Page:- UpdateLoginDetails() Completed... 
+20:38:36 06 July 2025 : Default PagePage Redirect to Recon page... 
+20:38:36 06 July 2025 : Default Page:- UpdateBrowserTab() Start... 
+20:38:36 06 July 2025 : Default Page:- UpdateBrowserTab() Completed... 
+20:38:36 06 July 2025 : Getting URL : /Recon.aspx 
+20:38:36 06 July 2025 : MyReferrer: http://localhost:50912/Default.aspx 
+20:38:36 06 July 2025 : Requested Menu Id : 5 
+20:38:36 06 July 2025 : Requested Menu Name : Manage Profile 
+20:38:36 06 July 2025 : GenerateMenu Ended Successfully 
+20:38:36 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+20:38:39 06 July 2025 : Page Load Extraction & Upload Page 
+20:38:39 06 July 2025 : Page Load Extraction & Upload Page Completed 
+20:38:39 06 July 2025 : Getting URL : /ExtractANDUpload.aspx 
+20:38:39 06 July 2025 : MyReferrer: http://localhost:50912/Recon.aspx 
+20:38:39 06 July 2025 : Requested Menu Id : 7 
+20:38:39 06 July 2025 : Requested Menu Name : Extraction and Upload 
+20:38:39 06 July 2025 : GenerateMenu Ended Successfully 
+20:38:39 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+20:38:50 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+20:38:50 06 July 2025 : btnBrowseClick_Click for Getting files 
+20:38:50 06 July 2025 : Files Name & Path : C:\Equitassource\Equitassource\StarRecon\Files\ExcelUpload\direct\1C_WORLDLINE_25-06-2025.XLSX 
+20:38:50 06 July 2025 : Files Name & Path : C:\Equitassource\Equitassource\StarRecon\Files\Extraction\Files\direct\1C_WORLDLINE_25-06-2025.XLSX 
+20:38:50 06 July 2025 : Browse File->FileValidation->Identifier in FileName->Start 
+20:38:50 06 July 2025 : Files Name & Path : C:\Equitassource\Equitassource\StarRecon\Files\Extraction\Files\direct\ESFB_BANK_STATEMENT_25-JUN-2025.CSV 
+20:38:50 06 July 2025 : btnBrowseClick_Click Files saved Successfully 
+20:39:10 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+20:39:10 06 July 2025 : btnExtract_Click button clicked Extraction Process Started 
+20:39:10 06 July 2025 : Files Name & Path : 1C_WORLDLINE_25-06-2025.XLSX 
+20:39:10 06 July 2025 : Extraction->BL->Button Click Start 
+20:39:10 06 July 2025 : Extraction->BL->FileValidation->Start 
+20:39:10 06 July 2025 : Extraction->FileValidation->Query->Select A.FIN_ID, A.IP_CHECK_CYCLE,A.IP_CYCLE_STARTPOS,A.IP_CYCLE_END, ENTITY_ID,SOURCE_ID,DT_FILENAME_IN,DT_INPUT_FORMAT,DT_OUTPUT_FORMAT,DT_STARTPOS,DT_FLDPLACE,DT_DELIMETER,DT_REC_DESC,DT_IDENTIFIER,DT_CONTAIN_LINE,DT_READLINES_LIMIT,IP_FILENAME_IN,IP_FILE_IDENTIFIER,IP_STARTPOS,IP_LEN,IP_FLDPLACE,IP_DELIMETER,IP_REC_DESC,IP_CONTAIN_LINE,IP_READLINES_LIMIT,UPPER(REPLACE(IP_EXTENSION,'.','')) AS IP_EXTENSION,IP_CHECK_DB,IP_DB_NAME,IP_DB_FLD,UPPER(OP_FILE_IDENTIFIER) AS OP_FILE_IDENTIFIER,OP_STARTPOS,UPPER(REPLACE(OP_EXTENSION,'.','')) AS OP_EXTENSION,(Select TXN_VIEWER_FLAG from recon_entity where entity_id=a.entity_id and FIN_ID IN (SELECT FIN_ID FROM RECON_FINANCIAL WHERE FIN_ID='F2' OR PFIN_ID='F2')) as TXN_VIEWER_FLAG from RECON_ENTITY_FILE_CONFIG A WHERE A.FIN_ID IN (SELECT FIN_ID FROM RECON_FINANCIAL WHERE FIN_ID='F2' OR PFIN_ID='F2') GROUP BY A.FIN_ID,A.IP_CHECK_CYCLE,A.IP_CYCLE_STARTPOS,A.IP_CYCLE_END, ENTITY_ID,SOURCE_ID,DT_FILENAME_IN,DT_INPUT_FORMAT,DT_OUTPUT_FORMAT,DT_STARTPOS,DT_FLDPLACE,DT_DELIMETER,DT_REC_DESC,DT_IDENTIFIER,DT_CONTAIN_LINE,DT_READLINES_LIMIT,IP_FILENAME_IN,IP_FILE_IDENTIFIER,IP_STARTPOS,IP_LEN,IP_FLDPLACE,IP_DELIMETER,IP_REC_DESC,IP_CONTAIN_LINE,IP_READLINES_LIMIT, IP_EXTENSION,IP_CHECK_DB,IP_DB_NAME,IP_DB_FLD,OP_FILE_IDENTIFIER,OP_STARTPOS,OP_EXTENSION,entity_id 
+20:39:10 06 July 2025 : Extraction->FileValidation->Identifier in FileName->Start 
+20:39:16 06 July 2025 : Extraction->FileValidation->Identifier in FileContent->Start 
+20:39:17 06 July 2025 : Extraction: Button Click End 
+20:39:21 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+20:39:21 06 July 2025 : rblExtractUpload_SelectedIndexChanged button clicked :  
+20:39:23 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+20:39:23 06 July 2025 : btnUpload_Click button clicked Upload Process Started 
+20:39:29 06 July 2025 : Upload Process Completed 
+20:42:49 06 July 2025 : Getting URL : /BRManualEntryTXN.aspx 
+20:42:49 06 July 2025 : MyReferrer: http://localhost:50912/ExtractANDUpload.aspx 
+20:42:49 06 July 2025 : Requested Menu Id : 344 
+20:42:49 06 July 2025 : Requested Menu Name : BR Manual Entry 
+20:42:49 06 July 2025 : GenerateMenu Ended Successfully 
+20:42:49 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+20:42:52 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+20:42:54 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+20:42:54 06 July 2025 : Manual EntryCalling BindEntityMergedNetwork():Query[SELECT DISTINCT FULL_FNAME as FULL_FNAME FROM RECON_RADIANT_TEMP_F2 WHERE FILE_IDENTIFIER='WORLDLI' and (status is null or status='Rejected') ORDER BY FULL_FNAME] 
+20:42:54 06 July 2025 : Manual Entry:- WORLDLINE() Query=SELECT DISTINCT FULL_FNAME as FULL_FNAME FROM RECON_RADIANT_TEMP_F2 WHERE FILE_IDENTIFIER='WORLDLI' and (status is null or status='Rejected') ORDER BY FULL_FNAME 
+20:42:54 06 July 2025 : Manual Entry:- WORLDLINE() in Datatable Completed... 
+20:42:56 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+20:42:56 06 July 2025 : Manual EntryCalling BindEntityMergedNetwork():Query[SELECT DISTINCT AC_NUM1 FROM RECON_RADIANT_TEMP_F2 WHERE FILE_IDENTIFIER='WORLDLI' AND FULL_FNAME='1C_WORLDLINE_25-06-2025.CSV' and status is null] 
+20:42:56 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query=SELECT DISTINCT AC_NUM1 FROM RECON_RADIANT_TEMP_F2 WHERE FILE_IDENTIFIER='WORLDLI' AND FULL_FNAME='1C_WORLDLINE_25-06-2025.CSV' and status is null 
+20:42:56 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+20:42:57 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+20:42:57 06 July 2025 : PROC_RADIANT_WL_CR_DATE is execution started  
+20:42:57 06 July 2025 : PROC_RADIANT_WL_CR_DATE is execution Completed  
+20:42:57 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+20:42:57 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+20:42:57 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+20:42:57 06 July 2025 : Manual EntryCalling BindEntityMergedNetwork():Query[] 
+20:42:57 06 July 2025 : Manual Entry:- BindStmtcreditdate() Query= 
+20:42:57 06 July 2025 : Manual Entry:- BindStmtcreditdate() in Datatable Completed... 
+20:42:59 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+20:42:59 06 July 2025 : Manual EntryCalling BindEntityMergedNetwork():Query[SELECT distinct case WHEN PAYMENT_MODE='UPI' THEN 'UPI' ELSE 'DEBIT AND OTHERS' END as PAYMENT_MODE FROM RECON_RADIANT_TEMP_F2 WHERE FILE_IDENTIFIER='WORLDLI' AND FULL_FNAME='1C_WORLDLINE_25-06-2025.CSV'] 
+20:42:59 06 July 2025 : Manual Entry:- RADIANT() Query=SELECT distinct case WHEN PAYMENT_MODE='UPI' THEN 'UPI' ELSE 'DEBIT AND OTHERS' END as PAYMENT_MODE FROM RECON_RADIANT_TEMP_F2 WHERE FILE_IDENTIFIER='WORLDLI' AND FULL_FNAME='1C_WORLDLINE_25-06-2025.CSV' 
+20:42:59 06 July 2025 : Manual Entry:- RADIANT() in Datatable Completed... 
+20:43:01 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+20:43:01 06 July 2025 : PROC_RADIANT_WL_CR_UNIQUEID is execution started  
+20:43:01 06 July 2025 : PROC_RADIANT_WL_CR_UNIQUEID is execution Completed  
+20:43:01 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+20:43:01 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+20:43:01 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+20:43:01 06 July 2025 : Manual EntryCalling BindEntityMergedNetwork():Query[] 
+20:43:01 06 July 2025 : Manual Entry:- BindStmtcreditdate() Query= 
+20:43:01 06 July 2025 : Manual Entry:- BindStmtcreditdate() in Datatable Completed... 
+20:43:03 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+20:43:03 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution started  
+20:43:03 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution Completed  
+20:43:03 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+20:43:03 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+20:43:03 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+20:43:03 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+20:43:03 06 July 2025 : Manual Entry:- Bindradiantamt() Query= 
+20:43:03 06 July 2025 : Manual Entry:- Bindradiantamt() in Datatable Completed... 
+20:43:03 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution started  
+20:43:03 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution Completed  
+20:43:03 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+20:43:03 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+20:43:03 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+20:43:03 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+20:43:03 06 July 2025 : Manual Entry:- Bindradiantamt() Query= 
+20:43:03 06 July 2025 : Manual Entry:- Bindradiantamt() in Datatable Completed... 
+20:43:03 06 July 2025 : PROC_RADIANT_WL_DIFFERENCE is execution started  
+20:43:03 06 July 2025 : PROC_RADIANT_WL_DIFFERENCE is execution Completed  
+20:43:03 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+20:43:03 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+20:43:03 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+20:43:17 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+20:43:17 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution started  
+20:43:17 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution Completed  
+20:43:17 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+20:43:17 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+20:43:17 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+20:43:17 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+20:43:17 06 July 2025 : Manual Entry:- Bindradiantamt() Query= 
+20:43:17 06 July 2025 : Manual Entry:- Bindradiantamt() in Datatable Completed... 
+20:43:17 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution started  
+20:43:17 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution Completed  
+20:43:17 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+20:43:17 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+20:43:17 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+20:43:17 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+20:43:17 06 July 2025 : Manual Entry:- Bindradiantamt() Query= 
+20:43:17 06 July 2025 : Manual Entry:- Bindradiantamt() in Datatable Completed... 
+20:43:17 06 July 2025 : PROC_RADIANT_WL_DIFFERENCE is execution started  
+20:43:17 06 July 2025 : PROC_RADIANT_WL_DIFFERENCE is execution Completed  
+20:43:17 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+20:43:17 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+20:43:17 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+20:43:20 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+20:43:20 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution started  
+20:43:20 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution Completed  
+20:43:20 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+20:43:20 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+20:43:20 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+20:43:20 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+20:43:20 06 July 2025 : Manual Entry:- Bindradiantamt() Query= 
+20:43:20 06 July 2025 : Manual Entry:- Bindradiantamt() in Datatable Completed... 
+20:43:20 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution started  
+20:43:20 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution Completed  
+20:43:20 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+20:43:20 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+20:43:20 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+20:43:20 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+20:43:20 06 July 2025 : Manual Entry:- Bindradiantamt() Query= 
+20:43:20 06 July 2025 : Manual Entry:- Bindradiantamt() in Datatable Completed... 
+20:43:20 06 July 2025 : PROC_RADIANT_WL_DIFFERENCE is execution started  
+20:43:20 06 July 2025 : PROC_RADIANT_WL_DIFFERENCE is execution Completed  
+20:43:20 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+20:43:20 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+20:43:20 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+20:43:23 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+20:43:23 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution started  
+20:43:23 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution Completed  
+20:43:23 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+20:43:23 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+20:43:23 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+20:43:23 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+20:43:23 06 July 2025 : Manual Entry:- Bindradiantamt() Query= 
+20:43:23 06 July 2025 : Manual Entry:- Bindradiantamt() in Datatable Completed... 
+20:43:23 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution started  
+20:43:23 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution Completed  
+20:43:23 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+20:43:23 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+20:43:23 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+20:43:23 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+20:43:23 06 July 2025 : Manual Entry:- Bindradiantamt() Query= 
+20:43:23 06 July 2025 : Manual Entry:- Bindradiantamt() in Datatable Completed... 
+20:43:23 06 July 2025 : PROC_RADIANT_WL_DIFFERENCE is execution started  
+20:43:23 06 July 2025 : PROC_RADIANT_WL_DIFFERENCE is execution Completed  
+20:43:23 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+20:43:23 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+20:43:23 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+20:44:45 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+20:44:45 06 July 2025 : PROC_RADIANT_WL_DIFFERENCE is execution started  
+20:44:45 06 July 2025 : PROC_RADIANT_WL_DIFFERENCE is execution Completed  
+20:44:45 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+20:44:45 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+20:44:45 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+20:44:45 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution started  
+20:44:45 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution Completed  
+20:44:45 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[INSERT INTO RECON_UPLOAD_MANUAL (TXN_UNIQUE_ID,FIN_ID,ENTITY_ID,TRANSACTION_ID,MANUAL_FILE_ID,MANUAL_STATUS,PAN,EPAN,HPAN,TXN_SETTLED_DATE,RESERVE_1,RESERVE_2,RESERVE_3,RESERVE_4,RESERVE_11,AC_NUM1,RESERVE_6,AMOUNT_SOURCE,TXN_DATE,RESERVE_10,NETWORK_NAME,REFNUM_2,REFNUM,RESERVE_5,RESERVE_9,RESERVE_7,RESERVE_8) VALUES (SEQ_TXN_UNIQUE_ID.NEXTVAL,'F2','E25','TRUPIUA93240AF3A2SUCCESS-87608620000001235224-JUN-25588https://epayments.in.worldline.com/invoice/12fbd431-24a3-47e6-88e5-18eFEE','124','A','TRUPIUA93240AF3A2','PAID',NULL,'24-JUN-25','588',NULL,'https://epayments.in.worldline.com/invoice/12fbd431-24a3-47e6-88e5-18e','FEE','SANKARALINGAM','200000012352','dummyuser@example.com','-876086','24-JUN-25','UPI','Unified_Payment','FEE','SUCCESS','paid','1C_WORLDLINE_25-06-2025.CSV','1C_WORLDLINE_25-06-2025.CSV','1C_WORLDLINE_25-06-2025.CSV')] 
+20:44:45 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query=INSERT INTO RECON_UPLOAD_MANUAL (TXN_UNIQUE_ID,FIN_ID,ENTITY_ID,TRANSACTION_ID,MANUAL_FILE_ID,MANUAL_STATUS,PAN,EPAN,HPAN,TXN_SETTLED_DATE,RESERVE_1,RESERVE_2,RESERVE_3,RESERVE_4,RESERVE_11,AC_NUM1,RESERVE_6,AMOUNT_SOURCE,TXN_DATE,RESERVE_10,NETWORK_NAME,REFNUM_2,REFNUM,RESERVE_5,RESERVE_9,RESERVE_7,RESERVE_8) VALUES (SEQ_TXN_UNIQUE_ID.NEXTVAL,'F2','E25','TRUPIUA93240AF3A2SUCCESS-87608620000001235224-JUN-25588https://epayments.in.worldline.com/invoice/12fbd431-24a3-47e6-88e5-18eFEE','124','A','TRUPIUA93240AF3A2','PAID',NULL,'24-JUN-25','588',NULL,'https://epayments.in.worldline.com/invoice/12fbd431-24a3-47e6-88e5-18e','FEE','SANKARALINGAM','200000012352','dummyuser@example.com','-876086','24-JUN-25','UPI','Unified_Payment','FEE','SUCCESS','paid','1C_WORLDLINE_25-06-2025.CSV','1C_WORLDLINE_25-06-2025.CSV','1C_WORLDLINE_25-06-2025.CSV') 
+20:44:45 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+20:49:53 06 July 2025 : PROC_RADIANT_WL_MANUAL_ENTRY is execution started  
+20:50:02 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution Completed  
+20:50:13 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+20:50:13 06 July 2025 : Manual EntryCalling BindEntityMergedNetwork():Query[SELECT DISTINCT FULL_FNAME as FULL_FNAME FROM RECON_RADIANT_TEMP_F2 WHERE FILE_IDENTIFIER='WORLDLI' and (status is null or status='Rejected') ORDER BY FULL_FNAME] 
+20:50:13 06 July 2025 : Manual Entry:- WORLDLINE() Query=SELECT DISTINCT FULL_FNAME as FULL_FNAME FROM RECON_RADIANT_TEMP_F2 WHERE FILE_IDENTIFIER='WORLDLI' and (status is null or status='Rejected') ORDER BY FULL_FNAME 
+20:50:13 06 July 2025 : Manual Entry:- WORLDLINE() in Datatable Completed... 
+20:50:17 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+20:50:17 06 July 2025 : Manual EntryCalling BindEntityMergedNetwork():Query[SELECT DISTINCT FULL_FNAME as FULL_FNAME FROM RECON_RADIANT_TEMP_F2 WHERE FILE_IDENTIFIER='' and (status is null or status='Rejected') ORDER BY FULL_FNAME] 
+20:50:17 06 July 2025 : Manual Entry:- WORLDLINE() Query=SELECT DISTINCT FULL_FNAME as FULL_FNAME FROM RECON_RADIANT_TEMP_F2 WHERE FILE_IDENTIFIER='' and (status is null or status='Rejected') ORDER BY FULL_FNAME 
+20:50:17 06 July 2025 : Manual Entry:- WORLDLINE() in Datatable Completed... 
+20:50:20 06 July 2025 : Page Load Extraction & Upload Page 
+20:50:20 06 July 2025 : Page Load Extraction & Upload Page Completed 
+20:50:20 06 July 2025 : Getting URL : /ExtractANDUpload.aspx 
+20:50:20 06 July 2025 : MyReferrer: http://localhost:50912/BRManualEntryTXN.aspx 
+20:50:20 06 July 2025 : Requested Menu Id : 7 
+20:50:20 06 July 2025 : Requested Menu Name : Extraction and Upload 
+20:50:20 06 July 2025 : GenerateMenu Ended Successfully 
+20:50:20 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+20:50:25 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+20:50:25 06 July 2025 : btnBrowseClick_Click for Getting files 
+20:50:25 06 July 2025 : Files Name & Path : C:\Equitassource\Equitassource\StarRecon\Files\ExcelUpload\direct\2C_WORLDLINE_25-06-2025.XLSX 
+20:50:25 06 July 2025 : Files Name & Path : C:\Equitassource\Equitassource\StarRecon\Files\Extraction\Files\direct\2C_WORLDLINE_25-06-2025.XLSX 
+20:50:25 06 July 2025 : btnBrowseClick_Click Files saved Successfully 
+20:50:29 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+20:50:29 06 July 2025 : btnExtract_Click button clicked Extraction Process Started 
+20:50:29 06 July 2025 : Files Name & Path : 2C_WORLDLINE_25-06-2025.XLSX 
+20:50:29 06 July 2025 : Extraction->BL->Button Click Start 
+20:50:29 06 July 2025 : Extraction->BL->FileValidation->Start 
+20:50:29 06 July 2025 : Extraction->FileValidation->Query->Select A.FIN_ID, A.IP_CHECK_CYCLE,A.IP_CYCLE_STARTPOS,A.IP_CYCLE_END, ENTITY_ID,SOURCE_ID,DT_FILENAME_IN,DT_INPUT_FORMAT,DT_OUTPUT_FORMAT,DT_STARTPOS,DT_FLDPLACE,DT_DELIMETER,DT_REC_DESC,DT_IDENTIFIER,DT_CONTAIN_LINE,DT_READLINES_LIMIT,IP_FILENAME_IN,IP_FILE_IDENTIFIER,IP_STARTPOS,IP_LEN,IP_FLDPLACE,IP_DELIMETER,IP_REC_DESC,IP_CONTAIN_LINE,IP_READLINES_LIMIT,UPPER(REPLACE(IP_EXTENSION,'.','')) AS IP_EXTENSION,IP_CHECK_DB,IP_DB_NAME,IP_DB_FLD,UPPER(OP_FILE_IDENTIFIER) AS OP_FILE_IDENTIFIER,OP_STARTPOS,UPPER(REPLACE(OP_EXTENSION,'.','')) AS OP_EXTENSION,(Select TXN_VIEWER_FLAG from recon_entity where entity_id=a.entity_id and FIN_ID IN (SELECT FIN_ID FROM RECON_FINANCIAL WHERE FIN_ID='F2' OR PFIN_ID='F2')) as TXN_VIEWER_FLAG from RECON_ENTITY_FILE_CONFIG A WHERE A.FIN_ID IN (SELECT FIN_ID FROM RECON_FINANCIAL WHERE FIN_ID='F2' OR PFIN_ID='F2') GROUP BY A.FIN_ID,A.IP_CHECK_CYCLE,A.IP_CYCLE_STARTPOS,A.IP_CYCLE_END, ENTITY_ID,SOURCE_ID,DT_FILENAME_IN,DT_INPUT_FORMAT,DT_OUTPUT_FORMAT,DT_STARTPOS,DT_FLDPLACE,DT_DELIMETER,DT_REC_DESC,DT_IDENTIFIER,DT_CONTAIN_LINE,DT_READLINES_LIMIT,IP_FILENAME_IN,IP_FILE_IDENTIFIER,IP_STARTPOS,IP_LEN,IP_FLDPLACE,IP_DELIMETER,IP_REC_DESC,IP_CONTAIN_LINE,IP_READLINES_LIMIT, IP_EXTENSION,IP_CHECK_DB,IP_DB_NAME,IP_DB_FLD,OP_FILE_IDENTIFIER,OP_STARTPOS,OP_EXTENSION,entity_id 
+20:50:29 06 July 2025 : Extraction->FileValidation->Identifier in FileName->Start 
+20:50:33 06 July 2025 : Extraction->FileValidation->Identifier in FileContent->Start 
+20:50:34 06 July 2025 : Extraction: Button Click End 
+20:51:29 06 July 2025 : Getting URL : /BRManualEntryTXN.aspx 
+20:51:29 06 July 2025 : MyReferrer: http://localhost:50912/ExtractANDUpload.aspx 
+20:51:29 06 July 2025 : Requested Menu Id : 344 
+20:51:29 06 July 2025 : Requested Menu Name : BR Manual Entry 
+20:51:29 06 July 2025 : GenerateMenu Ended Successfully 
+20:51:29 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+20:51:31 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+20:51:33 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+20:51:33 06 July 2025 : Manual EntryCalling BindEntityMergedNetwork():Query[SELECT DISTINCT FULL_FNAME as FULL_FNAME FROM RECON_RADIANT_TEMP_F2 WHERE FILE_IDENTIFIER='WORLDLI' and (status is null or status='Rejected') ORDER BY FULL_FNAME] 
+20:51:33 06 July 2025 : Manual Entry:- WORLDLINE() Query=SELECT DISTINCT FULL_FNAME as FULL_FNAME FROM RECON_RADIANT_TEMP_F2 WHERE FILE_IDENTIFIER='WORLDLI' and (status is null or status='Rejected') ORDER BY FULL_FNAME 
+20:51:33 06 July 2025 : Manual Entry:- WORLDLINE() in Datatable Completed... 
+20:51:39 06 July 2025 : Page Load Extraction & Upload Page 
+20:51:39 06 July 2025 : Page Load Extraction & Upload Page Completed 
+20:51:39 06 July 2025 : Getting URL : /ExtractANDUpload.aspx 
+20:51:39 06 July 2025 : MyReferrer: http://localhost:50912/BRManualEntryTXN.aspx 
+20:51:39 06 July 2025 : Requested Menu Id : 7 
+20:51:39 06 July 2025 : Requested Menu Name : Extraction and Upload 
+20:51:39 06 July 2025 : GenerateMenu Ended Successfully 
+20:51:39 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+20:51:40 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+20:51:40 06 July 2025 : rblExtractUpload_SelectedIndexChanged button clicked :  
+20:51:42 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+20:51:42 06 July 2025 : gvFiles_RowCommand start to View files for Extraction & Upload 
+20:51:42 06 July 2025 : Button ViewFile Click event. File Name : 2C_WORLDLINE_25-JUN-25.TXT 
+20:51:42 06 July 2025 : Button ViewFile Click event. File Name : C:\Equitassource\Equitassource\StarRecon\Files\Upload\Files\\direct\2C_WORLDLINE_25-JUN-25.TXT 
+20:51:42 06 July 2025 : Started to View Files 
+20:51:42 06 July 2025 : File View Path : C:\Equitassource\Equitassource\StarRecon\Files\Upload\Files\direct\2C_WORLDLINE_25-JUN-25.TXT 
+20:51:42 06 July 2025 : View Files Completed 
+20:51:42 06 July 2025 : Button ViewFile Click event Completed successfully...! 
+20:51:47 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+20:51:47 06 July 2025 : btnUpload_Click button clicked Upload Process Started 
+20:51:55 06 July 2025 : Upload Process Completed 
+20:52:01 06 July 2025 : Getting URL : /GL_Tally_Manual_Recon.aspx 
+20:52:01 06 July 2025 : MyReferrer: http://localhost:50912/ExtractANDUpload.aspx 
+20:52:01 06 July 2025 : Requested Menu Id : 482 
+20:52:01 06 July 2025 : Requested Menu Name : GL Tally Manual Recon 
+20:52:01 06 July 2025 : GenerateMenu Ended Successfully 
+20:52:01 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+20:52:14 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+20:52:21 06 July 2025 : Getting URL : /BRManualEntryTXN.aspx 
+20:52:21 06 July 2025 : MyReferrer: http://localhost:50912/GL_Tally_Manual_Recon.aspx 
+20:52:21 06 July 2025 : Requested Menu Id : 344 
+20:52:21 06 July 2025 : Requested Menu Name : BR Manual Entry 
+20:52:21 06 July 2025 : GenerateMenu Ended Successfully 
+20:52:21 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+20:52:23 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+20:52:26 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+20:52:26 06 July 2025 : Manual EntryCalling BindEntityMergedNetwork():Query[SELECT DISTINCT FULL_FNAME as FULL_FNAME FROM RECON_RADIANT_TEMP_F2 WHERE FILE_IDENTIFIER='WORLDLI' and (status is null or status='Rejected') ORDER BY FULL_FNAME] 
+20:52:26 06 July 2025 : Manual Entry:- WORLDLINE() Query=SELECT DISTINCT FULL_FNAME as FULL_FNAME FROM RECON_RADIANT_TEMP_F2 WHERE FILE_IDENTIFIER='WORLDLI' and (status is null or status='Rejected') ORDER BY FULL_FNAME 
+20:52:26 06 July 2025 : Manual Entry:- WORLDLINE() in Datatable Completed... 
+20:52:27 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+20:52:27 06 July 2025 : Manual EntryCalling BindEntityMergedNetwork():Query[SELECT DISTINCT AC_NUM1 FROM RECON_RADIANT_TEMP_F2 WHERE FILE_IDENTIFIER='WORLDLI' AND FULL_FNAME='2C_WORLDLINE_25-06-2025.CSV' and status is null] 
+20:52:27 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query=SELECT DISTINCT AC_NUM1 FROM RECON_RADIANT_TEMP_F2 WHERE FILE_IDENTIFIER='WORLDLI' AND FULL_FNAME='2C_WORLDLINE_25-06-2025.CSV' and status is null 
+20:52:27 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+20:52:29 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+20:52:29 06 July 2025 : Manual EntryCalling BindEntityMergedNetwork():Query[SELECT DISTINCT AC_NUM1 FROM RECON_RADIANT_TEMP_F2 WHERE FILE_IDENTIFIER='WORLDLI' AND FULL_FNAME='0' and status is null] 
+20:52:29 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query=SELECT DISTINCT AC_NUM1 FROM RECON_RADIANT_TEMP_F2 WHERE FILE_IDENTIFIER='WORLDLI' AND FULL_FNAME='0' and status is null 
+20:52:29 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+20:52:31 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+20:52:31 06 July 2025 : Manual EntryCalling BindEntityMergedNetwork():Query[SELECT DISTINCT AC_NUM1 FROM RECON_RADIANT_TEMP_F2 WHERE FILE_IDENTIFIER='WORLDLI' AND FULL_FNAME='2C_WORLDLINE_25-06-2025.CSV' and status is null] 
+20:52:31 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query=SELECT DISTINCT AC_NUM1 FROM RECON_RADIANT_TEMP_F2 WHERE FILE_IDENTIFIER='WORLDLI' AND FULL_FNAME='2C_WORLDLINE_25-06-2025.CSV' and status is null 
+20:52:31 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+20:52:32 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+20:52:32 06 July 2025 : PROC_RADIANT_WL_CR_DATE is execution started  
+20:52:32 06 July 2025 : PROC_RADIANT_WL_CR_DATE is execution Completed  
+20:52:32 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+20:52:32 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+20:52:32 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+20:52:32 06 July 2025 : Manual EntryCalling BindEntityMergedNetwork():Query[] 
+20:52:32 06 July 2025 : Manual Entry:- BindStmtcreditdate() Query= 
+20:52:32 06 July 2025 : Manual Entry:- BindStmtcreditdate() in Datatable Completed... 
+20:52:33 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+20:52:33 06 July 2025 : Manual EntryCalling BindEntityMergedNetwork():Query[SELECT distinct case WHEN PAYMENT_MODE='UPI' THEN 'UPI' ELSE 'DEBIT AND OTHERS' END as PAYMENT_MODE FROM RECON_RADIANT_TEMP_F2 WHERE FILE_IDENTIFIER='WORLDLI' AND FULL_FNAME='2C_WORLDLINE_25-06-2025.CSV'] 
+20:52:33 06 July 2025 : Manual Entry:- RADIANT() Query=SELECT distinct case WHEN PAYMENT_MODE='UPI' THEN 'UPI' ELSE 'DEBIT AND OTHERS' END as PAYMENT_MODE FROM RECON_RADIANT_TEMP_F2 WHERE FILE_IDENTIFIER='WORLDLI' AND FULL_FNAME='2C_WORLDLINE_25-06-2025.CSV' 
+20:52:33 06 July 2025 : Manual Entry:- RADIANT() in Datatable Completed... 
+20:52:35 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+20:52:35 06 July 2025 : PROC_RADIANT_WL_CR_UNIQUEID is execution started  
+20:52:35 06 July 2025 : PROC_RADIANT_WL_CR_UNIQUEID is execution Completed  
+20:52:35 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+20:52:35 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+20:52:35 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+20:52:35 06 July 2025 : Manual EntryCalling BindEntityMergedNetwork():Query[] 
+20:52:35 06 July 2025 : Manual Entry:- BindStmtcreditdate() Query= 
+20:52:35 06 July 2025 : Manual Entry:- BindStmtcreditdate() in Datatable Completed... 
+20:53:22 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+20:53:22 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution started  
+20:53:22 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution Completed  
+20:53:22 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+20:53:22 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+20:53:22 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+20:53:22 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+20:53:22 06 July 2025 : Manual Entry:- Bindradiantamt() Query= 
+20:53:22 06 July 2025 : Manual Entry:- Bindradiantamt() in Datatable Completed... 
+20:53:22 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution started  
+20:53:22 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution Completed  
+20:53:22 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+20:53:22 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+20:53:22 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+20:53:22 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+20:53:22 06 July 2025 : Manual Entry:- Bindradiantamt() Query= 
+20:53:22 06 July 2025 : Manual Entry:- Bindradiantamt() in Datatable Completed... 
+20:53:22 06 July 2025 : PROC_RADIANT_WL_DIFFERENCE is execution started  
+20:53:22 06 July 2025 : PROC_RADIANT_WL_DIFFERENCE is execution Completed  
+20:53:22 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+20:53:22 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+20:53:22 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+20:55:48 06 July 2025 : Getting URL : /BRManualEntryTXN.aspx 
+20:55:48 06 July 2025 : MyReferrer: http://localhost:50912/BRManualEntryTXN.aspx 
+20:55:48 06 July 2025 : Requested Menu Id : 344 
+20:55:48 06 July 2025 : Requested Menu Name : BR Manual Entry 
+20:55:48 06 July 2025 : GenerateMenu Ended Successfully 
+20:55:48 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+20:55:52 06 July 2025 : Page Load Extraction & Upload Page 
+20:55:52 06 July 2025 : Page Load Extraction & Upload Page Completed 
+20:55:52 06 July 2025 : Getting URL : /ExtractANDUpload.aspx 
+20:55:52 06 July 2025 : MyReferrer: http://localhost:50912/BRManualEntryTXN.aspx 
+20:55:52 06 July 2025 : Requested Menu Id : 7 
+20:55:52 06 July 2025 : Requested Menu Name : Extraction and Upload 
+20:55:52 06 July 2025 : GenerateMenu Ended Successfully 
+20:55:52 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+20:55:59 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+20:55:59 06 July 2025 : btnBrowseClick_Click for Getting files 
+20:55:59 06 July 2025 : Files Name & Path : C:\Equitassource\Equitassource\StarRecon\Files\ExcelUpload\direct\3C_WORLDLINE_25-06-2025.XLSX 
+20:55:59 06 July 2025 : Files Name & Path : C:\Equitassource\Equitassource\StarRecon\Files\Extraction\Files\direct\3C_WORLDLINE_25-06-2025.XLSX 
+20:55:59 06 July 2025 : btnBrowseClick_Click Files saved Successfully 
+20:56:36 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+20:56:36 06 July 2025 : btnExtract_Click button clicked Extraction Process Started 
+20:56:36 06 July 2025 : Files Name & Path : 3C_WORLDLINE_25-06-2025.XLSX 
+20:56:36 06 July 2025 : Extraction->BL->Button Click Start 
+20:56:36 06 July 2025 : Extraction->BL->FileValidation->Start 
+20:56:36 06 July 2025 : Extraction->FileValidation->Query->Select A.FIN_ID, A.IP_CHECK_CYCLE,A.IP_CYCLE_STARTPOS,A.IP_CYCLE_END, ENTITY_ID,SOURCE_ID,DT_FILENAME_IN,DT_INPUT_FORMAT,DT_OUTPUT_FORMAT,DT_STARTPOS,DT_FLDPLACE,DT_DELIMETER,DT_REC_DESC,DT_IDENTIFIER,DT_CONTAIN_LINE,DT_READLINES_LIMIT,IP_FILENAME_IN,IP_FILE_IDENTIFIER,IP_STARTPOS,IP_LEN,IP_FLDPLACE,IP_DELIMETER,IP_REC_DESC,IP_CONTAIN_LINE,IP_READLINES_LIMIT,UPPER(REPLACE(IP_EXTENSION,'.','')) AS IP_EXTENSION,IP_CHECK_DB,IP_DB_NAME,IP_DB_FLD,UPPER(OP_FILE_IDENTIFIER) AS OP_FILE_IDENTIFIER,OP_STARTPOS,UPPER(REPLACE(OP_EXTENSION,'.','')) AS OP_EXTENSION,(Select TXN_VIEWER_FLAG from recon_entity where entity_id=a.entity_id and FIN_ID IN (SELECT FIN_ID FROM RECON_FINANCIAL WHERE FIN_ID='F2' OR PFIN_ID='F2')) as TXN_VIEWER_FLAG from RECON_ENTITY_FILE_CONFIG A WHERE A.FIN_ID IN (SELECT FIN_ID FROM RECON_FINANCIAL WHERE FIN_ID='F2' OR PFIN_ID='F2') GROUP BY A.FIN_ID,A.IP_CHECK_CYCLE,A.IP_CYCLE_STARTPOS,A.IP_CYCLE_END, ENTITY_ID,SOURCE_ID,DT_FILENAME_IN,DT_INPUT_FORMAT,DT_OUTPUT_FORMAT,DT_STARTPOS,DT_FLDPLACE,DT_DELIMETER,DT_REC_DESC,DT_IDENTIFIER,DT_CONTAIN_LINE,DT_READLINES_LIMIT,IP_FILENAME_IN,IP_FILE_IDENTIFIER,IP_STARTPOS,IP_LEN,IP_FLDPLACE,IP_DELIMETER,IP_REC_DESC,IP_CONTAIN_LINE,IP_READLINES_LIMIT, IP_EXTENSION,IP_CHECK_DB,IP_DB_NAME,IP_DB_FLD,OP_FILE_IDENTIFIER,OP_STARTPOS,OP_EXTENSION,entity_id 
+20:56:37 06 July 2025 : Extraction->FileValidation->Identifier in FileName->Start 
+20:56:41 06 July 2025 : Extraction->FileValidation->Identifier in FileContent->Start 
+20:56:41 06 July 2025 : Extraction: Button Click End 
+20:57:57 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+20:57:57 06 July 2025 : rblExtractUpload_SelectedIndexChanged button clicked :  
+20:57:59 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+20:57:59 06 July 2025 : btnUpload_Click button clicked Upload Process Started 
+20:58:02 06 July 2025 : Upload Process Completed 
+20:58:55 06 July 2025 : Getting URL : /BRManualEntryTXN.aspx 
+20:58:55 06 July 2025 : MyReferrer: http://localhost:50912/ExtractANDUpload.aspx 
+20:58:55 06 July 2025 : Requested Menu Id : 344 
+20:58:55 06 July 2025 : Requested Menu Name : BR Manual Entry 
+20:58:55 06 July 2025 : GenerateMenu Ended Successfully 
+20:58:55 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+20:58:56 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+20:58:58 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+20:58:58 06 July 2025 : Manual EntryCalling BindEntityMergedNetwork():Query[SELECT DISTINCT FULL_FNAME as FULL_FNAME FROM RECON_RADIANT_TEMP_F2 WHERE FILE_IDENTIFIER='WORLDLI' and (status is null or status='Rejected') ORDER BY FULL_FNAME] 
+20:58:58 06 July 2025 : Manual Entry:- WORLDLINE() Query=SELECT DISTINCT FULL_FNAME as FULL_FNAME FROM RECON_RADIANT_TEMP_F2 WHERE FILE_IDENTIFIER='WORLDLI' and (status is null or status='Rejected') ORDER BY FULL_FNAME 
+20:58:58 06 July 2025 : Manual Entry:- WORLDLINE() in Datatable Completed... 
+20:59:00 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+20:59:00 06 July 2025 : Manual EntryCalling BindEntityMergedNetwork():Query[SELECT DISTINCT AC_NUM1 FROM RECON_RADIANT_TEMP_F2 WHERE FILE_IDENTIFIER='WORLDLI' AND FULL_FNAME='3C_WORLDLINE_25-06-2025.CSV' and status is null] 
+20:59:00 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query=SELECT DISTINCT AC_NUM1 FROM RECON_RADIANT_TEMP_F2 WHERE FILE_IDENTIFIER='WORLDLI' AND FULL_FNAME='3C_WORLDLINE_25-06-2025.CSV' and status is null 
+20:59:00 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+20:59:02 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+20:59:02 06 July 2025 : PROC_RADIANT_WL_CR_DATE is execution started  
+20:59:02 06 July 2025 : PROC_RADIANT_WL_CR_DATE is execution Completed  
+20:59:02 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+20:59:02 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+20:59:02 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+20:59:02 06 July 2025 : Manual EntryCalling BindEntityMergedNetwork():Query[] 
+20:59:02 06 July 2025 : Manual Entry:- BindStmtcreditdate() Query= 
+20:59:02 06 July 2025 : Manual Entry:- BindStmtcreditdate() in Datatable Completed... 
+20:59:04 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+20:59:04 06 July 2025 : Manual EntryCalling BindEntityMergedNetwork():Query[SELECT distinct case WHEN PAYMENT_MODE='UPI' THEN 'UPI' ELSE 'DEBIT AND OTHERS' END as PAYMENT_MODE FROM RECON_RADIANT_TEMP_F2 WHERE FILE_IDENTIFIER='WORLDLI' AND FULL_FNAME='3C_WORLDLINE_25-06-2025.CSV'] 
+20:59:04 06 July 2025 : Manual Entry:- RADIANT() Query=SELECT distinct case WHEN PAYMENT_MODE='UPI' THEN 'UPI' ELSE 'DEBIT AND OTHERS' END as PAYMENT_MODE FROM RECON_RADIANT_TEMP_F2 WHERE FILE_IDENTIFIER='WORLDLI' AND FULL_FNAME='3C_WORLDLINE_25-06-2025.CSV' 
+20:59:04 06 July 2025 : Manual Entry:- RADIANT() in Datatable Completed... 
+20:59:05 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+20:59:05 06 July 2025 : PROC_RADIANT_WL_CR_UNIQUEID is execution started  
+20:59:05 06 July 2025 : PROC_RADIANT_WL_CR_UNIQUEID is execution Completed  
+20:59:05 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+20:59:05 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+20:59:05 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+20:59:05 06 July 2025 : Manual EntryCalling BindEntityMergedNetwork():Query[] 
+20:59:05 06 July 2025 : Manual Entry:- BindStmtcreditdate() Query= 
+20:59:05 06 July 2025 : Manual Entry:- BindStmtcreditdate() in Datatable Completed... 
+20:59:07 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+20:59:07 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution started  
+20:59:07 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution Completed  
+20:59:07 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+20:59:07 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+20:59:07 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+20:59:07 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+20:59:07 06 July 2025 : Manual Entry:- Bindradiantamt() Query= 
+20:59:07 06 July 2025 : Manual Entry:- Bindradiantamt() in Datatable Completed... 
+20:59:07 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution started  
+20:59:07 06 July 2025 : PROC_RADIANT_WL_ENTRY is execution Completed  
+20:59:07 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+20:59:07 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+20:59:07 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+20:59:07 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+20:59:07 06 July 2025 : Manual Entry:- Bindradiantamt() Query= 
+20:59:07 06 July 2025 : Manual Entry:- Bindradiantamt() in Datatable Completed... 
+20:59:07 06 July 2025 : PROC_RADIANT_WL_DIFFERENCE is execution started  
+20:59:07 06 July 2025 : PROC_RADIANT_WL_DIFFERENCE is execution Completed  
+20:59:07 06 July 2025 : Manual EntryCalling BindStmtOpenClose():Query[] 
+20:59:07 06 July 2025 : Manual Entry:- BindStmtOpenClose() Query= 
+20:59:07 06 July 2025 : Manual Entry:- BindStmtOpenClose() in Datatable Completed... 
+21:00:30 06 July 2025 : Page Load Extraction & Upload Page 
+21:00:30 06 July 2025 : Page Load Extraction & Upload Page Completed 
+21:00:30 06 July 2025 : Getting URL : /ExtractANDUpload.aspx 
+21:00:30 06 July 2025 : MyReferrer: http://localhost:50912/BRManualEntryTXN.aspx 
+21:00:30 06 July 2025 : Requested Menu Id : 7 
+21:00:30 06 July 2025 : Requested Menu Name : Extraction and Upload 
+21:00:30 06 July 2025 : GenerateMenu Ended Successfully 
+21:00:30 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+21:00:59 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+21:00:59 06 July 2025 : btnBrowseClick_Click for Getting files 
+21:00:59 06 July 2025 : Files Name & Path : C:\Equitassource\Equitassource\StarRecon\Files\ExcelUpload\direct\1C_RADIANT_SME_25-06-2025.XLSX 
+21:00:59 06 July 2025 : Files Name & Path : C:\Equitassource\Equitassource\StarRecon\Files\Extraction\Files\direct\1C_RADIANT_SME_25-06-2025.XLSX 
+21:00:59 06 July 2025 : Files Name & Path : C:\Equitassource\Equitassource\StarRecon\Files\ExcelUpload\direct\1C_RADIANT_VF_25-06-2025.XLSX 
+21:00:59 06 July 2025 : Files Name & Path : C:\Equitassource\Equitassource\StarRecon\Files\Extraction\Files\direct\1C_RADIANT_VF_25-06-2025.XLSX 
+21:00:59 06 July 2025 : Browse File->FileValidation->Identifier in FileName->Start 
+21:00:59 06 July 2025 : Files Name & Path : C:\Equitassource\Equitassource\StarRecon\Files\Extraction\Files\direct\ENCOLLECT_DAILY_REPORT_RETAIL_25-06-2025.CSV 
+21:01:00 06 July 2025 : Browse File->FileValidation->Identifier in FileName->Start 
+21:01:00 06 July 2025 : Files Name & Path : C:\Equitassource\Equitassource\StarRecon\Files\Extraction\Files\direct\ENCOLLECT_DAILY_REPORT_VF_25-06-2025.CSV 
+21:01:00 06 July 2025 : Browse File->FileValidation->Identifier in FileName->Start 
+21:01:00 06 July 2025 : Files Name & Path : C:\Equitassource\Equitassource\StarRecon\Files\Extraction\Files\direct\GL_DUMP_NEW_RPRT_25-JUN-2025.CSV 
+21:01:00 06 July 2025 : Browse File->FileValidation->Identifier in FileName->Start 
+21:01:00 06 July 2025 : Files Name & Path : C:\Equitassource\Equitassource\StarRecon\Files\Extraction\Files\direct\NEFT_DAILY_REPORT_25-06-2025.CSV 
+21:01:00 06 July 2025 : btnBrowseClick_Click Files saved Successfully 
+21:01:07 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+21:01:07 06 July 2025 : btnExtract_Click button clicked Extraction Process Started 
+21:01:07 06 July 2025 : Files Name & Path : 1C_RADIANT_SME_25-06-2025.XLSX 
+21:01:07 06 July 2025 : Files Name & Path : 1C_RADIANT_VF_25-06-2025.XLSX 
+21:01:10 06 July 2025 : Extraction->BL->Button Click Start 
+21:01:10 06 July 2025 : Extraction->BL->FileValidation->Start 
+21:01:10 06 July 2025 : Extraction->FileValidation->Query->Select A.FIN_ID, A.IP_CHECK_CYCLE,A.IP_CYCLE_STARTPOS,A.IP_CYCLE_END, ENTITY_ID,SOURCE_ID,DT_FILENAME_IN,DT_INPUT_FORMAT,DT_OUTPUT_FORMAT,DT_STARTPOS,DT_FLDPLACE,DT_DELIMETER,DT_REC_DESC,DT_IDENTIFIER,DT_CONTAIN_LINE,DT_READLINES_LIMIT,IP_FILENAME_IN,IP_FILE_IDENTIFIER,IP_STARTPOS,IP_LEN,IP_FLDPLACE,IP_DELIMETER,IP_REC_DESC,IP_CONTAIN_LINE,IP_READLINES_LIMIT,UPPER(REPLACE(IP_EXTENSION,'.','')) AS IP_EXTENSION,IP_CHECK_DB,IP_DB_NAME,IP_DB_FLD,UPPER(OP_FILE_IDENTIFIER) AS OP_FILE_IDENTIFIER,OP_STARTPOS,UPPER(REPLACE(OP_EXTENSION,'.','')) AS OP_EXTENSION,(Select TXN_VIEWER_FLAG from recon_entity where entity_id=a.entity_id and FIN_ID IN (SELECT FIN_ID FROM RECON_FINANCIAL WHERE FIN_ID='F2' OR PFIN_ID='F2')) as TXN_VIEWER_FLAG from RECON_ENTITY_FILE_CONFIG A WHERE A.FIN_ID IN (SELECT FIN_ID FROM RECON_FINANCIAL WHERE FIN_ID='F2' OR PFIN_ID='F2') GROUP BY A.FIN_ID,A.IP_CHECK_CYCLE,A.IP_CYCLE_STARTPOS,A.IP_CYCLE_END, ENTITY_ID,SOURCE_ID,DT_FILENAME_IN,DT_INPUT_FORMAT,DT_OUTPUT_FORMAT,DT_STARTPOS,DT_FLDPLACE,DT_DELIMETER,DT_REC_DESC,DT_IDENTIFIER,DT_CONTAIN_LINE,DT_READLINES_LIMIT,IP_FILENAME_IN,IP_FILE_IDENTIFIER,IP_STARTPOS,IP_LEN,IP_FLDPLACE,IP_DELIMETER,IP_REC_DESC,IP_CONTAIN_LINE,IP_READLINES_LIMIT, IP_EXTENSION,IP_CHECK_DB,IP_DB_NAME,IP_DB_FLD,OP_FILE_IDENTIFIER,OP_STARTPOS,OP_EXTENSION,entity_id 
+21:01:10 06 July 2025 : Extraction->FileValidation->Identifier in FileName->Start 
+21:01:17 06 July 2025 : Extraction->FileValidation->Identifier in FileContent->Start 
+21:01:19 06 July 2025 : Extraction: Button Click End 
+21:04:38 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+21:04:38 06 July 2025 : rblExtractUpload_SelectedIndexChanged button clicked :  
+21:04:40 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+21:04:40 06 July 2025 : btnUpload_Click button clicked Upload Process Started 
+21:04:56 06 July 2025 : Upload Process Completed 
+21:04:57 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+21:04:57 06 July 2025 : btnUpload_Click button clicked Upload Process Started 
+21:04:58 06 July 2025 : Upload Process Completed 
+21:05:33 06 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 10-07-2025...! 
+21:05:33 06 July 2025 : rblExtractUpload_SelectedIndexChanged button clicked :  

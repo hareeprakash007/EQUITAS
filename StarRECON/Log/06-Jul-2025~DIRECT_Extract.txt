@@ -1,0 +1,111 @@
+15:24:51 06 July 2025 : File No. [1]:=> File Name: 1C_WORLDLINE_25-06-2025.CSV 
+15:24:51 06 July 2025 : File No. [1]:=> File Detail: File ID: 124; Entity ID: E25; Output file name: 1C_WORLDLINE_25-JUN-25.TXT; File Date: 25-Jun-25; Fin ID: F2 
+15:24:51 06 July 2025 : File No. [2]:=> File Name: 2C_WORLDLINE_25-06-2025.CSV 
+15:24:51 06 July 2025 : File No. [2]:=> File Detail: File ID: 124; Entity ID: E25; Output file name: 2C_WORLDLINE_25-JUN-25.TXT; File Date: 25-Jun-25; Fin ID: F2 
+15:24:51 06 July 2025 : File No. [3]:=> File Name: 3C_WORLDLINE_25-06-2025.CSV 
+15:24:51 06 July 2025 : File No. [3]:=> File Detail: File ID: 124; Entity ID: E25; Output file name: 3C_WORLDLINE_25-JUN-25.TXT; File Date: 25-Jun-25; Fin ID: F2 
+15:24:51 06 July 2025 : File No. [4]:=> File Name: ENCOLLECT_DAILY_REPORT_RETAIL_25-06-2025.CSV 
+15:24:51 06 July 2025 : File No. [4]:=> File Detail: File ID: 98; Entity ID: E24; Output file name: ENCOLLECT_RT25-JUN-25.TXT; File Date: 25-Jun-25; Fin ID: F2 
+15:24:51 06 July 2025 : File No. [5]:=> File Name: ENCOLLECT_DAILY_REPORT_VF_25-06-2025.CSV 
+15:24:51 06 July 2025 : File No. [5]:=> File Detail: File ID: 98; Entity ID: E24; Output file name: ENCOLLECT_VF25-JUN-25.TXT; File Date: 25-Jun-25; Fin ID: F2 
+15:24:51 06 July 2025 : File No. [6]:=> File Name: ESFB_BANK_STATEMENT_25-JUN-2025.CSV 
+15:24:51 06 July 2025 : File No. [6]:=> File Detail: File ID: 97; Entity ID: E25; Output file name: BANKSTMT25-JUN-25.TXT; File Date: 25-Jun-25; Fin ID: F2 
+15:24:51 06 July 2025 : File No. [7]:=> File Name: GL_DUMP_NEW_RPRT_25-JUN-2025.CSV 
+15:24:51 06 July 2025 : File No. [7]:=> File Detail: File ID: 107; Entity ID: E26; Output file name: EQTSGL25-JUN-25.TXT; File Date: 25-Jun-25; Fin ID: F2 
+15:24:51 06 July 2025 : File No. [8]:=> File Name: NEFT_DAILY_REPORT_25-06-2025.CSV 
+15:24:51 06 July 2025 : File No. [8]:=> File Detail: File ID: 108; Entity ID: E24; Output file name: BRNEFT25-JUN-25.TXT; File Date: 25-Jun-25; Fin ID: F2 
+15:24:51 06 July 2025 : File No [1]: Mode of transaction >> TXNMODE : 1 
+15:24:51 06 July 2025 : File No [2]: Mode of transaction >> TXNMODE : 1 
+15:24:51 06 July 2025 : File No [8]: Mode of transaction >> TXNMODE : 1 
+15:24:51 06 July 2025 : File No [2]: Extract_SLST_VariableLine Parsing is completed : D:\Equitassource\StarRecon\Files\Extraction\Files\direct\2C_WORLDLINE_25-06-2025.CSV 
+15:24:51 06 July 2025 : File No [2]: TotalRecordCount : 8 
+15:24:51 06 July 2025 : File No [2]: ExtractedRecordCount : 8 
+15:24:51 06 July 2025 : File No [2]: RejectedRecordCount : 0 
+15:24:51 06 July 2025 : File No [8]: Extract_SLST_VariableLine Parsing is completed : D:\Equitassource\StarRecon\Files\Extraction\Files\direct\NEFT_DAILY_REPORT_25-06-2025.CSV 
+15:24:51 06 July 2025 : File No [8]: TotalRecordCount : 6 
+15:24:51 06 July 2025 : File No [8]: ExtractedRecordCount : 5 
+15:24:51 06 July 2025 : File No [8]: RejectedRecordCount : 1 
+15:24:51 06 July 2025 : File No [1]: Extract_SLST_VariableLine Parsing is completed : D:\Equitassource\StarRecon\Files\Extraction\Files\direct\1C_WORLDLINE_25-06-2025.CSV 
+15:24:51 06 July 2025 : File No [1]: TotalRecordCount : 578 
+15:24:51 06 July 2025 : File No [1]: ExtractedRecordCount : 578 
+15:24:51 06 July 2025 : File No [1]: RejectedRecordCount : 0 
+15:24:52 06 July 2025 : File No [3]: Mode of transaction >> TXNMODE : 1 
+15:24:52 06 July 2025 : File No [7]: Mode of transaction >> TXNMODE : 1 
+15:24:52 06 July 2025 : File No [4]: Mode of transaction >> TXNMODE : 1 
+15:24:52 06 July 2025 : File No [3]: Extract_SLST_VariableLine Parsing is completed : D:\Equitassource\StarRecon\Files\Extraction\Files\direct\3C_WORLDLINE_25-06-2025.CSV 
+15:24:52 06 July 2025 : File No [3]: TotalRecordCount : 522 
+15:24:52 06 July 2025 : File No [3]: ExtractedRecordCount : 522 
+15:24:52 06 July 2025 : File No [3]: RejectedRecordCount : 0 
+15:24:52 06 July 2025 : File No [5]: Mode of transaction >> TXNMODE : 1 
+15:24:52 06 July 2025 : File No [5]: Extract_SLST_VariableLine Parsing is completed : D:\Equitassource\StarRecon\Files\Extraction\Files\direct\ENCOLLECT_DAILY_REPORT_VF_25-06-2025.CSV 
+15:24:52 06 July 2025 : File No [5]: TotalRecordCount : 1293 
+15:24:52 06 July 2025 : File No [5]: ExtractedRecordCount : 1292 
+15:24:52 06 July 2025 : File No [5]: RejectedRecordCount : 1 
+15:24:52 06 July 2025 : File No [6]: Mode of transaction >> TXNMODE : 1 
+15:24:52 06 July 2025 : File No [4]: Extract_SLST_VariableLine Parsing is completed : D:\Equitassource\StarRecon\Files\Extraction\Files\direct\ENCOLLECT_DAILY_REPORT_RETAIL_25-06-2025.CSV 
+15:24:52 06 July 2025 : File No [4]: TotalRecordCount : 3727 
+15:24:52 06 July 2025 : File No [4]: ExtractedRecordCount : 3726 
+15:24:52 06 July 2025 : File No [4]: RejectedRecordCount : 1 
+15:24:52 06 July 2025 : File No [6]: Extract_SLST_VariableLine Parsing is completed : D:\Equitassource\StarRecon\Files\Extraction\Files\direct\ESFB_BANK_STATEMENT_25-JUN-2025.CSV 
+15:24:52 06 July 2025 : File No [6]: TotalRecordCount : 2579 
+15:24:52 06 July 2025 : File No [6]: ExtractedRecordCount : 2578 
+15:24:52 06 July 2025 : File No [6]: RejectedRecordCount : 1 
+15:29:53 06 July 2025 : File No. [1]:=> File Name: 1C_WORLDLINE_25-06-2025.CSV 
+15:29:53 06 July 2025 : File No. [1]:=> File Detail: File ID: 124; Entity ID: E25; Output file name: 1C_WORLDLINE_25-JUN-25.TXT; File Date: 25-Jun-25; Fin ID: F2 
+15:48:05 06 July 2025 : File No. [1]:=> File Name: 1C_WORLDLINE_25-06-2025.CSV 
+15:48:05 06 July 2025 : File No. [1]:=> File Detail: File ID: 124; Entity ID: E25; Output file name: 1C_WORLDLINE_25-JUN-25.TXT; File Date: 25-Jun-25; Fin ID: F2 
+16:30:32 06 July 2025 : File No. [1]:=> File Name: 1C_WORLDLINE_25-06-2025.CSV 
+16:30:32 06 July 2025 : File No. [1]:=> File Detail: File ID: 124; Entity ID: E25; Output file name: 1C_WORLDLINE_25-JUN-25.TXT; File Date: 25-Jun-25; Fin ID: F2 
+16:30:32 06 July 2025 : File No. [2]:=> File Name: ESFB_BANK_STATEMENT_25-JUN-2025.CSV 
+16:30:32 06 July 2025 : File No. [2]:=> File Detail: File ID: 97; Entity ID: E25; Output file name: BANKSTMT25-JUN-25.TXT; File Date: 25-Jun-25; Fin ID: F2 
+17:31:20 06 July 2025 : File No. [1]:=> File Name: 1C_WORLDLINE_25-06-2025.CSV 
+17:31:20 06 July 2025 : File No. [1]:=> File Detail: File ID: 124; Entity ID: E25; Output file name: 1C_WORLDLINE_25-JUN-25.TXT; File Date: 25-Jun-25; Fin ID: F2 
+17:31:20 06 July 2025 : File No. [2]:=> File Name: ESFB_BANK_STATEMENT_25-JUN-2025.CSV 
+17:31:20 06 July 2025 : File No. [2]:=> File Detail: File ID: 97; Entity ID: E25; Output file name: BANKSTMT25-JUN-25.TXT; File Date: 25-Jun-25; Fin ID: F2 
+18:13:50 06 July 2025 : File No. [1]:=> File Name: 1C_WORLDLINE_25-06-2025.CSV 
+18:13:50 06 July 2025 : File No. [1]:=> File Detail: File ID: 124; Entity ID: E25; Output file name: 1C_WORLDLINE_25-JUN-25.TXT; File Date: 25-Jun-25; Fin ID: F2 
+18:13:50 06 July 2025 : File No. [2]:=> File Name: ESFB_BANK_STATEMENT_25-JUN-2025.CSV 
+18:13:50 06 July 2025 : File No. [2]:=> File Detail: File ID: 97; Entity ID: E25; Output file name: BANKSTMT25-JUN-25.TXT; File Date: 25-Jun-25; Fin ID: F2 
+18:37:57 06 July 2025 : File No. [1]:=> File Name: 1C_WORLDLINE_25-06-2025.CSV 
+18:37:57 06 July 2025 : File No. [1]:=> File Detail: File ID: 124; Entity ID: E25; Output file name: 1C_WORLDLINE_25-JUN-25.TXT; File Date: 25-Jun-25; Fin ID: F2 
+18:37:57 06 July 2025 : File No. [2]:=> File Name: ESFB_BANK_STATEMENT_25-JUN-2025.CSV 
+18:37:57 06 July 2025 : File No. [2]:=> File Detail: File ID: 97; Entity ID: E25; Output file name: BANKSTMT25-JUN-25.TXT; File Date: 25-Jun-25; Fin ID: F2 
+18:43:01 06 July 2025 : File No. [1]:=> File Name: 1C_WORLDLINE_25-06-2025.CSV 
+18:43:01 06 July 2025 : File No. [1]:=> File Detail: File ID: 124; Entity ID: E25; Output file name: 1C_WORLDLINE_25-JUN-25.TXT; File Date: 25-Jun-25; Fin ID: F2 
+18:43:01 06 July 2025 : File No. [2]:=> File Name: 2C_WORLDLINE_25-06-2025.CSV 
+18:43:01 06 July 2025 : File No. [2]:=> File Detail: File ID: 124; Entity ID: E25; Output file name: 2C_WORLDLINE_25-JUN-25.TXT; File Date: 25-Jun-25; Fin ID: F2 
+18:43:01 06 July 2025 : File No. [3]:=> File Name: 3C_WORLDLINE_25-06-2025.CSV 
+18:43:01 06 July 2025 : File No. [3]:=> File Detail: File ID: 124; Entity ID: E25; Output file name: 3C_WORLDLINE_25-JUN-25.TXT; File Date: 25-Jun-25; Fin ID: F2 
+18:43:01 06 July 2025 : File No. [4]:=> File Name: ESFB_BANK_STATEMENT_25-JUN-2025.CSV 
+18:43:01 06 July 2025 : File No. [4]:=> File Detail: File ID: 97; Entity ID: E25; Output file name: BANKSTMT25-JUN-25.TXT; File Date: 25-Jun-25; Fin ID: F2 
+20:39:16 06 July 2025 : File No. [1]:=> File Name: 1C_WORLDLINE_25-06-2025.CSV 
+20:39:16 06 July 2025 : File No. [1]:=> File Detail: File ID: 124; Entity ID: E25; Output file name: 1C_WORLDLINE_25-JUN-25.TXT; File Date: 25-Jun-25; Fin ID: F2 
+20:39:16 06 July 2025 : File No. [2]:=> File Name: ESFB_BANK_STATEMENT_25-JUN-2025.CSV 
+20:39:16 06 July 2025 : File No. [2]:=> File Detail: File ID: 97; Entity ID: E25; Output file name: BANKSTMT25-JUN-25.TXT; File Date: 25-Jun-25; Fin ID: F2 
+20:50:33 06 July 2025 : File No. [1]:=> File Name: 2C_WORLDLINE_25-06-2025.CSV 
+20:50:33 06 July 2025 : File No. [1]:=> File Detail: File ID: 124; Entity ID: E25; Output file name: 2C_WORLDLINE_25-JUN-25.TXT; File Date: 25-Jun-25; Fin ID: F2 
+20:56:41 06 July 2025 : File No. [1]:=> File Name: 3C_WORLDLINE_25-06-2025.CSV 
+20:56:41 06 July 2025 : File No. [1]:=> File Detail: File ID: 124; Entity ID: E25; Output file name: 3C_WORLDLINE_25-JUN-25.TXT; File Date: 25-Jun-25; Fin ID: F2 
+21:01:17 06 July 2025 : File No. [1]:=> File Name: 1C_RADIANT_SME_25-06-2025.CSV 
+21:01:17 06 July 2025 : File No. [1]:=> File Detail: File ID: 123; Entity ID: E25; Output file name: 1C_RADIANT_SME_25-JUN-25.TXT; File Date: 25-Jun-25; Fin ID: F2 
+21:01:17 06 July 2025 : File No. [2]:=> File Name: 1C_RADIANT_VF_25-06-2025.CSV 
+21:01:17 06 July 2025 : File No. [2]:=> File Detail: File ID: 123; Entity ID: E25; Output file name: 1C_RADIANT_VF_25-JUN-25.TXT; File Date: 25-Jun-25; Fin ID: F2 
+21:01:17 06 July 2025 : File No. [3]:=> File Name: ENCOLLECT_DAILY_REPORT_RETAIL_25-06-2025.CSV 
+21:01:17 06 July 2025 : File No. [3]:=> File Detail: File ID: 98; Entity ID: E24; Output file name: ENCOLLECT_RT25-JUN-25.TXT; File Date: 25-Jun-25; Fin ID: F2 
+21:01:17 06 July 2025 : File No. [4]:=> File Name: ENCOLLECT_DAILY_REPORT_VF_25-06-2025.CSV 
+21:01:17 06 July 2025 : File No. [4]:=> File Detail: File ID: 98; Entity ID: E24; Output file name: ENCOLLECT_VF25-JUN-25.TXT; File Date: 25-Jun-25; Fin ID: F2 
+21:01:17 06 July 2025 : File No. [5]:=> File Name: GL_DUMP_NEW_RPRT_25-JUN-2025.CSV 
+21:01:17 06 July 2025 : File No. [5]:=> File Detail: File ID: 107; Entity ID: E26; Output file name: EQTSGL25-JUN-25.TXT; File Date: 25-Jun-25; Fin ID: F2 
+21:01:17 06 July 2025 : File No. [6]:=> File Name: NEFT_DAILY_REPORT_25-06-2025.CSV 
+21:01:17 06 July 2025 : File No. [6]:=> File Detail: File ID: 108; Entity ID: E24; Output file name: BRNEFT25-JUN-25.TXT; File Date: 25-Jun-25; Fin ID: F2 
+21:01:18 06 July 2025 : File No [6]: Mode of transaction >> TXNMODE : 1 
+21:01:18 06 July 2025 : File No [6]: Extract_SLST_VariableLine Parsing is completed : C:\Equitassource\Equitassource\StarRecon\Files\Extraction\Files\direct\NEFT_DAILY_REPORT_25-06-2025.CSV 
+21:01:18 06 July 2025 : File No [6]: TotalRecordCount : 6 
+21:01:18 06 July 2025 : File No [6]: ExtractedRecordCount : 5 
+21:01:18 06 July 2025 : File No [6]: RejectedRecordCount : 1 
+21:01:18 06 July 2025 : File No [5]: Mode of transaction >> TXNMODE : 1 
+21:01:18 06 July 2025 : File No [5]: Extract_SLST_VariableLine Parsing is completed : C:\Equitassource\Equitassource\StarRecon\Files\Extraction\Files\direct\GL_DUMP_NEW_RPRT_25-JUN-2025.CSV 
+21:01:18 06 July 2025 : File No [5]: TotalRecordCount : 16599 
+21:01:18 06 July 2025 : File No [5]: ExtractedRecordCount : 16598 
+21:01:18 06 July 2025 : File No [5]: RejectedRecordCount : 1 
+21:01:18 06 July 2025 : File No [4]: Mode of transaction >> TXNMODE : 1 

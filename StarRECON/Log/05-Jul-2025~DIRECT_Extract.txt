@@ -1,0 +1,66 @@
+13:15:10 05 July 2025 : File No. [1]:=> File Name: 1C_RADIANT_SME_25-06-2025.CSV 
+13:15:10 05 July 2025 : File No. [1]:=> File Detail: File ID: 123; Entity ID: E25; Output file name: 1C_RADIANT_SME_25-JUN-25.TXT; File Date: 25-Jun-25; Fin ID: F2 
+13:15:11 05 July 2025 : File No. [2]:=> File Name: 1C_RADIANT_VF_25-06-2025.CSV 
+13:15:11 05 July 2025 : File No. [2]:=> File Detail: File ID: 123; Entity ID: E25; Output file name: 1C_RADIANT_VF_25-JUN-25.TXT; File Date: 25-Jun-25; Fin ID: F2 
+13:15:11 05 July 2025 : File No. [3]:=> File Name: 1C_WORLDLINE_25-06-2025.CSV 
+13:15:11 05 July 2025 : File No. [3]:=> File Detail: File ID: 124; Entity ID: E25; Output file name: 1C_WORLDLINE_25-JUN-25.TXT; File Date: 25-Jun-25; Fin ID: F2 
+13:15:11 05 July 2025 : File No. [4]:=> File Name: 2C_WORLDLINE_25-06-2025.CSV 
+13:15:11 05 July 2025 : File No. [4]:=> File Detail: File ID: 124; Entity ID: E25; Output file name: 2C_WORLDLINE_25-JUN-25.TXT; File Date: 25-Jun-25; Fin ID: F2 
+13:15:11 05 July 2025 : File No. [5]:=> File Name: 3C_WORLDLINE_25-06-2025.CSV 
+13:15:11 05 July 2025 : File No. [5]:=> File Detail: File ID: 124; Entity ID: E25; Output file name: 3C_WORLDLINE_25-JUN-25.TXT; File Date: 25-Jun-25; Fin ID: F2 
+13:15:11 05 July 2025 : File No. [6]:=> File Name: ENCOLLECT_DAILY_REPORT_RETAIL_25-06-2025.CSV 
+13:15:11 05 July 2025 : File No. [6]:=> File Detail: File ID: 98; Entity ID: E24; Output file name: ENCOLLECT_RT25-JUN-25.TXT; File Date: 25-Jun-25; Fin ID: F2 
+13:15:11 05 July 2025 : File No. [7]:=> File Name: ENCOLLECT_DAILY_REPORT_VF_25-06-2025.CSV 
+13:15:11 05 July 2025 : File No. [7]:=> File Detail: File ID: 98; Entity ID: E24; Output file name: ENCOLLECT_VF25-JUN-25.TXT; File Date: 25-Jun-25; Fin ID: F2 
+13:15:11 05 July 2025 : File No. [8]:=> File Name: ESFB_BANK_STATEMENT_25-JUN-2025.CSV 
+13:15:11 05 July 2025 : File No. [8]:=> File Detail: File ID: 97; Entity ID: E25; Output file name: BANKSTMT25-JUN-25.TXT; File Date: 25-Jun-25; Fin ID: F2 
+13:15:11 05 July 2025 : File No. [9]:=> File Name: GL_DUMP_NEW_RPRT_25-JUN-2025.CSV 
+13:15:11 05 July 2025 : File No. [9]:=> File Detail: File ID: 107; Entity ID: E26; Output file name: EQTSGL25-JUN-25.TXT; File Date: 25-Jun-25; Fin ID: F2 
+13:15:11 05 July 2025 : File No. [10]:=> File Name: NEFT_DAILY_REPORT_25-06-2025.CSV 
+13:15:11 05 July 2025 : File No. [10]:=> File Detail: File ID: 108; Entity ID: E24; Output file name: BRNEFT25-JUN-25.TXT; File Date: 25-Jun-25; Fin ID: F2 
+13:15:11 05 July 2025 : File No [10]: Mode of transaction >> TXNMODE : 1 
+13:15:11 05 July 2025 : File No [10]: Extract_SLST_VariableLine Parsing is completed : D:\Equitassource\StarRecon\Files\Extraction\Files\direct\NEFT_DAILY_REPORT_25-06-2025.CSV 
+13:15:11 05 July 2025 : File No [10]: TotalRecordCount : 6 
+13:15:11 05 July 2025 : File No [10]: ExtractedRecordCount : 5 
+13:15:11 05 July 2025 : File No [10]: RejectedRecordCount : 1 
+13:15:11 05 July 2025 : File No [9]: Mode of transaction >> TXNMODE : 1 
+13:15:12 05 July 2025 : File No [1]: Mode of transaction >> TXNMODE : 1 
+13:15:12 05 July 2025 : File No [1]: Extract_SLST_VariableLine Parsing is completed : D:\Equitassource\StarRecon\Files\Extraction\Files\direct\1C_RADIANT_SME_25-06-2025.CSV 
+13:15:12 05 July 2025 : File No [1]: TotalRecordCount : 14 
+13:15:12 05 July 2025 : File No [1]: ExtractedRecordCount : 14 
+13:15:12 05 July 2025 : File No [1]: RejectedRecordCount : 0 
+13:15:12 05 July 2025 : File No [2]: Mode of transaction >> TXNMODE : 1 
+13:15:12 05 July 2025 : File No [2]: Extract_SLST_VariableLine Parsing is completed : D:\Equitassource\StarRecon\Files\Extraction\Files\direct\1C_RADIANT_VF_25-06-2025.CSV 
+13:15:12 05 July 2025 : File No [2]: TotalRecordCount : 253 
+13:15:12 05 July 2025 : File No [2]: ExtractedRecordCount : 253 
+13:15:12 05 July 2025 : File No [2]: RejectedRecordCount : 0 
+13:15:12 05 July 2025 : File No [3]: Mode of transaction >> TXNMODE : 1 
+13:15:12 05 July 2025 : File No [3]: Extract_SLST_VariableLine Parsing is completed : D:\Equitassource\StarRecon\Files\Extraction\Files\direct\1C_WORLDLINE_25-06-2025.CSV 
+13:15:12 05 July 2025 : File No [3]: TotalRecordCount : 578 
+13:15:12 05 July 2025 : File No [3]: ExtractedRecordCount : 578 
+13:15:12 05 July 2025 : File No [3]: RejectedRecordCount : 0 
+13:15:12 05 July 2025 : File No [4]: Mode of transaction >> TXNMODE : 1 
+13:15:12 05 July 2025 : File No [4]: Extract_SLST_VariableLine Parsing is completed : D:\Equitassource\StarRecon\Files\Extraction\Files\direct\2C_WORLDLINE_25-06-2025.CSV 
+13:15:12 05 July 2025 : File No [4]: TotalRecordCount : 8 
+13:15:12 05 July 2025 : File No [4]: ExtractedRecordCount : 8 
+13:15:12 05 July 2025 : File No [4]: RejectedRecordCount : 0 
+13:15:12 05 July 2025 : File No [5]: Mode of transaction >> TXNMODE : 1 
+13:15:12 05 July 2025 : File No [5]: Extract_SLST_VariableLine Parsing is completed : D:\Equitassource\StarRecon\Files\Extraction\Files\direct\3C_WORLDLINE_25-06-2025.CSV 
+13:15:12 05 July 2025 : File No [5]: TotalRecordCount : 522 
+13:15:12 05 July 2025 : File No [5]: ExtractedRecordCount : 522 
+13:15:12 05 July 2025 : File No [5]: RejectedRecordCount : 0 
+13:15:12 05 July 2025 : File No [6]: Mode of transaction >> TXNMODE : 1 
+13:15:12 05 July 2025 : File No [9]: Extract_SLST_VariableLine Parsing is completed : D:\Equitassource\StarRecon\Files\Extraction\Files\direct\GL_DUMP_NEW_RPRT_25-JUN-2025.CSV 
+13:15:12 05 July 2025 : File No [9]: TotalRecordCount : 16599 
+13:15:12 05 July 2025 : File No [9]: ExtractedRecordCount : 16598 
+13:15:12 05 July 2025 : File No [9]: RejectedRecordCount : 1 
+13:15:13 05 July 2025 : File No [8]: Mode of transaction >> TXNMODE : 1 
+13:15:13 05 July 2025 : File No [6]: Extract_SLST_VariableLine Parsing is completed : D:\Equitassource\StarRecon\Files\Extraction\Files\direct\ENCOLLECT_DAILY_REPORT_RETAIL_25-06-2025.CSV 
+13:15:13 05 July 2025 : File No [6]: TotalRecordCount : 3727 
+13:15:13 05 July 2025 : File No [6]: ExtractedRecordCount : 3726 
+13:15:13 05 July 2025 : File No [6]: RejectedRecordCount : 1 
+13:15:13 05 July 2025 : File No [7]: Mode of transaction >> TXNMODE : 1 
+13:15:13 05 July 2025 : File No [8]: Extract_SLST_VariableLine Parsing is completed : D:\Equitassource\StarRecon\Files\Extraction\Files\direct\ESFB_BANK_STATEMENT_25-JUN-2025.CSV 
+13:15:13 05 July 2025 : File No [8]: TotalRecordCount : 2579 
+13:15:13 05 July 2025 : File No [8]: ExtractedRecordCount : 2578 
+13:15:13 05 July 2025 : File No [8]: RejectedRecordCount : 1 

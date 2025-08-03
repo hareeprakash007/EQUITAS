@@ -1,0 +1,65 @@
+12:26:27 05 July 2025 : Default PageStarRECON Version : Copyright © 2022 EQUITAS Small Finance Bank 
+12:33:31 05 July 2025 : Default PageStarRECON Version : Copyright © 2022 EQUITAS Small Finance Bank 
+12:33:34 05 July 2025 : Default Page:- PopulateLength() Start... 
+12:33:38 05 July 2025 : Default Page: -- > Unable to connect the database, Error ORA-12638: Credential retrieval failed
+ 
+12:33:38 05 July 2025 : Default PageLogin Exception --> ORA-12638: Credential retrieval failed
+ 
+12:36:00 05 July 2025 : Default PageStarRECON Version : Copyright © 2022 EQUITAS Small Finance Bank 
+12:36:02 05 July 2025 : Default PageStarRECON Version : Copyright © 2022 EQUITAS Small Finance Bank 
+12:36:02 05 July 2025 : Default Page:- PopulateLength() Start... 
+12:36:03 05 July 2025 : Default Page: -- > Unable to connect the database, Error ORA-12638: Credential retrieval failed
+ 
+12:36:03 05 July 2025 : Default PageLogin Exception --> ORA-12638: Credential retrieval failed
+ 
+12:39:39 05 July 2025 : Default PageStarRECON Version : Copyright © 2022 EQUITAS Small Finance Bank 
+12:39:43 05 July 2025 : Default PageStarRECON Version : Copyright © 2022 EQUITAS Small Finance Bank 
+12:39:43 05 July 2025 : Default Page:- PopulateLength() Start... 
+12:39:44 05 July 2025 : Default Page: -- > Unable to connect the database, Error ORA-12638: Credential retrieval failed
+ 
+12:39:45 05 July 2025 : Default PageLogin Exception --> ORA-12638: Credential retrieval failed
+ 
+12:41:34 05 July 2025 : Default PageStarRECON Version : Copyright © 2022 EQUITAS Small Finance Bank 
+12:41:36 05 July 2025 : Default PageStarRECON Version : Copyright © 2022 EQUITAS Small Finance Bank 
+12:41:48 05 July 2025 : Default Page:- PopulateLength() Start... 
+12:41:49 05 July 2025 : Default Page: -- > Unable to connect the database, Error ORA-12638: Credential retrieval failed
+ 
+12:42:41 05 July 2025 : Default PageLogin Exception --> ORA-12638: Credential retrieval failed
+ 
+12:42:45 05 July 2025 : Default PageStarRECON Version : Copyright © 2022 EQUITAS Small Finance Bank 
+12:42:54 05 July 2025 : Default Page:- PopulateLength() Start... 
+12:42:54 05 July 2025 : Default Page: -- > Unable to connect the database, Error ORA-12638: Credential retrieval failed
+ 
+12:44:18 05 July 2025 : Default PageLogin Exception --> ORA-12638: Credential retrieval failed
+ 
+12:44:24 05 July 2025 : Default PageStarRECON Version : Copyright © 2022 EQUITAS Small Finance Bank 
+12:44:30 05 July 2025 : Default Page:- PopulateLength() Start... 
+12:44:31 05 July 2025 : Default Page: -- > Unable to connect the database, Error ORA-12638: Credential retrieval failed
+ 
+12:45:06 05 July 2025 : Default PageLogin Exception --> ORA-12638: Credential retrieval failed
+ 
+12:46:29 05 July 2025 : Default PageStarRECON Version : Copyright © 2022 EQUITAS Small Finance Bank 
+12:46:33 05 July 2025 : Default PageStarRECON Version : Copyright © 2022 EQUITAS Small Finance Bank 
+12:46:36 05 July 2025 : Default Page:- PopulateLength() Start... 
+12:46:37 05 July 2025 : Default Page Oracle Database connected Successfully !!!! 
+12:46:37 05 July 2025 : DP:- DATE TIME Checking ..! : SR : 05-07-2025 00:00:00, DB : 05-07-2025 00:00:00, AMC : 05-09-2026 00:00:00 
+12:46:37 05 July 2025 : DP:- Setup Verification Checking is Success..! 
+12:46:37 05 July 2025 : Default Page:- ChkLoginDetails() Start... 
+12:46:37 05 July 2025 : Default Page:- Session Assignment... 
+13:12:06 05 July 2025 : Default PageStarRECON Version : Copyright © 2022 EQUITAS Small Finance Bank 
+13:12:09 05 July 2025 : Default PageStarRECON Version : Copyright © 2022 EQUITAS Small Finance Bank 
+13:13:00 05 July 2025 : Default PageStarRECON Version : Copyright © 2022 EQUITAS Small Finance Bank 
+13:13:02 05 July 2025 : Default Page:- PopulateLength() Start... 
+13:13:03 05 July 2025 : Default Page Oracle Database connected Successfully !!!! 
+13:13:03 05 July 2025 : DP:- DATE TIME Checking ..! : SR : 05-07-2025 00:00:00, DB : 05-07-2025 00:00:00, AMC : 05-09-2026 00:00:00 
+13:13:03 05 July 2025 : DP:- Setup Verification Checking is Success..! 
+13:13:03 05 July 2025 : Default Page:- ChkLoginDetails() Start... 
+13:13:03 05 July 2025 : Default Page:- Session Assignment... 
+13:13:17 05 July 2025 : Default PageStarRECON Version : Copyright © 2022 EQUITAS Small Finance Bank 
+13:13:19 05 July 2025 : Default PageStarRECON Version : Copyright © 2022 EQUITAS Small Finance Bank 
+13:13:20 05 July 2025 : Default Page:- PopulateLength() Start... 
+13:13:20 05 July 2025 : Default Page Oracle Database connected Successfully !!!! 
+13:13:20 05 July 2025 : DP:- DATE TIME Checking ..! : SR : 05-07-2025 00:00:00, DB : 05-07-2025 00:00:00, AMC : 05-09-2026 00:00:00 
+13:13:20 05 July 2025 : DP:- Setup Verification Checking is Success..! 
+13:13:20 05 July 2025 : Default Page:- ChkLoginDetails() Start... 
+13:13:20 05 July 2025 : Default Page:- Session Assignment... 

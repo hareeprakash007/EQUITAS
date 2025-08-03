@@ -3047,7 +3047,7 @@
         <WebProjectProperties>
           <UseIIS>False</UseIIS>
           <AutoAssignPort>True</AutoAssignPort>
-          <DevelopmentServerPort>56380</DevelopmentServerPort>
+          <DevelopmentServerPort>50912</DevelopmentServerPort>
           <DevelopmentServerVPath>/</DevelopmentServerVPath>
           <IISUrl>http://localhost/StarRecon123</IISUrl>
           <NTLMAuthentication>False</NTLMAuthentication>

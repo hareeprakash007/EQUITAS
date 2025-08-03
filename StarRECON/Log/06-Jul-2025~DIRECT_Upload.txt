@@ -1,0 +1,604 @@
+15:25:16 06 July 2025 : File No. [1]:=> File Name: 1C_WORLDLINE_25-JUN-25.TXT 
+15:25:16 06 July 2025 : File No. [1]:=> File Detail: File ID: 0; Entity ID: ; Output file name: ; File Date: ; Fin ID: F2 
+15:25:16 06 July 2025 : File No [1]: Control File Creation Start 
+15:25:17 06 July 2025 : File No [1]: Writing Control File Completes... 
+15:25:17 06 July 2025 : File No. [2]:=> File Name: 2C_WORLDLINE_25-JUN-25.TXT 
+15:25:17 06 July 2025 : File No. [2]:=> File Detail: File ID: 0; Entity ID: ; Output file name: ; File Date: ; Fin ID: F2 
+15:25:17 06 July 2025 : File No [2]: Control File Creation Start 
+15:25:17 06 July 2025 : File No [2]: Writing Control File Completes... 
+15:25:17 06 July 2025 : File No. [3]:=> File Name: 3C_WORLDLINE_25-JUN-25.TXT 
+15:25:17 06 July 2025 : File No. [3]:=> File Detail: File ID: 0; Entity ID: ; Output file name: ; File Date: ; Fin ID: F2 
+15:25:17 06 July 2025 : File No [3]: Control File Creation Start 
+15:25:17 06 July 2025 : File No [3]: Writing Control File Completes... 
+15:25:17 06 July 2025 : File No. [4]:=> File Name: BANKSTMT25-JUN-25.TXT 
+15:25:17 06 July 2025 : File No. [4]:=> File Detail: File ID: 0; Entity ID: ; Output file name: ; File Date: ; Fin ID: F2 
+15:25:17 06 July 2025 : File No [4]: Control File Creation Start 
+15:25:17 06 July 2025 : File No [4]: Writing Control File Completes... 
+15:25:17 06 July 2025 : File No. [5]:=> File Name: BRNEFT25-JUN-25.TXT 
+15:25:17 06 July 2025 : File No. [5]:=> File Detail: File ID: 0; Entity ID: ; Output file name: ; File Date: ; Fin ID: F2 
+15:25:17 06 July 2025 : File No [5]: Control File Creation Start 
+15:25:17 06 July 2025 : File No [5]: Writing Control File Completes... 
+15:25:17 06 July 2025 : File No. [6]:=> File Name: ENCOLLECT_RT25-JUN-25.TXT 
+15:25:17 06 July 2025 : File No. [6]:=> File Detail: File ID: 0; Entity ID: ; Output file name: ; File Date: ; Fin ID: F2 
+15:25:18 06 July 2025 : File No [6]: Control File Creation Start 
+15:25:18 06 July 2025 : File No [6]: Writing Control File Completes... 
+15:25:18 06 July 2025 : File No. [7]:=> File Name: ENCOLLECT_VF25-JUN-25.TXT 
+15:25:18 06 July 2025 : File No. [7]:=> File Detail: File ID: 0; Entity ID: ; Output file name: ; File Date: ; Fin ID: F2 
+15:25:18 06 July 2025 : File No [7]: Control File Creation Start 
+15:25:18 06 July 2025 : File No [7]: Writing Control File Completes... 
+15:25:18 06 July 2025 : File No. [8]:=> File Name: EQTSGL25-JUN-25.TXT 
+15:25:18 06 July 2025 : File No. [8]:=> File Detail: File ID: 0; Entity ID: ; Output file name: ; File Date: ; Fin ID: F2 
+15:25:18 06 July 2025 : File No [8]: Control File Creation Start 
+15:25:18 06 July 2025 : File No [8]: Writing Control File Completes... 
+15:25:18 06 July 2025 : File No [1]: StartUploadEngine() Called 
+15:25:18 06 July 2025 : File No [8]: StartUploadEngine() Called 
+15:25:18 06 July 2025 : File No [8]: ServerType : ORACLE 
+15:25:18 06 July 2025 : File No [1]: ServerType : ORACLE 
+15:25:18 06 July 2025 : File No [8]: Upload Engine: Execution Started 
+15:25:18 06 July 2025 : File No [8]: Upload Engine: Execution Started 
+15:25:18 06 July 2025 : File No [1]: Upload Engine: Execution Started 
+15:25:18 06 July 2025 : File No [1]: Upload Engine: Execution Started 
+15:25:18 06 July 2025 : File No [8]: Upload Engine: Start() Execution Started 
+15:25:18 06 July 2025 : File No [1]: Upload Engine: Start() Execution Started 
+15:25:22 06 July 2025 : File No [8]: Upload Engine: WaitForExit() Execution Ended 
+15:25:22 06 July 2025 : File No [1]: Upload Engine: WaitForExit() Execution Ended 
+15:25:22 06 July 2025 : File No [1]: Uploaded Record Count : 577 
+15:25:22 06 July 2025 : File No [1]: Upload Engine: Execution Completed 
+15:25:22 06 July 2025 : File No [8]: Uploaded Record Count : 16598 
+15:25:22 06 July 2025 : File No [8]: Upload Engine: Execution Completed 
+15:25:22 06 July 2025 : File No [1]: p_uploadidentifier : 1C_WORLDLINE_25-JUN-25.TXT 
+15:25:22 06 July 2025 : File No [1]: p_uploadtblname : U_DIR12206072515251675754163 
+15:25:22 06 July 2025 : File No [1]: p_userid : 122 
+15:25:22 06 July 2025 : File No [1]: PROC_UPLOAD_BATCH_NEW:-Starts to Execute...! 
+15:25:23 06 July 2025 : File No [1]: PROC_UPLOAD_BATCH_NEW:-Starts to Executed Successfully...! 
+15:25:23 06 July 2025 : File No [2]: StartUploadEngine() Called 
+15:25:23 06 July 2025 : File No [2]: ServerType : ORACLE 
+15:25:23 06 July 2025 : File No [2]: Upload Engine: Execution Started 
+15:25:23 06 July 2025 : File No [2]: Upload Engine: Execution Started 
+15:25:23 06 July 2025 : File No [2]: Upload Engine: Start() Execution Started 
+15:25:23 06 July 2025 : File No [3]: StartUploadEngine() Called 
+15:25:23 06 July 2025 : File No [3]: ServerType : ORACLE 
+15:25:23 06 July 2025 : File No [3]: Upload Engine: Execution Started 
+15:25:23 06 July 2025 : File No [3]: Upload Engine: Execution Started 
+15:25:23 06 July 2025 : File No [3]: Upload Engine: Start() Execution Started 
+15:25:24 06 July 2025 : File No [8]: p_uploadidentifier : EQTSGL25-JUN-25.TXT 
+15:25:24 06 July 2025 : File No [8]: p_uploadtblname : U_DIR12206072515251878922200 
+15:25:24 06 July 2025 : File No [8]: p_userid : 122 
+15:25:24 06 July 2025 : File No [8]: PROC_UPLOAD_BATCH_NEW:-Starts to Execute...! 
+15:25:25 06 July 2025 : File No [2]: Upload Engine: WaitForExit() Execution Ended 
+15:25:25 06 July 2025 : File No [2]: Uploaded Record Count : 7 
+15:25:25 06 July 2025 : File No [2]: Upload Engine: Execution Completed 
+15:25:25 06 July 2025 : File No [3]: Upload Engine: WaitForExit() Execution Ended 
+15:25:25 06 July 2025 : File No [3]: Uploaded Record Count : 521 
+15:25:25 06 July 2025 : File No [3]: Upload Engine: Execution Completed 
+15:25:31 06 July 2025 : File No [8]: PROC_UPLOAD_BATCH_NEW:-Starts to Executed Successfully...! 
+15:25:31 06 July 2025 : File No [2]: p_uploadidentifier : 2C_WORLDLINE_25-JUN-25.TXT 
+15:25:31 06 July 2025 : File No [2]: p_uploadtblname : U_DIR12206072515251632728165 
+15:25:31 06 July 2025 : File No [2]: p_userid : 122 
+15:25:31 06 July 2025 : File No [2]: PROC_UPLOAD_BATCH_NEW:-Starts to Execute...! 
+15:25:31 06 July 2025 : File No [4]: StartUploadEngine() Called 
+15:25:31 06 July 2025 : File No [4]: ServerType : ORACLE 
+15:25:31 06 July 2025 : File No [4]: Upload Engine: Execution Started 
+15:25:31 06 July 2025 : File No [4]: Upload Engine: Execution Started 
+15:25:31 06 July 2025 : File No [4]: Upload Engine: Start() Execution Started 
+15:25:31 06 July 2025 : File No [3]: p_uploadidentifier : 3C_WORLDLINE_25-JUN-25.TXT 
+15:25:31 06 July 2025 : File No [3]: p_uploadtblname : U_DIR12206072515251756578144 
+15:25:31 06 July 2025 : File No [3]: p_userid : 122 
+15:25:31 06 July 2025 : File No [3]: PROC_UPLOAD_BATCH_NEW:-Starts to Execute...! 
+15:25:31 06 July 2025 : File No [7]: StartUploadEngine() Called 
+15:25:31 06 July 2025 : File No [7]: ServerType : ORACLE 
+15:25:31 06 July 2025 : File No [7]: Upload Engine: Execution Started 
+15:25:31 06 July 2025 : File No [7]: Upload Engine: Execution Started 
+15:25:31 06 July 2025 : File No [7]: Upload Engine: Start() Execution Started 
+15:25:32 06 July 2025 : File No [3]: PROC_UPLOAD_BATCH_NEW:-Starts to Executed Successfully...! 
+15:25:32 06 July 2025 : File No [2]: PROC_UPLOAD_BATCH_NEW:-Starts to Executed Successfully...! 
+15:25:32 06 July 2025 : File No [5]: StartUploadEngine() Called 
+15:25:32 06 July 2025 : File No [6]: StartUploadEngine() Called 
+15:25:32 06 July 2025 : File No [5]: ServerType : ORACLE 
+15:25:32 06 July 2025 : File No [6]: ServerType : ORACLE 
+15:25:32 06 July 2025 : File No [5]: Upload Engine: Execution Started 
+15:25:32 06 July 2025 : File No [5]: Upload Engine: Execution Started 
+15:25:32 06 July 2025 : File No [6]: Upload Engine: Execution Started 
+15:25:32 06 July 2025 : File No [6]: Upload Engine: Execution Started 
+15:25:32 06 July 2025 : File No [5]: Upload Engine: Start() Execution Started 
+15:25:32 06 July 2025 : File No [6]: Upload Engine: Start() Execution Started 
+15:25:32 06 July 2025 : File No [4]: Upload Engine: WaitForExit() Execution Ended 
+15:25:32 06 July 2025 : File No [4]: Uploaded Record Count : 2578 
+15:25:32 06 July 2025 : File No [4]: Upload Engine: Execution Completed 
+15:25:32 06 July 2025 : File No [4]: p_uploadidentifier : BANKSTMT25-JUN-25.TXT 
+15:25:32 06 July 2025 : File No [4]: p_uploadtblname : U_DIR12206072515251771394095 
+15:25:32 06 July 2025 : File No [4]: p_userid : 122 
+15:25:32 06 July 2025 : File No [4]: PROC_UPLOAD_BATCH_NEW:-Starts to Execute...! 
+15:25:33 06 July 2025 : File No [7]: Upload Engine: WaitForExit() Execution Ended 
+15:25:33 06 July 2025 : File No [7]: Uploaded Record Count : 1292 
+15:25:33 06 July 2025 : File No [7]: Upload Engine: Execution Completed 
+15:25:33 06 July 2025 : File No [6]: Upload Engine: WaitForExit() Execution Ended 
+15:25:33 06 July 2025 : File No [5]: Upload Engine: WaitForExit() Execution Ended 
+15:25:33 06 July 2025 : File No [6]: Uploaded Record Count : 3726 
+15:25:33 06 July 2025 : File No [6]: Upload Engine: Execution Completed 
+15:25:33 06 July 2025 : File No [5]: Uploaded Record Count : 5 
+15:25:33 06 July 2025 : File No [5]: Upload Engine: Execution Completed 
+15:25:33 06 July 2025 : File No [7]: p_uploadidentifier : ENCOLLECT_VF25-JUN-25.TXT 
+15:25:33 06 July 2025 : File No [7]: p_uploadtblname : U_DIR12206072515251741467317 
+15:25:33 06 July 2025 : File No [7]: p_userid : 122 
+15:25:33 06 July 2025 : File No [7]: PROC_UPLOAD_BATCH_NEW:-Starts to Execute...! 
+15:25:33 06 July 2025 : File No [4]: Exception in Upload Page Proc_Upload_Batch Procedure:-ORA-20001: ERROR  IN PROC_UPLOADPROC PROCEDURE- -20001 -ERROR- ORA-20001: ERROR  IN V_FILEDATA PROC_UPLOAD_BATCH PROCEDURE- -1427 -ERROR- ORA-01427: single-row subquery returns more than one row
+ORA-06512: at "EQUTAS18MAY25.PROC_UPLOAD_BATCH_NEW", line 3421
+ORA-06512: at line 1
+...! 
+15:25:33 06 July 2025 : File No [5]: p_uploadidentifier : BRNEFT25-JUN-25.TXT 
+15:25:33 06 July 2025 : File No [5]: p_uploadtblname : U_DIR12206072515251773396320 
+15:25:33 06 July 2025 : File No [5]: p_userid : 122 
+15:25:33 06 July 2025 : File No [5]: PROC_UPLOAD_BATCH_NEW:-Starts to Execute...! 
+15:25:33 06 July 2025 : File No [6]: p_uploadidentifier : ENCOLLECT_RT25-JUN-25.TXT 
+15:25:33 06 July 2025 : File No [6]: p_uploadtblname : U_DIR12206072515251711043373 
+15:25:33 06 July 2025 : File No [6]: p_userid : 122 
+15:25:33 06 July 2025 : File No [6]: PROC_UPLOAD_BATCH_NEW:-Starts to Execute...! 
+15:25:35 06 July 2025 : File No [7]: Exception in Upload Page Proc_Upload_Batch Procedure:-ORA-20001: ERROR  IN PROC_UPLOADPROC PROCEDURE- -20001 -ERROR- ORA-20001: ERROR  IN V_FILEDATA PROC_UPLOAD_BATCH PROCEDURE- -1427 -ERROR- ORA-01427: single-row subquery returns more than one row
+ORA-06512: at "EQUTAS18MAY25.PROC_UPLOAD_BATCH_NEW", line 3421
+ORA-06512: at line 1
+...! 
+15:44:20 06 July 2025 : File No. [1]:=> File Name: 1C_WORLDLINE_25-JUN-25.TXT 
+15:44:20 06 July 2025 : File No. [1]:=> File Detail: File ID: 0; Entity ID: ; Output file name: ; File Date: ; Fin ID: F2 
+15:44:20 06 July 2025 : File No [1]: Control File Creation Start 
+15:44:20 06 July 2025 : File No [1]: Writing Control File Completes... 
+15:44:20 06 July 2025 : File No. [2]:=> File Name: 2C_WORLDLINE_25-JUN-25.TXT 
+15:44:20 06 July 2025 : File No. [2]:=> File Detail: File ID: 0; Entity ID: ; Output file name: ; File Date: ; Fin ID: F2 
+15:44:20 06 July 2025 : File No [2]: Control File Creation Start 
+15:44:20 06 July 2025 : File No [2]: Writing Control File Completes... 
+15:44:20 06 July 2025 : File No. [3]:=> File Name: 3C_WORLDLINE_25-JUN-25.TXT 
+15:44:20 06 July 2025 : File No. [3]:=> File Detail: File ID: 0; Entity ID: ; Output file name: ; File Date: ; Fin ID: F2 
+15:44:20 06 July 2025 : File No [3]: Control File Creation Start 
+15:44:20 06 July 2025 : File No [3]: Writing Control File Completes... 
+15:44:20 06 July 2025 : File No. [4]:=> File Name: BANKSTMT25-JUN-25.TXT 
+15:44:20 06 July 2025 : File No. [4]:=> File Detail: File ID: 0; Entity ID: ; Output file name: ; File Date: ; Fin ID: F2 
+15:44:20 06 July 2025 : File No [4]: Control File Creation Start 
+15:44:20 06 July 2025 : File No [4]: Writing Control File Completes... 
+15:44:20 06 July 2025 : File No [4]: StartUploadEngine() Called 
+15:44:20 06 July 2025 : File No [4]: ServerType : ORACLE 
+15:44:20 06 July 2025 : File No [4]: Upload Engine: Execution Started 
+15:44:20 06 July 2025 : File No [4]: Upload Engine: Execution Started 
+15:44:20 06 July 2025 : File No [4]: Upload Engine: Start() Execution Started 
+15:44:20 06 July 2025 : File No [1]: StartUploadEngine() Called 
+15:44:20 06 July 2025 : File No [1]: ServerType : ORACLE 
+15:44:20 06 July 2025 : File No [1]: Upload Engine: Execution Started 
+15:44:20 06 July 2025 : File No [1]: Upload Engine: Execution Started 
+15:44:20 06 July 2025 : File No [1]: Upload Engine: Start() Execution Started 
+15:44:21 06 July 2025 : File No [2]: StartUploadEngine() Called 
+15:44:21 06 July 2025 : File No [2]: ServerType : ORACLE 
+15:44:21 06 July 2025 : File No [2]: Upload Engine: Execution Started 
+15:44:21 06 July 2025 : File No [2]: Upload Engine: Execution Started 
+15:44:21 06 July 2025 : File No [2]: Upload Engine: Start() Execution Started 
+15:44:22 06 July 2025 : File No [3]: StartUploadEngine() Called 
+15:44:22 06 July 2025 : File No [3]: ServerType : ORACLE 
+15:44:22 06 July 2025 : File No [3]: Upload Engine: Execution Started 
+15:44:22 06 July 2025 : File No [3]: Upload Engine: Execution Started 
+15:44:22 06 July 2025 : File No [3]: Upload Engine: Start() Execution Started 
+15:44:24 06 July 2025 : File No [2]: Upload Engine: WaitForExit() Execution Ended 
+15:44:24 06 July 2025 : File No [1]: Upload Engine: WaitForExit() Execution Ended 
+15:44:24 06 July 2025 : File No [3]: Upload Engine: WaitForExit() Execution Ended 
+15:44:24 06 July 2025 : File No [4]: Upload Engine: WaitForExit() Execution Ended 
+15:44:24 06 July 2025 : File No [2]: Uploaded Record Count : 7 
+15:44:24 06 July 2025 : File No [2]: Upload Engine: Execution Completed 
+15:44:24 06 July 2025 : File No [2]: p_uploadidentifier : 2C_WORLDLINE_25-JUN-25.TXT 
+15:44:24 06 July 2025 : File No [2]: p_uploadtblname : U_DIR12206072515442053484887 
+15:44:24 06 July 2025 : File No [2]: p_userid : 122 
+15:44:24 06 July 2025 : File No [2]: PROC_UPLOAD_BATCH_NEW:-Starts to Execute...! 
+15:44:24 06 July 2025 : File No [3]: Uploaded Record Count : 521 
+15:44:24 06 July 2025 : File No [3]: Upload Engine: Execution Completed 
+15:44:24 06 July 2025 : File No [4]: Uploaded Record Count : 2578 
+15:44:24 06 July 2025 : File No [4]: Upload Engine: Execution Completed 
+15:44:24 06 July 2025 : File No [1]: Uploaded Record Count : 577 
+15:44:24 06 July 2025 : File No [1]: Upload Engine: Execution Completed 
+15:44:25 06 July 2025 : File No [2]: PROC_UPLOAD_BATCH_NEW:-Starts to Executed Successfully...! 
+15:44:25 06 July 2025 : File No [3]: p_uploadidentifier : 3C_WORLDLINE_25-JUN-25.TXT 
+15:44:25 06 July 2025 : File No [3]: p_uploadtblname : U_DIR12206072515442033177304 
+15:44:25 06 July 2025 : File No [3]: p_userid : 122 
+15:44:25 06 July 2025 : File No [3]: PROC_UPLOAD_BATCH_NEW:-Starts to Execute...! 
+15:44:25 06 July 2025 : File No [4]: p_uploadidentifier : BANKSTMT25-JUN-25.TXT 
+15:44:25 06 July 2025 : File No [4]: p_uploadtblname : U_DIR12206072515442043785091 
+15:44:25 06 July 2025 : File No [4]: p_userid : 122 
+15:44:25 06 July 2025 : File No [4]: PROC_UPLOAD_BATCH_NEW:-Starts to Execute...! 
+15:44:25 06 July 2025 : File No [1]: p_uploadidentifier : 1C_WORLDLINE_25-JUN-25.TXT 
+15:44:25 06 July 2025 : File No [1]: p_uploadtblname : U_DIR12206072515441987317833 
+15:44:25 06 July 2025 : File No [1]: p_userid : 122 
+15:44:25 06 July 2025 : File No [1]: PROC_UPLOAD_BATCH_NEW:-Starts to Execute...! 
+15:44:26 06 July 2025 : File No [3]: PROC_UPLOAD_BATCH_NEW:-Starts to Executed Successfully...! 
+15:44:26 06 July 2025 : File No [1]: PROC_UPLOAD_BATCH_NEW:-Starts to Executed Successfully...! 
+15:48:29 06 July 2025 : File No. [1]:=> File Name: 1C_WORLDLINE_25-JUN-25.TXT 
+15:48:29 06 July 2025 : File No. [1]:=> File Detail: File ID: 0; Entity ID: ; Output file name: ; File Date: ; Fin ID: F2 
+15:48:29 06 July 2025 : File No [1]: Control File Creation Start 
+15:48:29 06 July 2025 : File No [1]: Writing Control File Completes... 
+15:48:29 06 July 2025 : File No. [2]:=> File Name: BANKSTMT25-JUN-25.TXT 
+15:48:29 06 July 2025 : File No. [2]:=> File Detail: File ID: 0; Entity ID: ; Output file name: ; File Date: ; Fin ID: F2 
+15:48:29 06 July 2025 : File No [2]: Control File Creation Start 
+15:48:29 06 July 2025 : File No [2]: Writing Control File Completes... 
+15:48:29 06 July 2025 : File No [2]: StartUploadEngine() Called 
+15:48:29 06 July 2025 : File No [1]: StartUploadEngine() Called 
+15:48:29 06 July 2025 : File No [2]: ServerType : ORACLE 
+15:48:29 06 July 2025 : File No [1]: ServerType : ORACLE 
+15:48:29 06 July 2025 : File No [2]: Upload Engine: Execution Started 
+15:48:29 06 July 2025 : File No [2]: Upload Engine: Execution Started 
+15:48:29 06 July 2025 : File No [1]: Upload Engine: Execution Started 
+15:48:29 06 July 2025 : File No [1]: Upload Engine: Execution Started 
+15:48:29 06 July 2025 : File No [2]: Upload Engine: Start() Execution Started 
+15:48:29 06 July 2025 : File No [1]: Upload Engine: Start() Execution Started 
+15:48:30 06 July 2025 : File No [2]: Upload Engine: WaitForExit() Execution Ended 
+15:48:30 06 July 2025 : File No [1]: Upload Engine: WaitForExit() Execution Ended 
+15:48:30 06 July 2025 : File No [1]: Uploaded Record Count : 577 
+15:48:30 06 July 2025 : File No [1]: Upload Engine: Execution Completed 
+15:48:30 06 July 2025 : File No [1]: p_uploadidentifier : 1C_WORLDLINE_25-JUN-25.TXT 
+15:48:30 06 July 2025 : File No [1]: p_uploadtblname : U_DIR12206072515482979435430 
+15:48:30 06 July 2025 : File No [1]: p_userid : 122 
+15:48:30 06 July 2025 : File No [1]: PROC_UPLOAD_BATCH_NEW:-Starts to Execute...! 
+15:48:30 06 July 2025 : File No [2]: Uploaded Record Count : 2578 
+15:48:30 06 July 2025 : File No [2]: Upload Engine: Execution Completed 
+15:48:31 06 July 2025 : File No [1]: PROC_UPLOAD_BATCH_NEW:-Starts to Executed Successfully...! 
+15:48:31 06 July 2025 : File No [2]: p_uploadidentifier : BANKSTMT25-JUN-25.TXT 
+15:48:31 06 July 2025 : File No [2]: p_uploadtblname : U_DIR12206072515482922338574 
+15:48:31 06 July 2025 : File No [2]: p_userid : 122 
+15:48:31 06 July 2025 : File No [2]: PROC_UPLOAD_BATCH_NEW:-Starts to Execute...! 
+16:31:54 06 July 2025 : File No. [1]:=> File Name: 1C_WORLDLINE_25-JUN-25.TXT 
+16:31:54 06 July 2025 : File No. [1]:=> File Detail: File ID: 0; Entity ID: ; Output file name: ; File Date: ; Fin ID: F2 
+16:31:55 06 July 2025 : File No [1]: Control File Creation Start 
+16:31:55 06 July 2025 : File No [1]: Writing Control File Completes... 
+16:31:55 06 July 2025 : File No. [2]:=> File Name: BANKSTMT25-JUN-25.TXT 
+16:31:55 06 July 2025 : File No. [2]:=> File Detail: File ID: 0; Entity ID: ; Output file name: ; File Date: ; Fin ID: F2 
+16:31:55 06 July 2025 : File No [2]: Control File Creation Start 
+16:31:55 06 July 2025 : File No [2]: Writing Control File Completes... 
+16:31:55 06 July 2025 : File No [2]: StartUploadEngine() Called 
+16:31:55 06 July 2025 : File No [1]: StartUploadEngine() Called 
+16:31:55 06 July 2025 : File No [2]: ServerType : ORACLE 
+16:31:55 06 July 2025 : File No [1]: ServerType : ORACLE 
+16:31:55 06 July 2025 : File No [1]: Upload Engine: Execution Started 
+16:31:55 06 July 2025 : File No [1]: Upload Engine: Execution Started 
+16:31:55 06 July 2025 : File No [2]: Upload Engine: Execution Started 
+16:31:55 06 July 2025 : File No [2]: Upload Engine: Execution Started 
+16:31:55 06 July 2025 : File No [1]: Upload Engine: Start() Execution Started 
+16:31:55 06 July 2025 : File No [2]: Upload Engine: Start() Execution Started 
+16:31:59 06 July 2025 : File No [2]: Upload Engine: WaitForExit() Execution Ended 
+16:31:59 06 July 2025 : File No [1]: Upload Engine: WaitForExit() Execution Ended 
+16:31:59 06 July 2025 : File No [2]: Uploaded Record Count : 2578 
+16:31:59 06 July 2025 : File No [2]: Upload Engine: Execution Completed 
+16:31:59 06 July 2025 : File No [2]: p_uploadidentifier : BANKSTMT25-JUN-25.TXT 
+16:31:59 06 July 2025 : File No [2]: p_uploadtblname : U_DIR12206072516315475174993 
+16:31:59 06 July 2025 : File No [2]: p_userid : 122 
+16:31:59 06 July 2025 : File No [2]: PROC_UPLOAD_BATCH_NEW:-Starts to Execute...! 
+16:31:59 06 July 2025 : File No [1]: Uploaded Record Count : 577 
+16:31:59 06 July 2025 : File No [1]: Upload Engine: Execution Completed 
+16:32:00 06 July 2025 : File No [2]: PROC_UPLOAD_BATCH_NEW:-Starts to Executed Successfully...! 
+16:32:00 06 July 2025 : File No [1]: p_uploadidentifier : 1C_WORLDLINE_25-JUN-25.TXT 
+16:32:00 06 July 2025 : File No [1]: p_uploadtblname : U_DIR12206072516315431086839 
+16:32:00 06 July 2025 : File No [1]: p_userid : 122 
+16:32:00 06 July 2025 : File No [1]: PROC_UPLOAD_BATCH_NEW:-Starts to Execute...! 
+17:47:02 06 July 2025 : File No. [1]:=> File Name: 1C_WORLDLINE_25-JUN-25.TXT 
+17:47:02 06 July 2025 : File No. [1]:=> File Detail: File ID: 0; Entity ID: ; Output file name: ; File Date: ; Fin ID: F2 
+17:47:02 06 July 2025 : File No [1]: Control File Creation Start 
+17:47:02 06 July 2025 : File No [1]: Writing Control File Completes... 
+17:47:02 06 July 2025 : File No. [2]:=> File Name: BANKSTMT25-JUN-25.TXT 
+17:47:02 06 July 2025 : File No. [2]:=> File Detail: File ID: 0; Entity ID: ; Output file name: ; File Date: ; Fin ID: F2 
+17:47:02 06 July 2025 : File No [2]: Control File Creation Start 
+17:47:02 06 July 2025 : File No [2]: Writing Control File Completes... 
+17:47:02 06 July 2025 : File No [2]: StartUploadEngine() Called 
+17:47:02 06 July 2025 : File No [1]: StartUploadEngine() Called 
+17:47:02 06 July 2025 : File No [2]: ServerType : ORACLE 
+17:47:02 06 July 2025 : File No [1]: ServerType : ORACLE 
+17:47:02 06 July 2025 : File No [2]: Upload Engine: Execution Started 
+17:47:02 06 July 2025 : File No [2]: Upload Engine: Execution Started 
+17:47:02 06 July 2025 : File No [2]: Upload Engine: Start() Execution Started 
+17:47:02 06 July 2025 : File No [1]: Upload Engine: Execution Started 
+17:47:02 06 July 2025 : File No [1]: Upload Engine: Execution Started 
+17:47:02 06 July 2025 : File No [1]: Upload Engine: Start() Execution Started 
+17:47:03 06 July 2025 : File No [1]: Upload Engine: WaitForExit() Execution Ended 
+17:47:03 06 July 2025 : File No [2]: Upload Engine: WaitForExit() Execution Ended 
+17:47:03 06 July 2025 : File No [1]: Uploaded Record Count : 577 
+17:47:03 06 July 2025 : File No [1]: Upload Engine: Execution Completed 
+17:47:03 06 July 2025 : File No [1]: p_uploadidentifier : 1C_WORLDLINE_25-JUN-25.TXT 
+17:47:03 06 July 2025 : File No [1]: p_uploadtblname : U_DIR12206072517470158865738 
+17:47:03 06 July 2025 : File No [1]: p_userid : 122 
+17:47:03 06 July 2025 : File No [1]: PROC_UPLOAD_BATCH_NEW:-Starts to Execute...! 
+17:47:03 06 July 2025 : File No [2]: Uploaded Record Count : 2578 
+17:47:03 06 July 2025 : File No [2]: Upload Engine: Execution Completed 
+17:47:04 06 July 2025 : File No [1]: PROC_UPLOAD_BATCH_NEW:-Starts to Executed Successfully...! 
+17:47:04 06 July 2025 : File No [2]: p_uploadidentifier : BANKSTMT25-JUN-25.TXT 
+17:47:04 06 July 2025 : File No [2]: p_uploadtblname : U_DIR12206072517470293465192 
+17:47:04 06 July 2025 : File No [2]: p_userid : 122 
+17:47:04 06 July 2025 : File No [2]: PROC_UPLOAD_BATCH_NEW:-Starts to Execute...! 
+18:14:02 06 July 2025 : File No. [1]:=> File Name: 1C_WORLDLINE_25-JUN-25.TXT 
+18:14:02 06 July 2025 : File No. [1]:=> File Detail: File ID: 0; Entity ID: ; Output file name: ; File Date: ; Fin ID: F2 
+18:14:02 06 July 2025 : File No [1]: Control File Creation Start 
+18:14:02 06 July 2025 : File No [1]: Writing Control File Completes... 
+18:14:02 06 July 2025 : File No. [2]:=> File Name: BANKSTMT25-JUN-25.TXT 
+18:14:02 06 July 2025 : File No. [2]:=> File Detail: File ID: 0; Entity ID: ; Output file name: ; File Date: ; Fin ID: F2 
+18:14:02 06 July 2025 : File No [2]: Control File Creation Start 
+18:14:02 06 July 2025 : File No [2]: Writing Control File Completes... 
+18:14:02 06 July 2025 : File No [2]: StartUploadEngine() Called 
+18:14:02 06 July 2025 : File No [2]: ServerType : ORACLE 
+18:14:02 06 July 2025 : File No [2]: Upload Engine: Execution Started 
+18:14:02 06 July 2025 : File No [2]: Upload Engine: Execution Started 
+18:14:02 06 July 2025 : File No [2]: Upload Engine: Start() Execution Started 
+18:14:02 06 July 2025 : File No [1]: StartUploadEngine() Called 
+18:14:02 06 July 2025 : File No [1]: ServerType : ORACLE 
+18:14:02 06 July 2025 : File No [1]: Upload Engine: Execution Started 
+18:14:02 06 July 2025 : File No [1]: Upload Engine: Execution Started 
+18:14:02 06 July 2025 : File No [1]: Upload Engine: Start() Execution Started 
+18:14:07 06 July 2025 : File No [2]: Upload Engine: WaitForExit() Execution Ended 
+18:14:07 06 July 2025 : File No [1]: Upload Engine: WaitForExit() Execution Ended 
+18:14:07 06 July 2025 : File No [1]: Uploaded Record Count : 577 
+18:14:07 06 July 2025 : File No [1]: Upload Engine: Execution Completed 
+18:14:07 06 July 2025 : File No [1]: p_uploadidentifier : 1C_WORLDLINE_25-JUN-25.TXT 
+18:14:07 06 July 2025 : File No [1]: p_uploadtblname : U_DIR12206072518140241916324 
+18:14:07 06 July 2025 : File No [1]: p_userid : 122 
+18:14:07 06 July 2025 : File No [1]: PROC_UPLOAD_BATCH_NEW:-Starts to Execute...! 
+18:14:07 06 July 2025 : File No [2]: Uploaded Record Count : 2578 
+18:14:07 06 July 2025 : File No [2]: Upload Engine: Execution Completed 
+18:14:07 06 July 2025 : File No [1]: PROC_UPLOAD_BATCH_NEW:-Starts to Executed Successfully...! 
+18:14:07 06 July 2025 : File No [2]: p_uploadidentifier : BANKSTMT25-JUN-25.TXT 
+18:14:07 06 July 2025 : File No [2]: p_uploadtblname : U_DIR12206072518140260117087 
+18:14:07 06 July 2025 : File No [2]: p_userid : 122 
+18:14:07 06 July 2025 : File No [2]: PROC_UPLOAD_BATCH_NEW:-Starts to Execute...! 
+18:38:58 06 July 2025 : File No. [1]:=> File Name: 1C_WORLDLINE_25-JUN-25.TXT 
+18:38:58 06 July 2025 : File No. [1]:=> File Detail: File ID: 0; Entity ID: ; Output file name: ; File Date: ; Fin ID: F2 
+18:38:58 06 July 2025 : File No [1]: Control File Creation Start 
+18:38:58 06 July 2025 : File No [1]: Writing Control File Completes... 
+18:38:58 06 July 2025 : File No. [2]:=> File Name: BANKSTMT25-JUN-25.TXT 
+18:38:58 06 July 2025 : File No. [2]:=> File Detail: File ID: 0; Entity ID: ; Output file name: ; File Date: ; Fin ID: F2 
+18:38:58 06 July 2025 : File No [2]: Control File Creation Start 
+18:38:58 06 July 2025 : File No [2]: Writing Control File Completes... 
+18:38:58 06 July 2025 : File No [2]: StartUploadEngine() Called 
+18:38:58 06 July 2025 : File No [1]: StartUploadEngine() Called 
+18:38:58 06 July 2025 : File No [1]: ServerType : ORACLE 
+18:38:58 06 July 2025 : File No [2]: ServerType : ORACLE 
+18:38:58 06 July 2025 : File No [1]: Upload Engine: Execution Started 
+18:38:58 06 July 2025 : File No [1]: Upload Engine: Execution Started 
+18:38:58 06 July 2025 : File No [2]: Upload Engine: Execution Started 
+18:38:58 06 July 2025 : File No [2]: Upload Engine: Execution Started 
+18:38:58 06 July 2025 : File No [1]: Upload Engine: Start() Execution Started 
+18:38:58 06 July 2025 : File No [2]: Upload Engine: Start() Execution Started 
+18:39:02 06 July 2025 : File No [1]: Upload Engine: WaitForExit() Execution Ended 
+18:39:02 06 July 2025 : File No [2]: Upload Engine: WaitForExit() Execution Ended 
+18:39:02 06 July 2025 : File No [1]: Uploaded Record Count : 577 
+18:39:02 06 July 2025 : File No [1]: Upload Engine: Execution Completed 
+18:39:02 06 July 2025 : File No [1]: p_uploadidentifier : 1C_WORLDLINE_25-JUN-25.TXT 
+18:39:02 06 July 2025 : File No [1]: p_uploadtblname : U_DIR12206072518385779670904 
+18:39:02 06 July 2025 : File No [1]: p_userid : 122 
+18:39:02 06 July 2025 : File No [1]: PROC_UPLOAD_BATCH_NEW:-Starts to Execute...! 
+18:39:02 06 July 2025 : File No [2]: Uploaded Record Count : 2578 
+18:39:02 06 July 2025 : File No [2]: Upload Engine: Execution Completed 
+18:39:03 06 July 2025 : File No [1]: PROC_UPLOAD_BATCH_NEW:-Starts to Executed Successfully...! 
+18:39:03 06 July 2025 : File No [2]: p_uploadidentifier : BANKSTMT25-JUN-25.TXT 
+18:39:03 06 July 2025 : File No [2]: p_uploadtblname : U_DIR12206072518385770790859 
+18:39:03 06 July 2025 : File No [2]: p_userid : 122 
+18:39:03 06 July 2025 : File No [2]: PROC_UPLOAD_BATCH_NEW:-Starts to Execute...! 
+18:43:06 06 July 2025 : File No. [1]:=> File Name: 1C_WORLDLINE_25-JUN-25.TXT 
+18:43:06 06 July 2025 : File No. [1]:=> File Detail: File ID: 0; Entity ID: ; Output file name: ; File Date: ; Fin ID: F2 
+18:43:06 06 July 2025 : File No [1]: Control File Creation Start 
+18:43:06 06 July 2025 : File No [1]: Writing Control File Completes... 
+18:43:06 06 July 2025 : File No. [2]:=> File Name: 2C_WORLDLINE_25-JUN-25.TXT 
+18:43:06 06 July 2025 : File No. [2]:=> File Detail: File ID: 0; Entity ID: ; Output file name: ; File Date: ; Fin ID: F2 
+18:43:06 06 July 2025 : File No [2]: Control File Creation Start 
+18:43:06 06 July 2025 : File No [2]: Writing Control File Completes... 
+18:43:06 06 July 2025 : File No. [3]:=> File Name: 3C_WORLDLINE_25-JUN-25.TXT 
+18:43:06 06 July 2025 : File No. [3]:=> File Detail: File ID: 0; Entity ID: ; Output file name: ; File Date: ; Fin ID: F2 
+18:43:06 06 July 2025 : File No [3]: Control File Creation Start 
+18:43:06 06 July 2025 : File No [3]: Writing Control File Completes... 
+18:43:06 06 July 2025 : File No. [4]:=> File Name: BANKSTMT25-JUN-25.TXT 
+18:43:06 06 July 2025 : File No. [4]:=> File Detail: File ID: 0; Entity ID: ; Output file name: ; File Date: ; Fin ID: F2 
+18:43:07 06 July 2025 : File No [4]: Control File Creation Start 
+18:43:07 06 July 2025 : File No [4]: Writing Control File Completes... 
+18:43:07 06 July 2025 : File No [1]: StartUploadEngine() Called 
+18:43:07 06 July 2025 : File No [4]: StartUploadEngine() Called 
+18:43:07 06 July 2025 : File No [1]: ServerType : ORACLE 
+18:43:07 06 July 2025 : File No [4]: ServerType : ORACLE 
+18:43:07 06 July 2025 : File No [1]: Upload Engine: Execution Started 
+18:43:07 06 July 2025 : File No [1]: Upload Engine: Execution Started 
+18:43:07 06 July 2025 : File No [4]: Upload Engine: Execution Started 
+18:43:07 06 July 2025 : File No [4]: Upload Engine: Execution Started 
+18:43:07 06 July 2025 : File No [4]: Upload Engine: Start() Execution Started 
+18:43:07 06 July 2025 : File No [1]: Upload Engine: Start() Execution Started 
+18:43:07 06 July 2025 : File No [2]: StartUploadEngine() Called 
+18:43:07 06 July 2025 : File No [2]: ServerType : ORACLE 
+18:43:07 06 July 2025 : File No [2]: Upload Engine: Execution Started 
+18:43:07 06 July 2025 : File No [2]: Upload Engine: Execution Started 
+18:43:07 06 July 2025 : File No [2]: Upload Engine: Start() Execution Started 
+18:43:08 06 July 2025 : File No [4]: Upload Engine: WaitForExit() Execution Ended 
+18:43:08 06 July 2025 : File No [4]: Uploaded Record Count : 2578 
+18:43:08 06 July 2025 : File No [4]: Upload Engine: Execution Completed 
+18:43:08 06 July 2025 : File No [4]: p_uploadidentifier : BANKSTMT25-JUN-25.TXT 
+18:43:08 06 July 2025 : File No [4]: p_uploadtblname : U_DIR12206072518430668991071 
+18:43:08 06 July 2025 : File No [4]: p_userid : 122 
+18:43:08 06 July 2025 : File No [4]: PROC_UPLOAD_BATCH_NEW:-Starts to Execute...! 
+18:43:08 06 July 2025 : File No [1]: Upload Engine: WaitForExit() Execution Ended 
+18:43:08 06 July 2025 : File No [1]: Uploaded Record Count : 577 
+18:43:08 06 July 2025 : File No [1]: Upload Engine: Execution Completed 
+18:43:09 06 July 2025 : File No [2]: Upload Engine: WaitForExit() Execution Ended 
+18:43:09 06 July 2025 : File No [2]: Uploaded Record Count : 7 
+18:43:09 06 July 2025 : File No [2]: Upload Engine: Execution Completed 
+18:43:09 06 July 2025 : File No [4]: PROC_UPLOAD_BATCH_NEW:-Starts to Executed Successfully...! 
+18:43:09 06 July 2025 : File No [3]: StartUploadEngine() Called 
+18:43:09 06 July 2025 : File No [3]: ServerType : ORACLE 
+18:43:09 06 July 2025 : File No [3]: Upload Engine: Execution Started 
+18:43:09 06 July 2025 : File No [3]: Upload Engine: Execution Started 
+18:43:09 06 July 2025 : File No [3]: Upload Engine: Start() Execution Started 
+18:43:09 06 July 2025 : File No [1]: p_uploadidentifier : 1C_WORLDLINE_25-JUN-25.TXT 
+18:43:09 06 July 2025 : File No [1]: p_uploadtblname : U_DIR12206072518430675741124 
+18:43:09 06 July 2025 : File No [1]: p_userid : 122 
+18:43:09 06 July 2025 : File No [1]: PROC_UPLOAD_BATCH_NEW:-Starts to Execute...! 
+18:43:09 06 July 2025 : File No [2]: p_uploadidentifier : 2C_WORLDLINE_25-JUN-25.TXT 
+18:43:09 06 July 2025 : File No [2]: p_uploadtblname : U_DIR12206072518430663415652 
+18:43:09 06 July 2025 : File No [2]: p_userid : 122 
+18:43:09 06 July 2025 : File No [2]: PROC_UPLOAD_BATCH_NEW:-Starts to Execute...! 
+18:43:10 06 July 2025 : File No [1]: PROC_UPLOAD_BATCH_NEW:-Starts to Executed Successfully...! 
+18:43:10 06 July 2025 : File No [2]: PROC_UPLOAD_BATCH_NEW:-Starts to Executed Successfully...! 
+18:43:11 06 July 2025 : File No [3]: Upload Engine: WaitForExit() Execution Ended 
+18:43:11 06 July 2025 : File No [3]: Uploaded Record Count : 521 
+18:43:11 06 July 2025 : File No [3]: Upload Engine: Execution Completed 
+18:43:11 06 July 2025 : File No [3]: p_uploadidentifier : 3C_WORLDLINE_25-JUN-25.TXT 
+18:43:11 06 July 2025 : File No [3]: p_uploadtblname : U_DIR12206072518430659552561 
+18:43:11 06 July 2025 : File No [3]: p_userid : 122 
+18:43:11 06 July 2025 : File No [3]: PROC_UPLOAD_BATCH_NEW:-Starts to Execute...! 
+20:39:25 06 July 2025 : File No. [1]:=> File Name: 1C_WORLDLINE_25-JUN-25.TXT 
+20:39:25 06 July 2025 : File No. [1]:=> File Detail: File ID: 0; Entity ID: ; Output file name: ; File Date: ; Fin ID: F2 
+20:39:25 06 July 2025 : File No [1]: Control File Creation Start 
+20:39:25 06 July 2025 : File No [1]: Writing Control File Completes... 
+20:39:25 06 July 2025 : File No. [2]:=> File Name: BANKSTMT25-JUN-25.TXT 
+20:39:25 06 July 2025 : File No. [2]:=> File Detail: File ID: 0; Entity ID: ; Output file name: ; File Date: ; Fin ID: F2 
+20:39:25 06 July 2025 : File No [2]: Control File Creation Start 
+20:39:25 06 July 2025 : File No [2]: Writing Control File Completes... 
+20:39:25 06 July 2025 : File No [1]: StartUploadEngine() Called 
+20:39:25 06 July 2025 : File No [2]: StartUploadEngine() Called 
+20:39:25 06 July 2025 : File No [2]: ServerType : ORACLE 
+20:39:25 06 July 2025 : File No [1]: ServerType : ORACLE 
+20:39:25 06 July 2025 : File No [2]: Upload Engine: Execution Started 
+20:39:25 06 July 2025 : File No [2]: Upload Engine: Execution Started 
+20:39:25 06 July 2025 : File No [1]: Upload Engine: Execution Started 
+20:39:25 06 July 2025 : File No [1]: Upload Engine: Execution Started 
+20:39:25 06 July 2025 : File No [2]: Upload Engine: Start() Execution Started 
+20:39:25 06 July 2025 : File No [1]: Upload Engine: Start() Execution Started 
+20:39:27 06 July 2025 : File No [1]: Upload Engine: WaitForExit() Execution Ended 
+20:39:27 06 July 2025 : File No [1]: Uploaded Record Count : 577 
+20:39:27 06 July 2025 : File No [1]: Upload Engine: Execution Completed 
+20:39:27 06 July 2025 : File No [1]: p_uploadidentifier : 1C_WORLDLINE_25-JUN-25.TXT 
+20:39:27 06 July 2025 : File No [1]: p_uploadtblname : U_DIR12206072520392564337026 
+20:39:27 06 July 2025 : File No [1]: p_userid : 122 
+20:39:27 06 July 2025 : File No [1]: PROC_UPLOAD_BATCH_NEW:-Starts to Execute...! 
+20:39:27 06 July 2025 : File No [2]: Upload Engine: WaitForExit() Execution Ended 
+20:39:27 06 July 2025 : File No [2]: Uploaded Record Count : 2578 
+20:39:27 06 July 2025 : File No [2]: Upload Engine: Execution Completed 
+20:39:27 06 July 2025 : File No [1]: PROC_UPLOAD_BATCH_NEW:-Starts to Executed Successfully...! 
+20:39:27 06 July 2025 : File No [2]: p_uploadidentifier : BANKSTMT25-JUN-25.TXT 
+20:39:27 06 July 2025 : File No [2]: p_uploadtblname : U_DIR12206072520392583218518 
+20:39:27 06 July 2025 : File No [2]: p_userid : 122 
+20:39:27 06 July 2025 : File No [2]: PROC_UPLOAD_BATCH_NEW:-Starts to Execute...! 
+20:51:50 06 July 2025 : File No. [1]:=> File Name: 2C_WORLDLINE_25-JUN-25.TXT 
+20:51:50 06 July 2025 : File No. [1]:=> File Detail: File ID: 0; Entity ID: ; Output file name: ; File Date: ; Fin ID: F2 
+20:51:50 06 July 2025 : File No [1]: Control File Creation Start 
+20:51:50 06 July 2025 : File No [1]: Writing Control File Completes... 
+20:51:50 06 July 2025 : File No [1]: StartUploadEngine() Called 
+20:51:50 06 July 2025 : File No [1]: ServerType : ORACLE 
+20:51:50 06 July 2025 : File No [1]: Upload Engine: Execution Started 
+20:51:50 06 July 2025 : File No [1]: Upload Engine: Execution Started 
+20:51:50 06 July 2025 : File No [1]: Upload Engine: Start() Execution Started 
+20:51:54 06 July 2025 : File No [1]: Upload Engine: WaitForExit() Execution Ended 
+20:51:54 06 July 2025 : File No [1]: Uploaded Record Count : 7 
+20:51:54 06 July 2025 : File No [1]: Upload Engine: Execution Completed 
+20:51:54 06 July 2025 : File No [1]: p_uploadidentifier : 2C_WORLDLINE_25-JUN-25.TXT 
+20:51:54 06 July 2025 : File No [1]: p_uploadtblname : U_DIR12206072520515013081044 
+20:51:54 06 July 2025 : File No [1]: p_userid : 122 
+20:51:54 06 July 2025 : File No [1]: PROC_UPLOAD_BATCH_NEW:-Starts to Execute...! 
+20:58:00 06 July 2025 : File No. [1]:=> File Name: 3C_WORLDLINE_25-JUN-25.TXT 
+20:58:00 06 July 2025 : File No. [1]:=> File Detail: File ID: 0; Entity ID: ; Output file name: ; File Date: ; Fin ID: F2 
+20:58:00 06 July 2025 : File No [1]: Control File Creation Start 
+20:58:00 06 July 2025 : File No [1]: Writing Control File Completes... 
+20:58:00 06 July 2025 : File No [1]: StartUploadEngine() Called 
+20:58:00 06 July 2025 : File No [1]: ServerType : ORACLE 
+20:58:00 06 July 2025 : File No [1]: Upload Engine: Execution Started 
+20:58:00 06 July 2025 : File No [1]: Upload Engine: Execution Started 
+20:58:00 06 July 2025 : File No [1]: Upload Engine: Start() Execution Started 
+20:58:01 06 July 2025 : File No [1]: Upload Engine: WaitForExit() Execution Ended 
+20:58:01 06 July 2025 : File No [1]: Uploaded Record Count : 521 
+20:58:01 06 July 2025 : File No [1]: Upload Engine: Execution Completed 
+20:58:01 06 July 2025 : File No [1]: p_uploadidentifier : 3C_WORLDLINE_25-JUN-25.TXT 
+20:58:01 06 July 2025 : File No [1]: p_uploadtblname : U_DIR12206072520580098613752 
+20:58:01 06 July 2025 : File No [1]: p_userid : 122 
+20:58:01 06 July 2025 : File No [1]: PROC_UPLOAD_BATCH_NEW:-Starts to Execute...! 
+21:04:41 06 July 2025 : File No. [1]:=> File Name: 1C_RADIANT_SME_25-JUN-25.TXT 
+21:04:41 06 July 2025 : File No. [1]:=> File Detail: File ID: 0; Entity ID: ; Output file name: ; File Date: ; Fin ID: F2 
+21:04:41 06 July 2025 : File No [1]: Control File Creation Start 
+21:04:41 06 July 2025 : File No [1]: Writing Control File Completes... 
+21:04:41 06 July 2025 : File No. [2]:=> File Name: 1C_RADIANT_VF_25-JUN-25.TXT 
+21:04:41 06 July 2025 : File No. [2]:=> File Detail: File ID: 0; Entity ID: ; Output file name: ; File Date: ; Fin ID: F2 
+21:04:41 06 July 2025 : File No [2]: Control File Creation Start 
+21:04:41 06 July 2025 : File No [2]: Writing Control File Completes... 
+21:04:41 06 July 2025 : File No. [3]:=> File Name: BRNEFT25-JUN-25.TXT 
+21:04:41 06 July 2025 : File No. [3]:=> File Detail: File ID: 0; Entity ID: ; Output file name: ; File Date: ; Fin ID: F2 
+21:04:41 06 July 2025 : File No [3]: Control File Creation Start 
+21:04:41 06 July 2025 : File No [3]: Writing Control File Completes... 
+21:04:41 06 July 2025 : File No. [4]:=> File Name: ENCOLLECT_RT25-JUN-25.TXT 
+21:04:41 06 July 2025 : File No. [4]:=> File Detail: File ID: 0; Entity ID: ; Output file name: ; File Date: ; Fin ID: F2 
+21:04:41 06 July 2025 : File No [4]: Control File Creation Start 
+21:04:41 06 July 2025 : File No [4]: Writing Control File Completes... 
+21:04:41 06 July 2025 : File No. [5]:=> File Name: ENCOLLECT_VF25-JUN-25.TXT 
+21:04:41 06 July 2025 : File No. [5]:=> File Detail: File ID: 0; Entity ID: ; Output file name: ; File Date: ; Fin ID: F2 
+21:04:41 06 July 2025 : File No [5]: Control File Creation Start 
+21:04:41 06 July 2025 : File No [5]: Writing Control File Completes... 
+21:04:41 06 July 2025 : File No. [6]:=> File Name: EQTSGL25-JUN-25.TXT 
+21:04:41 06 July 2025 : File No. [6]:=> File Detail: File ID: 0; Entity ID: ; Output file name: ; File Date: ; Fin ID: F2 
+21:04:41 06 July 2025 : File No [6]: Control File Creation Start 
+21:04:41 06 July 2025 : File No [6]: Writing Control File Completes... 
+21:04:41 06 July 2025 : File No [6]: StartUploadEngine() Called 
+21:04:41 06 July 2025 : File No [1]: StartUploadEngine() Called 
+21:04:41 06 July 2025 : File No [1]: ServerType : ORACLE 
+21:04:41 06 July 2025 : File No [6]: ServerType : ORACLE 
+21:04:41 06 July 2025 : File No [6]: Upload Engine: Execution Started 
+21:04:41 06 July 2025 : File No [1]: Upload Engine: Execution Started 
+21:04:41 06 July 2025 : File No [6]: Upload Engine: Execution Started 
+21:04:41 06 July 2025 : File No [1]: Upload Engine: Execution Started 
+21:04:41 06 July 2025 : File No [6]: Upload Engine: Start() Execution Started 
+21:04:41 06 July 2025 : File No [1]: Upload Engine: Start() Execution Started 
+21:04:42 06 July 2025 : File No [2]: StartUploadEngine() Called 
+21:04:42 06 July 2025 : File No [2]: ServerType : ORACLE 
+21:04:42 06 July 2025 : File No [2]: Upload Engine: Execution Started 
+21:04:42 06 July 2025 : File No [2]: Upload Engine: Execution Started 
+21:04:42 06 July 2025 : File No [2]: Upload Engine: Start() Execution Started 
+21:04:43 06 July 2025 : File No [3]: StartUploadEngine() Called 
+21:04:43 06 July 2025 : File No [3]: ServerType : ORACLE 
+21:04:43 06 July 2025 : File No [3]: Upload Engine: Execution Started 
+21:04:43 06 July 2025 : File No [3]: Upload Engine: Execution Started 
+21:04:43 06 July 2025 : File No [3]: Upload Engine: Start() Execution Started 
+21:04:44 06 July 2025 : File No [4]: StartUploadEngine() Called 
+21:04:44 06 July 2025 : File No [4]: ServerType : ORACLE 
+21:04:44 06 July 2025 : File No [4]: Upload Engine: Execution Started 
+21:04:44 06 July 2025 : File No [4]: Upload Engine: Execution Started 
+21:04:44 06 July 2025 : File No [4]: Upload Engine: Start() Execution Started 
+21:04:46 06 July 2025 : File No [5]: StartUploadEngine() Called 
+21:04:46 06 July 2025 : File No [5]: ServerType : ORACLE 
+21:04:46 06 July 2025 : File No [5]: Upload Engine: Execution Started 
+21:04:46 06 July 2025 : File No [5]: Upload Engine: Execution Started 
+21:04:46 06 July 2025 : File No [5]: Upload Engine: Start() Execution Started 
+21:04:46 06 July 2025 : File No [6]: Upload Engine: WaitForExit() Execution Ended 
+21:04:46 06 July 2025 : File No [1]: Upload Engine: WaitForExit() Execution Ended 
+21:04:46 06 July 2025 : File No [2]: Upload Engine: WaitForExit() Execution Ended 
+21:04:46 06 July 2025 : File No [6]: Uploaded Record Count : 16598 
+21:04:46 06 July 2025 : File No [6]: Upload Engine: Execution Completed 
+21:04:46 06 July 2025 : File No [6]: p_uploadidentifier : EQTSGL25-JUN-25.TXT 
+21:04:46 06 July 2025 : File No [6]: p_uploadtblname : U_DIR12206072521044161060065 
+21:04:46 06 July 2025 : File No [6]: p_userid : 122 
+21:04:46 06 July 2025 : File No [6]: PROC_UPLOAD_BATCH_NEW:-Starts to Execute...! 
+21:04:46 06 July 2025 : File No [2]: Uploaded Record Count : 252 
+21:04:46 06 July 2025 : File No [2]: Upload Engine: Execution Completed 
+21:04:46 06 July 2025 : File No [1]: Uploaded Record Count : 13 
+21:04:46 06 July 2025 : File No [1]: Upload Engine: Execution Completed 
+21:04:46 06 July 2025 : File No [3]: Upload Engine: WaitForExit() Execution Ended 
+21:04:46 06 July 2025 : File No [3]: Uploaded Record Count : 5 
+21:04:46 06 July 2025 : File No [3]: Upload Engine: Execution Completed 
+21:04:47 06 July 2025 : File No [4]: Upload Engine: WaitForExit() Execution Ended 
+21:04:47 06 July 2025 : File No [4]: Uploaded Record Count : 3726 
+21:04:47 06 July 2025 : File No [4]: Upload Engine: Execution Completed 
+21:04:47 06 July 2025 : File No [5]: Upload Engine: WaitForExit() Execution Ended 
+21:04:47 06 July 2025 : File No [5]: Uploaded Record Count : 1292 
+21:04:47 06 July 2025 : File No [5]: Upload Engine: Execution Completed 
+21:04:50 06 July 2025 : File No [6]: PROC_UPLOAD_BATCH_NEW:-Starts to Executed Successfully...! 
+21:04:50 06 July 2025 : File No [2]: p_uploadidentifier : 1C_RADIANT_VF_25-JUN-25.TXT 
+21:04:50 06 July 2025 : File No [2]: p_uploadtblname : U_DIR12206072521044172352396 
+21:04:50 06 July 2025 : File No [2]: p_userid : 122 
+21:04:50 06 July 2025 : File No [2]: PROC_UPLOAD_BATCH_NEW:-Starts to Execute...! 
+21:04:51 06 July 2025 : File No [1]: p_uploadidentifier : 1C_RADIANT_SME_25-JUN-25.TXT 
+21:04:51 06 July 2025 : File No [1]: p_uploadtblname : U_DIR12206072521044141368727 
+21:04:51 06 July 2025 : File No [1]: p_userid : 122 
+21:04:51 06 July 2025 : File No [1]: PROC_UPLOAD_BATCH_NEW:-Starts to Execute...! 
+21:04:51 06 July 2025 : File No [3]: p_uploadidentifier : BRNEFT25-JUN-25.TXT 
+21:04:51 06 July 2025 : File No [3]: p_uploadtblname : U_DIR12206072521044115842548 
+21:04:51 06 July 2025 : File No [3]: p_userid : 122 
+21:04:51 06 July 2025 : File No [3]: PROC_UPLOAD_BATCH_NEW:-Starts to Execute...! 
+21:04:51 06 July 2025 : File No [4]: p_uploadidentifier : ENCOLLECT_RT25-JUN-25.TXT 
+21:04:51 06 July 2025 : File No [4]: p_uploadtblname : U_DIR12206072521044142183050 
+21:04:51 06 July 2025 : File No [4]: p_userid : 122 
+21:04:51 06 July 2025 : File No [4]: PROC_UPLOAD_BATCH_NEW:-Starts to Execute...! 
+21:04:51 06 July 2025 : File No [2]: PROC_UPLOAD_BATCH_NEW:-Starts to Executed Successfully...! 
+21:04:51 06 July 2025 : File No [5]: p_uploadidentifier : ENCOLLECT_VF25-JUN-25.TXT 
+21:04:51 06 July 2025 : File No [5]: p_uploadtblname : U_DIR12206072521044126250804 
+21:04:51 06 July 2025 : File No [5]: p_userid : 122 
+21:04:51 06 July 2025 : File No [5]: PROC_UPLOAD_BATCH_NEW:-Starts to Execute...! 
+21:04:51 06 July 2025 : File No [3]: PROC_UPLOAD_BATCH_NEW:-Starts to Executed Successfully...! 
+21:04:53 06 July 2025 : File No [1]: PROC_UPLOAD_BATCH_NEW:-Starts to Executed Successfully...! 

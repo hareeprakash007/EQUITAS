@@ -1,0 +1,161 @@
+12:46:37 05 July 2025 : Default Page:- Check Password Expiry... 
+12:46:37 05 July 2025 : Default Page:- UpdateLoginDetails() Start... 
+12:46:37 05 July 2025 : Default Page:- UpdateLoginDetails() Completed... 
+12:46:37 05 July 2025 : Default PagePage Redirect to Recon page... 
+12:46:37 05 July 2025 : Default Page:- UpdateBrowserTab() Start... 
+12:46:37 05 July 2025 : Default Page:- UpdateBrowserTab() Completed... 
+12:46:40 05 July 2025 : Getting URL : /Recon.aspx 
+12:46:40 05 July 2025 : MyReferrer: http://localhost:56380/ 
+12:46:40 05 July 2025 : Requested Menu Id : 5 
+12:46:40 05 July 2025 : Requested Menu Name : Manage Profile 
+12:46:40 05 July 2025 : GenerateMenu Ended Successfully 
+12:46:40 05 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 11-07-2025...! 
+12:47:26 05 July 2025 : Page Load Extraction & Upload Page 
+12:47:26 05 July 2025 : Page Load Extraction & Upload Page Completed 
+12:47:26 05 July 2025 : Getting URL : /ExtractANDUpload.aspx 
+12:47:26 05 July 2025 : MyReferrer: http://localhost:56380/Recon.aspx 
+12:47:26 05 July 2025 : Requested Menu Id : 7 
+12:47:26 05 July 2025 : Requested Menu Name : Extraction and Upload 
+12:47:26 05 July 2025 : GenerateMenu Ended Successfully 
+12:47:26 05 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 11-07-2025...! 
+13:13:03 05 July 2025 : Default Page:- Check Password Expiry... 
+13:13:03 05 July 2025 : Default Page:- UpdateLoginDetails() Start... 
+13:13:03 05 July 2025 : Default Page:- UpdateLoginDetails() Completed... 
+13:13:03 05 July 2025 : Default PagePage Redirect to Recon page... 
+13:13:03 05 July 2025 : Default Page:- UpdateBrowserTab() Start... 
+13:13:03 05 July 2025 : Default Page:- UpdateBrowserTab() Completed... 
+13:13:03 05 July 2025 : Getting URL : /Recon.aspx 
+13:13:03 05 July 2025 : MyReferrer: http://localhost:56380/Default.aspx 
+13:13:03 05 July 2025 : Requested Menu Id : 5 
+13:13:03 05 July 2025 : Requested Menu Name : Manage Profile 
+13:13:03 05 July 2025 : GenerateMenu Ended Successfully 
+13:13:03 05 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 11-07-2025...! 
+13:13:07 05 July 2025 : Page Load Extraction & Upload Page 
+13:13:07 05 July 2025 : Page Load Extraction & Upload Page Completed 
+13:13:20 05 July 2025 : Default Page:- Check Password Expiry... 
+13:13:20 05 July 2025 : Default Page:- UpdateLoginDetails() Start... 
+13:13:20 05 July 2025 : Default Page:- UpdateLoginDetails() Completed... 
+13:13:20 05 July 2025 : Default PagePage Redirect to Recon page... 
+13:13:20 05 July 2025 : Default Page:- UpdateBrowserTab() Start... 
+13:13:20 05 July 2025 : Default Page:- UpdateBrowserTab() Completed... 
+13:13:20 05 July 2025 : Getting URL : /Recon.aspx 
+13:13:20 05 July 2025 : MyReferrer: http://localhost:56380/ 
+13:13:20 05 July 2025 : Requested Menu Id : 5 
+13:13:20 05 July 2025 : Requested Menu Name : Manage Profile 
+13:13:20 05 July 2025 : GenerateMenu Ended Successfully 
+13:13:20 05 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 11-07-2025...! 
+13:13:22 05 July 2025 : Page Load Extraction & Upload Page 
+13:13:22 05 July 2025 : Page Load Extraction & Upload Page Completed 
+13:13:22 05 July 2025 : Getting URL : /ExtractANDUpload.aspx 
+13:13:22 05 July 2025 : MyReferrer: http://localhost:56380/Recon.aspx 
+13:13:22 05 July 2025 : Requested Menu Id : 7 
+13:13:22 05 July 2025 : Requested Menu Name : Extraction and Upload 
+13:13:22 05 July 2025 : GenerateMenu Ended Successfully 
+13:13:22 05 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 11-07-2025...! 
+13:13:49 05 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 11-07-2025...! 
+13:13:49 05 July 2025 : btnBrowseClick_Click for Getting files 
+13:13:49 05 July 2025 : Files Name & Path : D:\Equitassource\StarRecon\Files\ExcelUpload\direct\1C_RADIANT_SME_25-06-2025.XLSX 
+13:13:49 05 July 2025 : Files Name & Path : D:\Equitassource\StarRecon\Files\Extraction\Files\direct\1C_RADIANT_SME_25-06-2025.XLSX 
+13:13:49 05 July 2025 : Files Name & Path : D:\Equitassource\StarRecon\Files\ExcelUpload\direct\1C_RADIANT_VF_25-06-2025.XLSX 
+13:13:49 05 July 2025 : Files Name & Path : D:\Equitassource\StarRecon\Files\Extraction\Files\direct\1C_RADIANT_VF_25-06-2025.XLSX 
+13:13:49 05 July 2025 : Files Name & Path : D:\Equitassource\StarRecon\Files\ExcelUpload\direct\1C_WORLDLINE_25-06-2025.XLSX 
+13:13:49 05 July 2025 : Files Name & Path : D:\Equitassource\StarRecon\Files\Extraction\Files\direct\1C_WORLDLINE_25-06-2025.XLSX 
+13:13:49 05 July 2025 : Files Name & Path : D:\Equitassource\StarRecon\Files\ExcelUpload\direct\2C_WORLDLINE_25-06-2025.XLSX 
+13:13:49 05 July 2025 : Files Name & Path : D:\Equitassource\StarRecon\Files\Extraction\Files\direct\2C_WORLDLINE_25-06-2025.XLSX 
+13:13:49 05 July 2025 : Files Name & Path : D:\Equitassource\StarRecon\Files\ExcelUpload\direct\3C_WORLDLINE_25-06-2025.XLSX 
+13:13:49 05 July 2025 : Files Name & Path : D:\Equitassource\StarRecon\Files\Extraction\Files\direct\3C_WORLDLINE_25-06-2025.XLSX 
+13:13:49 05 July 2025 : Browse File->FileValidation->Identifier in FileName->Start 
+13:13:49 05 July 2025 : Files Name & Path : D:\Equitassource\StarRecon\Files\Extraction\Files\direct\ENCOLLECT_DAILY_REPORT_RETAIL_25-06-2025.CSV 
+13:13:49 05 July 2025 : Browse File->FileValidation->Identifier in FileName->Start 
+13:13:49 05 July 2025 : Files Name & Path : D:\Equitassource\StarRecon\Files\Extraction\Files\direct\ENCOLLECT_DAILY_REPORT_VF_25-06-2025.CSV 
+13:13:49 05 July 2025 : Browse File->FileValidation->Identifier in FileName->Start 
+13:13:49 05 July 2025 : Files Name & Path : D:\Equitassource\StarRecon\Files\Extraction\Files\direct\ESFB_BANK_STATEMENT_25-JUN-2025.CSV 
+13:13:49 05 July 2025 : Browse File->FileValidation->Identifier in FileName->Start 
+13:13:50 05 July 2025 : Files Name & Path : D:\Equitassource\StarRecon\Files\Extraction\Files\direct\GL_DUMP_NEW_RPRT_25-JUN-2025.CSV 
+13:13:50 05 July 2025 : Files Name & Path : D:\Equitassource\StarRecon\Files\SettlementFileUpload\Files\\direct\GL007_REPORT_AS_ON_25-06-2025 .XLSX 
+13:14:26 05 July 2025 : ORA-30926: unable to get a stable set of rows in the source tables
+ 
+13:14:26 05 July 2025 : >MERGE INTO RECON_GL_OPENCLOSE A USING (SELECT distinct gl_acc,recon_type FROM RECON_CONFIG_BRS_ACCOUNT B )B ON ( A.gl_code = B.gl_acc )WHEN MATCHED THEN UPDATE SET A.recon_type = B.recon_type where A.recon_type is null 
+13:14:26 05 July 2025 : ORA-30926: unable to get a stable set of rows in the source tables
+ 
+13:14:26 05 July 2025 : >MERGE INTO RECON_GL_OPENCLOSE A USING (SELECT distinct gl_acc,recon_type FROM RECON_CONFIG_BRS_ACCOUNT B )B ON ( A.gl_code = B.gl_acc )WHEN MATCHED THEN UPDATE SET A.recon_type = B.recon_type where A.recon_type is null 
+13:14:26 05 July 2025 : ORA-30926: unable to get a stable set of rows in the source tables
+ 
+13:14:26 05 July 2025 : >MERGE INTO RECON_GL_OPENCLOSE A USING (SELECT distinct gl_acc,recon_type FROM RECON_CONFIG_BRS_ACCOUNT B )B ON ( A.gl_code = B.gl_acc )WHEN MATCHED THEN UPDATE SET A.recon_type = B.recon_type where A.recon_type is null 
+13:14:26 05 July 2025 : ORA-30926: unable to get a stable set of rows in the source tables
+ 
+13:14:26 05 July 2025 : >MERGE INTO RECON_GL_OPENCLOSE A USING (SELECT distinct gl_acc,recon_type FROM RECON_CONFIG_BRS_ACCOUNT B )B ON ( A.gl_code = B.gl_acc )WHEN MATCHED THEN UPDATE SET A.recon_type = B.recon_type where A.recon_type is null 
+13:14:27 05 July 2025 : ORA-30926: unable to get a stable set of rows in the source tables
+ 
+13:14:27 05 July 2025 : >MERGE INTO RECON_GL_OPENCLOSE A USING (SELECT distinct gl_acc,recon_type FROM RECON_CONFIG_BRS_ACCOUNT B )B ON ( A.gl_code = B.gl_acc )WHEN MATCHED THEN UPDATE SET A.recon_type = B.recon_type where A.recon_type is null 
+13:14:27 05 July 2025 : ORA-30926: unable to get a stable set of rows in the source tables
+ 
+13:14:27 05 July 2025 : >MERGE INTO RECON_GL_OPENCLOSE A USING (SELECT distinct gl_acc,recon_type FROM RECON_CONFIG_BRS_ACCOUNT B )B ON ( A.gl_code = B.gl_acc )WHEN MATCHED THEN UPDATE SET A.recon_type = B.recon_type where A.recon_type is null 
+13:14:27 05 July 2025 : ORA-30926: unable to get a stable set of rows in the source tables
+ 
+13:14:27 05 July 2025 : >MERGE INTO RECON_GL_OPENCLOSE A USING (SELECT distinct gl_acc,recon_type FROM RECON_CONFIG_BRS_ACCOUNT B )B ON ( A.gl_code = B.gl_acc )WHEN MATCHED THEN UPDATE SET A.recon_type = B.recon_type where A.recon_type is null 
+13:14:27 05 July 2025 : ORA-30926: unable to get a stable set of rows in the source tables
+ 
+13:14:27 05 July 2025 : >MERGE INTO RECON_GL_OPENCLOSE A USING (SELECT distinct gl_acc,recon_type FROM RECON_CONFIG_BRS_ACCOUNT B )B ON ( A.gl_code = B.gl_acc )WHEN MATCHED THEN UPDATE SET A.recon_type = B.recon_type where A.recon_type is null 
+13:14:27 05 July 2025 : ORA-30926: unable to get a stable set of rows in the source tables
+ 
+13:14:27 05 July 2025 : >MERGE INTO RECON_GL_OPENCLOSE A USING (SELECT distinct gl_acc,recon_type FROM RECON_CONFIG_BRS_ACCOUNT B )B ON ( A.gl_code = B.gl_acc )WHEN MATCHED THEN UPDATE SET A.recon_type = B.recon_type where A.recon_type is null 
+13:14:27 05 July 2025 : ORA-30926: unable to get a stable set of rows in the source tables
+ 
+13:14:27 05 July 2025 : >MERGE INTO RECON_GL_OPENCLOSE A USING (SELECT distinct gl_acc,recon_type FROM RECON_CONFIG_BRS_ACCOUNT B )B ON ( A.gl_code = B.gl_acc )WHEN MATCHED THEN UPDATE SET A.recon_type = B.recon_type where A.recon_type is null 
+13:14:27 05 July 2025 : ORA-30926: unable to get a stable set of rows in the source tables
+ 
+13:14:27 05 July 2025 : >MERGE INTO RECON_GL_OPENCLOSE A USING (SELECT distinct gl_acc,recon_type FROM RECON_CONFIG_BRS_ACCOUNT B )B ON ( A.gl_code = B.gl_acc )WHEN MATCHED THEN UPDATE SET A.recon_type = B.recon_type where A.recon_type is null 
+13:14:27 05 July 2025 : ORA-30926: unable to get a stable set of rows in the source tables
+ 
+13:14:27 05 July 2025 : >MERGE INTO RECON_GL_OPENCLOSE A USING (SELECT distinct gl_acc,recon_type FROM RECON_CONFIG_BRS_ACCOUNT B )B ON ( A.gl_code = B.gl_acc )WHEN MATCHED THEN UPDATE SET A.recon_type = B.recon_type where A.recon_type is null 
+13:14:27 05 July 2025 : ORA-30926: unable to get a stable set of rows in the source tables
+ 
+13:14:27 05 July 2025 : >MERGE INTO RECON_GL_OPENCLOSE A USING (SELECT distinct gl_acc,recon_type FROM RECON_CONFIG_BRS_ACCOUNT B )B ON ( A.gl_code = B.gl_acc )WHEN MATCHED THEN UPDATE SET A.recon_type = B.recon_type where A.recon_type is null 
+13:14:27 05 July 2025 : ORA-30926: unable to get a stable set of rows in the source tables
+ 
+13:14:27 05 July 2025 : >MERGE INTO RECON_GL_OPENCLOSE A USING (SELECT distinct gl_acc,recon_type FROM RECON_CONFIG_BRS_ACCOUNT B )B ON ( A.gl_code = B.gl_acc )WHEN MATCHED THEN UPDATE SET A.recon_type = B.recon_type where A.recon_type is null 
+13:14:27 05 July 2025 : ORA-30926: unable to get a stable set of rows in the source tables
+ 
+13:14:27 05 July 2025 : >MERGE INTO RECON_GL_OPENCLOSE A USING (SELECT distinct gl_acc,recon_type FROM RECON_CONFIG_BRS_ACCOUNT B )B ON ( A.gl_code = B.gl_acc )WHEN MATCHED THEN UPDATE SET A.recon_type = B.recon_type where A.recon_type is null 
+13:14:27 05 July 2025 : ORA-30926: unable to get a stable set of rows in the source tables
+ 
+13:14:27 05 July 2025 : >MERGE INTO RECON_GL_OPENCLOSE A USING (SELECT distinct gl_acc,recon_type FROM RECON_CONFIG_BRS_ACCOUNT B )B ON ( A.gl_code = B.gl_acc )WHEN MATCHED THEN UPDATE SET A.recon_type = B.recon_type where A.recon_type is null 
+13:14:27 05 July 2025 : ORA-30926: unable to get a stable set of rows in the source tables
+ 
+13:14:27 05 July 2025 : >MERGE INTO RECON_GL_OPENCLOSE A USING (SELECT distinct gl_acc,recon_type FROM RECON_CONFIG_BRS_ACCOUNT B )B ON ( A.gl_code = B.gl_acc )WHEN MATCHED THEN UPDATE SET A.recon_type = B.recon_type where A.recon_type is null 
+13:14:27 05 July 2025 : ORA-30926: unable to get a stable set of rows in the source tables
+ 
+13:14:27 05 July 2025 : >MERGE INTO RECON_GL_OPENCLOSE A USING (SELECT distinct gl_acc,recon_type FROM RECON_CONFIG_BRS_ACCOUNT B )B ON ( A.gl_code = B.gl_acc )WHEN MATCHED THEN UPDATE SET A.recon_type = B.recon_type where A.recon_type is null 
+13:14:27 05 July 2025 : ORA-30926: unable to get a stable set of rows in the source tables
+ 
+13:14:27 05 July 2025 : >MERGE INTO RECON_GL_OPENCLOSE A USING (SELECT distinct gl_acc,recon_type FROM RECON_CONFIG_BRS_ACCOUNT B )B ON ( A.gl_code = B.gl_acc )WHEN MATCHED THEN UPDATE SET A.recon_type = B.recon_type where A.recon_type is null 
+13:14:27 05 July 2025 : ORA-30926: unable to get a stable set of rows in the source tables
+ 
+13:14:27 05 July 2025 : >MERGE INTO RECON_GL_OPENCLOSE A USING (SELECT distinct gl_acc,recon_type FROM RECON_CONFIG_BRS_ACCOUNT B )B ON ( A.gl_code = B.gl_acc )WHEN MATCHED THEN UPDATE SET A.recon_type = B.recon_type where A.recon_type is null 
+13:14:27 05 July 2025 : ORA-30926: unable to get a stable set of rows in the source tables
+ 
+13:14:27 05 July 2025 : >MERGE INTO RECON_GL_OPENCLOSE A USING (SELECT distinct gl_acc,recon_type FROM RECON_CONFIG_BRS_ACCOUNT B )B ON ( A.gl_code = B.gl_acc )WHEN MATCHED THEN UPDATE SET A.recon_type = B.recon_type where A.recon_type is null 
+13:14:27 05 July 2025 : ORA-30926: unable to get a stable set of rows in the source tables
+ 
+13:14:27 05 July 2025 : >MERGE INTO RECON_GL_OPENCLOSE A USING (SELECT distinct gl_acc,recon_type FROM RECON_CONFIG_BRS_ACCOUNT B )B ON ( A.gl_code = B.gl_acc )WHEN MATCHED THEN UPDATE SET A.recon_type = B.recon_type where A.recon_type is null 
+13:14:29 05 July 2025 : Browse File->FileValidation->Identifier in FileName->Start 
+13:14:29 05 July 2025 : Files Name & Path : D:\Equitassource\StarRecon\Files\Extraction\Files\direct\NEFT_DAILY_REPORT_25-06-2025.CSV 
+13:14:29 05 July 2025 : btnBrowseClick_Click Files saved Successfully 
+13:14:38 05 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 11-07-2025...! 
+13:14:38 05 July 2025 : btnExtract_Click button clicked Extraction Process Started 
+13:14:38 05 July 2025 : Files Name & Path : 1C_RADIANT_SME_25-06-2025.XLSX 
+13:14:38 05 July 2025 : Files Name & Path : 1C_RADIANT_VF_25-06-2025.XLSX 
+13:14:42 05 July 2025 : Files Name & Path : 1C_WORLDLINE_25-06-2025.XLSX 
+13:14:43 05 July 2025 : Files Name & Path : 2C_WORLDLINE_25-06-2025.XLSX 
+13:14:43 05 July 2025 : Files Name & Path : 3C_WORLDLINE_25-06-2025.XLSX 
+13:14:43 05 July 2025 : Extraction->BL->Button Click Start 
+13:14:43 05 July 2025 : Extraction->BL->FileValidation->Start 
+13:14:43 05 July 2025 : Extraction->FileValidation->Query->Select A.FIN_ID, A.IP_CHECK_CYCLE,A.IP_CYCLE_STARTPOS,A.IP_CYCLE_END, ENTITY_ID,SOURCE_ID,DT_FILENAME_IN,DT_INPUT_FORMAT,DT_OUTPUT_FORMAT,DT_STARTPOS,DT_FLDPLACE,DT_DELIMETER,DT_REC_DESC,DT_IDENTIFIER,DT_CONTAIN_LINE,DT_READLINES_LIMIT,IP_FILENAME_IN,IP_FILE_IDENTIFIER,IP_STARTPOS,IP_LEN,IP_FLDPLACE,IP_DELIMETER,IP_REC_DESC,IP_CONTAIN_LINE,IP_READLINES_LIMIT,UPPER(REPLACE(IP_EXTENSION,'.','')) AS IP_EXTENSION,IP_CHECK_DB,IP_DB_NAME,IP_DB_FLD,UPPER(OP_FILE_IDENTIFIER) AS OP_FILE_IDENTIFIER,OP_STARTPOS,UPPER(REPLACE(OP_EXTENSION,'.','')) AS OP_EXTENSION,(Select TXN_VIEWER_FLAG from recon_entity where entity_id=a.entity_id and FIN_ID IN (SELECT FIN_ID FROM RECON_FINANCIAL WHERE FIN_ID='F2' OR PFIN_ID='F2')) as TXN_VIEWER_FLAG from RECON_ENTITY_FILE_CONFIG A WHERE A.FIN_ID IN (SELECT FIN_ID FROM RECON_FINANCIAL WHERE FIN_ID='F2' OR PFIN_ID='F2') GROUP BY A.FIN_ID,A.IP_CHECK_CYCLE,A.IP_CYCLE_STARTPOS,A.IP_CYCLE_END, ENTITY_ID,SOURCE_ID,DT_FILENAME_IN,DT_INPUT_FORMAT,DT_OUTPUT_FORMAT,DT_STARTPOS,DT_FLDPLACE,DT_DELIMETER,DT_REC_DESC,DT_IDENTIFIER,DT_CONTAIN_LINE,DT_READLINES_LIMIT,IP_FILENAME_IN,IP_FILE_IDENTIFIER,IP_STARTPOS,IP_LEN,IP_FLDPLACE,IP_DELIMETER,IP_REC_DESC,IP_CONTAIN_LINE,IP_READLINES_LIMIT, IP_EXTENSION,IP_CHECK_DB,IP_DB_NAME,IP_DB_FLD,OP_FILE_IDENTIFIER,OP_STARTPOS,OP_EXTENSION,entity_id 
+13:14:43 05 July 2025 : Extraction->FileValidation->Identifier in FileName->Start 
+13:15:10 05 July 2025 : Extraction->FileValidation->Identifier in FileContent->Start 
+13:15:13 05 July 2025 : Extraction: Button Click End 
+13:17:34 05 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 11-07-2025...! 
+13:17:34 05 July 2025 : rblExtractUpload_SelectedIndexChanged button clicked :  
+13:17:36 05 July 2025 : MasterPage->PageLoad-> PwdExpiryMSG Expiry Alert->Alert Message :- Your Password will expire on 11-07-2025...! 
+13:17:36 05 July 2025 : btnUpload_Click button clicked Upload Process Started 

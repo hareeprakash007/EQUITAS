@@ -532,6 +532,16 @@
 
     }
 </script>
+  <script type="text/javascript" src="Scripts/jquery.searchabledropdown.js"></script>
+    <script type="text/javascript" language="javascript">
+
+        function filterFunction() {
+            $('#<%= ddluniqueid.ClientID %>').searchable();
+        }
+
+
+        
+    </script>
     <style>
         .txt
         {
@@ -745,7 +755,7 @@
                                                                                     </td>
                                                                                     <td>
                                                                                         <asp:DropDownList ID="ddluniqueid" runat="server" Width="185px" CssClass="ddl" ToolTip="unique id."
-                                                                                            AutoPostBack="True" OnSelectedIndexChanged="ddluniqueid_SelectedIndexChanged">
+                                                                                            AutoPostBack="True" OnSelectedIndexChanged="ddluniqueid_SelectedIndexChanged" onclick="filterFunction()">
                                                                                         </asp:DropDownList>
                                                                                     </td>
                                                                                 </tr>
